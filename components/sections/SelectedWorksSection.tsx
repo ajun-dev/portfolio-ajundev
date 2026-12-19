@@ -1,13 +1,15 @@
 "use client";
 
 import { useState, useMemo } from "react";
-import { Code2, LayoutGrid, Layers } from "lucide-react";
+import { ChevronDown, ChevronUp, Code2, LayoutGrid, Layers } from "lucide-react";
 import { motion } from "framer-motion";
 import { PROJECTS } from "@/data/projects";
 import { FRONTEND_PROJECTS } from "@/data/frontend-projects";
 import type { ProjectCategory, WorkLink, WorkTrack } from "@/types/portfolio";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { WorkShowcaseCard } from "@/components/sections/WorkShowcaseCard";
+
+const INITIAL_VISIBLE_COUNT = 4;
 
 interface FilterOption {
   readonly value: ProjectCategory;
@@ -77,14 +79,27 @@ function mapUiUxToUnified(
   }));
 }
 
+function buildCuratedAllWorks(): readonly UnifiedWorkItem[] {
+  const frontend = mapFrontendToUnified();
+  const uiUx = mapUiUxToUnified(PROJECTS);
+  // 4 karya pertama di tab "Semua Karya" menampilkan 2 Frontend terkuat + 2 UI/UX terkuat
+  return [
+    ...frontend.slice(0, 2),
+    ...uiUx.slice(0, 2),
+    ...frontend.slice(2),
+    ...uiUx.slice(2),
+  ];
+}
+
 export function SelectedWorksSection() {
   const [activeTrack, setActiveTrack] = useState<WorkTrack>("semua");
   const [activeCategory, setActiveCategory] =
     useState<ProjectCategory>("semua");
+  const [isExpanded, setIsExpanded] = useState(false);
 
   const totalCount = FRONTEND_PROJECTS.length + PROJECTS.length;
 
-  const visibleWorks = useMemo<readonly UnifiedWorkItem[]>(() => {
+  const filteredWorks = useMemo<readonly UnifiedWorkItem[]>(() => {
     if (activeTrack === "frontend") {
       return mapFrontendToUnified();
     }
@@ -97,12 +112,40 @@ export function SelectedWorksSection() {
             );
       return mapUiUxToUnified(filtered);
     }
-    return [...mapFrontendToUnified(), ...mapUiUxToUnified(PROJECTS)];
+    return buildCuratedAllWorks();
   }, [activeCategory, activeTrack]);
+
+  const hasOverflow = filteredWorks.length > INITIAL_VISIBLE_COUNT;
+  const displayedWorks =
+    isExpanded || !hasOverflow
+      ? filteredWorks
+      : filteredWorks.slice(0, INITIAL_VISIBLE_COUNT);
+  const hiddenCount = filteredWorks.length - displayedWorks.length;
 
   const handleTrackChange = (track: WorkTrack) => {
     setActiveTrack(track);
     setActiveCategory("semua");
+    setIsExpanded(false);
+  };
+
+  const handleCategoryChange = (category: ProjectCategory) => {
+    setActiveCategory(category);
+    setIsExpanded(false);
+  };
+
+  const handleToggleExpand = () => {
+    if (isExpanded) {
+      setIsExpanded(false);
+      const sectionEl = document.getElementById("karya");
+      if (sectionEl) {
+        const rect = sectionEl.getBoundingClientRect();
+        if (rect.top < 0) {
+          sectionEl.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      }
+    } else {
+      setIsExpanded(true);
+    }
   };
 
   return (
@@ -218,7 +261,7 @@ export function SelectedWorksSection() {
                     key={option.value}
                     type="button"
                     aria-pressed={isActive}
-                    onClick={() => setActiveCategory(option.value)}
+                    onClick={() => handleCategoryChange(option.value)}
                     className={`inline-flex min-h-[44px] items-center rounded-lg border px-3.5 text-sm font-medium transition-colors ${
                       isActive
                         ? "border-[#1F3D2B] bg-[#EDF4F0] text-[#1F3D2B]"
@@ -240,14 +283,14 @@ export function SelectedWorksSection() {
           aria-labelledby={`tab-${activeTrack}`}
           className="grid grid-cols-1 gap-8 md:grid-cols-2"
         >
-          {visibleWorks.map((work, index) => (
+          {displayedWorks.map((work, index) => (
             <motion.div
               key={work.id}
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{
                 duration: 0.24,
-                delay: index * 0.04,
+                delay: Math.min(index, 5) * 0.04,
                 ease: [0.22, 1, 0.36, 1],
               }}
               className="h-full"
@@ -265,6 +308,35 @@ export function SelectedWorksSection() {
             </motion.div>
           ))}
         </div>
+
+        {/* Progressive Disclosure Control (berlaku otomatis untuk Semua Karya, Frontend, & UI/UX bila > 4 proyek) */}
+        {hasOverflow ? (
+          <div className="mt-10 flex flex-col items-center gap-3">
+            <p className="font-mono text-xs text-[#6B7280]">
+              Menampilkan {displayedWorks.length} dari {filteredWorks.length}{" "}
+              karya
+            </p>
+            <button
+              type="button"
+              aria-expanded={isExpanded}
+              aria-controls="panel-karya"
+              onClick={handleToggleExpand}
+              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl border border-[#1F3D2B] bg-white px-6 text-sm font-semibold text-[#1F3D2B] shadow-[0_1px_2px_rgba(17,24,39,0.04)] transition-colors hover:bg-[#1F3D2B] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F3D2B] active:bg-[#162E20]"
+            >
+              {isExpanded ? (
+                <>
+                  <span>Tampilkan Lebih Sedikit</span>
+                  <ChevronUp className="h-4 w-4" aria-hidden="true" />
+                </>
+              ) : (
+                <>
+                  <span>Lihat {hiddenCount} Karya Lainnya</span>
+                  <ChevronDown className="h-4 w-4" aria-hidden="true" />
+                </>
+              )}
+            </button>
+          </div>
+        ) : null}
       </div>
     </section>
   );
