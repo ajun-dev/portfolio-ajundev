@@ -36,6 +36,14 @@ export function Footer() {
             Kontak
           </Link>
           <a
+            href={PROFILE.contact.whatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-[44px] items-center transition-colors hover:text-[#1F3D2B]"
+          >
+            WhatsApp
+          </a>
+          <a
             href={PROFILE.contact.githubUrl}
             target="_blank"
             rel="me noopener noreferrer"

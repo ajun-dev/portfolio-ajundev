@@ -11,7 +11,11 @@ import {
   Mail,
   Send,
 } from "lucide-react";
-import { GitHubIcon, InstagramIcon } from "@/components/ui/BrandIcons";
+import {
+  GitHubIcon,
+  InstagramIcon,
+  WhatsAppIcon,
+} from "@/components/ui/BrandIcons";
 import { PROFILE } from "@/data/profile";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { FadeInUp } from "@/components/ui/MotionPrimitives";
@@ -46,6 +50,7 @@ export function ContactSection() {
   const [errors, setErrors] = useState<FormErrors>({});
   const [status, setStatus] = useState<SubmitStatus>("idle");
   const [preparedMailto, setPreparedMailto] = useState<string>("");
+  const [preparedWhatsapp, setPreparedWhatsapp] = useState<string>("");
 
   const handleCopyEmail = async () => {
     try {
@@ -95,11 +100,11 @@ export function ContactSection() {
     const subject = encodeURIComponent(
       `Kolaborasi UI/UX & Frontend dari ${cleanName}`
     );
-    const body = encodeURIComponent(
-      `Halo Arjuna,\n\nNama: ${cleanName}\nEmail: ${cleanEmail}\n\nPesan:\n${cleanMessage}\n`
-    );
+    const plainBody = `Halo Arjuna,\n\nNama: ${cleanName}\nEmail: ${cleanEmail}\n\nPesan:\n${cleanMessage}\n`;
+    const body = encodeURIComponent(plainBody);
 
     setPreparedMailto(`mailto:${PROFILE.contact.email}?subject=${subject}&body=${body}`);
+    setPreparedWhatsapp(`https://wa.me/6285174304536?text=${body}`);
 
     window.setTimeout(() => {
       setStatus("success");
@@ -111,6 +116,7 @@ export function ContactSection() {
     setErrors({});
     setStatus("idle");
     setPreparedMailto("");
+    setPreparedWhatsapp("");
   };
 
   return (
@@ -136,18 +142,35 @@ export function ContactSection() {
               </p>
 
               <div className="mt-5 space-y-3">
-                {/* Primary Email Action */}
+                {/* Primary WhatsApp Action */}
                 <a
-                  href={`mailto:${PROFILE.contact.email}`}
+                  href={PROFILE.contact.whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Hubungi Arjuna Dwi Wijaksono via WhatsApp (buka di tab baru)"
                   className="flex min-h-[52px] w-full items-center justify-between gap-3 rounded-xl bg-[#1F3D2B] px-5 py-3.5 text-white transition-colors hover:bg-[#162E20] active:bg-[#0F2116]"
                 >
-                  <span className="flex items-center gap-3 min-w-0">
-                    <Mail className="h-5 w-5 shrink-0" aria-hidden="true" />
+                  <span className="flex min-w-0 items-center gap-3">
+                    <WhatsAppIcon className="h-5 w-5 shrink-0" aria-hidden="true" />
+                    <span className="truncate text-sm font-semibold sm:text-base">
+                      WhatsApp · {PROFILE.contact.whatsappDisplay}
+                    </span>
+                  </span>
+                  <ExternalLink className="h-4 w-4 shrink-0" aria-hidden="true" />
+                </a>
+
+                {/* Direct Email Action */}
+                <a
+                  href={`mailto:${PROFILE.contact.email}`}
+                  className="flex min-h-[50px] w-full items-center justify-between gap-3 rounded-xl border border-[#D1D5DB] bg-white px-5 py-3 text-[#111827] transition-colors hover:border-[#1F3D2B] hover:bg-[#EDF4F0]/50 hover:text-[#1F3D2B]"
+                >
+                  <span className="flex min-w-0 items-center gap-3">
+                    <Mail className="h-5 w-5 shrink-0 text-[#1F3D2B]" aria-hidden="true" />
                     <span className="truncate text-sm font-semibold sm:text-base">
                       {PROFILE.contact.email}
                     </span>
                   </span>
-                  <ExternalLink className="h-4 w-4 shrink-0" aria-hidden="true" />
+                  <ExternalLink className="h-4 w-4 shrink-0 text-[#6B7280]" aria-hidden="true" />
                 </a>
 
                 {/* Copy Email Button with Success Feedback */}
@@ -246,20 +269,28 @@ export function ContactSection() {
                         Draf pesan Anda telah siap dikirim
                       </h3>
                       <p className="mt-1 text-sm leading-relaxed text-[#374151]">
-                        Klik tombol di bawah untuk membuka aplikasi email Anda
-                        dengan isi pesan yang sudah terisi otomatis, atau buat
-                        pesan baru.
+                        Pilih kirim langsung lewat WhatsApp atau aplikasi email
+                        Anda dengan isi pesan yang sudah terisi otomatis.
                       </p>
                     </div>
                   </div>
 
                   <div className="flex flex-wrap gap-3">
                     <a
-                      href={preparedMailto}
+                      href={preparedWhatsapp}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-[#1F3D2B] px-5 text-sm font-semibold text-white transition-colors hover:bg-[#162E20]"
                     >
+                      <WhatsAppIcon className="h-4 w-4" aria-hidden="true" />
+                      <span>Kirim via WhatsApp</span>
+                    </a>
+                    <a
+                      href={preparedMailto}
+                      className="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-[#1F3D2B] bg-white px-5 text-sm font-semibold text-[#1F3D2B] transition-colors hover:bg-[#EDF4F0]"
+                    >
                       <Mail className="h-4 w-4" aria-hidden="true" />
-                      <span>Kirim via Aplikasi Email</span>
+                      <span>Kirim via Email</span>
                     </a>
                     <button
                       type="button"

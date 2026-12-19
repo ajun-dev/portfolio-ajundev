@@ -79,7 +79,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `${PROFILE.fullName} (AjunDev) — ${PROFILE.role}`,
     description:
-      "Portofolio resmi Arjuna Dwi Wijaksono (AjunDev). Merancang UI yang jernih, membangunnya jadi web yang cepat — 4 aplikasi web produksi + 2 studi kasus UI/UX Figma.",
+      "Portofolio resmi Arjuna Dwi Wijaksono (AjunDev). Membangun antarmuka web yang rapi, responsif, dan nyaman dipakai — 4 aplikasi web produksi + 2 studi kasus UI/UX Figma.",
     url: "https://portfolio-ajundev.vercel.app",
     siteName: "AjunDev — Arjuna Dwi Wijaksono",
     locale: "id_ID",

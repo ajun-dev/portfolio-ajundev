@@ -69,7 +69,7 @@ export default function OpenGraphImage() {
               maxWidth: 940,
             }}
           >
-            Merancang UI yang jernih, membangunnya jadi web yang cepat.
+            Membangun antarmuka web yang rapi, responsif, dan nyaman dipakai.
           </div>
           <div
             style={{

@@ -43,6 +43,7 @@ export function buildPortfolioJsonLd(): Record<string, unknown> {
         jobTitle: PROFILE.role,
         description: PROFILE.heroSubheadline,
         email: `mailto:${PROFILE.contact.email}`,
+        telephone: PROFILE.contact.whatsappNumber,
         address: {
           "@type": "PostalAddress",
           addressLocality: "Sukabumi",

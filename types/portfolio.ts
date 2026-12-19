@@ -78,6 +78,9 @@ export interface ProfileData {
     readonly heading: string;
     readonly description: string;
     readonly email: string;
+    readonly whatsappNumber: string;
+    readonly whatsappDisplay: string;
+    readonly whatsappUrl: string;
     readonly instagramUrl: string;
     readonly instagramLabel: string;
     readonly githubUrl: string;

@@ -7,7 +7,7 @@ export const PROFILE: ProfileData = {
   location: "Sukabumi, Jawa Barat",
   availabilityLabel: "Tersedia untuk Full-Time · Magang · Remote",
   heroHeadline:
-    "Merancang UI yang jernih, membangunnya jadi web yang cepat.",
+    "Membangun antarmuka web yang rapi, responsif, dan nyaman dipakai.",
   heroSubheadline:
     "Saya Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer berbasis di Sukabumi, Jawa Barat. Saya menjembatani riset pengguna, Design System berbasis tokens, hingga implementasi aplikasi web modern dengan React, Next.js, TypeScript, dan Tailwind CSS.",
   heroPortrait: {
@@ -123,6 +123,10 @@ export const PROFILE: ProfileData = {
     description:
       "Sedang mencari UI/UX Designer atau Frontend Developer untuk posisi full-time, magang, remote, maupun kolaborasi produk digital? Kirim pesan singkat atau hubungi saya langsung melalui saluran di bawah ini.",
     email: "arjunadwi.w07@gmail.com",
+    whatsappNumber: "+6285174304536",
+    whatsappDisplay: "0851-7430-4536",
+    whatsappUrl:
+      "https://wa.me/6285174304536?text=Halo%20Arjuna%2C%20saya%20melihat%20portofolio%20AjunDev%20dan%20ingin%20berdiskusi%20lebih%20lanjut.",
     instagramUrl: "https://www.instagram.com/ajuunn07",
     instagramLabel: "Instagram",
     githubUrl: "https://github.com/ajun-dev",
