@@ -42,6 +42,24 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
     repoUrl: "https://github.com/ajun-dev/alur-kerja",
   },
   {
+    id: "nusa-loka",
+    title: "NusaLoka",
+    techLabel: "React 19 · TypeScript · HTML5 Canvas · Zod",
+    year: "2026",
+    summary:
+      "Galeri digital interaktif & atelier generatif 6 mahakarya arsitektur dan wastra Nusantara dengan perender prosedural High-DPI Canvas, titik anotasi kuratorial, audit kontras pigmen W3C WCAG 2.2 langsung, studio 60 FPS (ekspor wallpaper PNG 1920×1080 & W3C Design Tokens JSON), serta koleksi kurasi lokal.",
+    highlights: [
+      "6 Procedural Canvas Engines",
+      "WCAG 2.2 Contrast & W3C Tokens",
+      "1920×1080 HD PNG Export",
+    ],
+    image: "/images/projects/nusa-loka.png",
+    imageAlt:
+      "Pratinjau pameran digital interaktif dan atelier motif Nusantara NusaLoka menampilkan karya prosedural Parang Rusak Barong, anotasi kuratorial, dan audit kontras pigmen WCAG 2.2",
+    liveUrl: "https://nusa-loka-rho.vercel.app",
+    repoUrl: "https://github.com/ajun-dev/nusa-loka",
+  },
+  {
     id: "clearledger",
     title: "ClearLedger",
     techLabel: "React · TypeScript · Recharts · Zod",
