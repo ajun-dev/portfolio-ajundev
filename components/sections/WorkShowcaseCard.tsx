@@ -110,8 +110,9 @@ export function WorkShowcaseCard({
 
         <div className="flex flex-wrap items-center gap-2 pt-1">
           {validLinks.length > 0 ? (
-            validLinks.map((link, index) => {
-              const isPrimary = index === 0;
+            validLinks.map((link) => {
+              const isPrimary =
+                link.kind === "demo" || link.kind === "prototype";
               return (
                 <a
                   key={`${link.label}-${link.url}`}
