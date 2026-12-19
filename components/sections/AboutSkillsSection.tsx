@@ -20,7 +20,7 @@ export function AboutSkillsSection() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           id="tentang-heading"
-          indexLabel="02 / About & Skills"
+          indexLabel="02 / Tentang & Keahlian"
           title={PROFILE.aboutTitle}
         />
 
@@ -143,7 +143,7 @@ export function AboutSkillsSection() {
                   Keahlian Utama
                 </h3>
                 <Badge variant="brand" mono>
-                  {PROFILE.skills.length} Skills
+                  {PROFILE.skills.length} Keahlian
                 </Badge>
               </div>
 
@@ -177,10 +177,10 @@ export function AboutSkillsSection() {
                     className="h-4 w-4 text-[#1F3D2B]"
                     aria-hidden="true"
                   />
-                  Tools &amp; Tech Stack
+                  Tools &amp; Teknologi
                 </h3>
                 <Badge variant="neutral" mono>
-                  Design &amp; Code
+                  Desain &amp; Kode
                 </Badge>
               </div>
 

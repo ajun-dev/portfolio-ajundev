@@ -14,8 +14,8 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
       "Aplikasi tabel data operasional dan pengiriman B2B yang bisa memuat 10.000 baris data tetap mulus pakai virtualisasi (~22 elemen DOM aktif, filter dan sortir di bawah 10 ms). Dilengkapi multi-sort (Shift+Klik), filter yang tersimpan di URL, aksi massal dengan Undo, panel detail bervalidasi Zod, monitor performa, serta ekspor CSV.",
     highlights: [
       "10.000 Baris Virtualized",
-      "Multi-Sort & URL Sync",
-      "Bulk Undo & Live Telemetry",
+      "Multi-Sort & Filter URL",
+      "Bulk Undo & Monitor Performa",
     ],
     image: "/images/projects/laju-data.png",
     imageAlt:
@@ -31,9 +31,9 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
     summary:
       "Papan Kanban 4 kolom untuk manajemen sprint tim dengan drag-and-drop yang bisa dipakai lewat mouse maupun keyboard (WCAG 2.2 AA). Sudah ada batas WIP, Undo/Redo hingga 30 langkah, Command Palette (Ctrl+K), filter lewat URL, serta impor dan ekspor data JSON atau CSV.",
     highlights: [
-      "Accessible DnD & WIP Limit",
-      "Undo/Redo & Ctrl+K Palette",
-      "OWASP CSV & OpenAPI 3.1",
+      "DnD Mouse & Keyboard",
+      "Undo/Redo & Ctrl+K",
+      "Ekspor CSV & JSON",
     ],
     image: "/images/projects/alur-kerja.png",
     imageAlt:
@@ -49,9 +49,9 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
     summary:
       "Galeri interaktif berisi 6 motif arsitektur dan kain tradisional Nusantara yang digambar langsung lewat HTML5 Canvas 60 FPS. Pengunjung bisa melihat catatan tiap motif, mengecek kontras warna WCAG 2.2 secara langsung, menyimpan koleksi favorit, sampai ekspor wallpaper PNG 1920×1080 dan token warna JSON.",
     highlights: [
-      "6 Procedural Canvas Engines",
-      "WCAG 2.2 Contrast & W3C Tokens",
-      "1920×1080 HD PNG Export",
+      "HTML5 Canvas 60 FPS",
+      "Cek Kontras WCAG 2.2",
+      "Ekspor PNG 1920×1080",
     ],
     image: "/images/projects/nusa-loka.png",
     imageAlt:
@@ -94,7 +94,11 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
     year: "2026",
     summary:
       "Web layanan laundry dengan kalkulator biaya kiloan (kelipatan 0,5 kg) dan satuan, jadwal antar-jemput plus nota digital, pelacak status cucian 5 tahap, serta panduan simbol perawatan kain ISO 3758.",
-    highlights: ["OpenAPI 3.1 & Zod", "5-Stage Order Tracker", "ISO 3758 SVG"],
+    highlights: [
+      "Validasi Zod & OpenAPI",
+      "Pelacak 5 Tahap",
+      "Panduan Simbol Kain",
+    ],
     image: "/images/projects/bilasrapi.png",
     imageAlt:
       "Pratinjau tampilan website layanan laundry modern BilasRapi dengan kalkulator kiloan & satuan, pelacak cucian, dan panduan ISO 3758",
@@ -108,7 +112,7 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
     year: "2026",
     summary:
       "Atlas interaktif untuk anak usia 6 sampai 10 tahun lengkap dengan filter benua, kuis bendera dan ibu kota, serta paspor penjelajah untuk mengumpulkan stiker. Dibuat ramah layar sentuh dan tetap bisa dibuka saat offline.",
-    highlights: ["Kuis Interaktif", "Paspor & Stiker", "Mode Luring"],
+    highlights: ["Kuis Interaktif", "Paspor & Stiker", "Bisa Dipakai Offline"],
     image: "/images/projects/jelajah-dunia.png",
     imageAlt:
       "Pratinjau tampilan website atlas interaktif, kuis bendera & ibu kota, serta paspor penjelajah anak JelajahDunia",

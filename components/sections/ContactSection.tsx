@@ -128,7 +128,7 @@ export function ContactSection() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           id="kontak-heading"
-          indexLabel="03 / Contact"
+          indexLabel="03 / Kontak"
           title={PROFILE.contact.heading}
           description={PROFILE.contact.description}
         />

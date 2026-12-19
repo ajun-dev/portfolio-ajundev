@@ -160,8 +160,8 @@ export function SelectedWorksSection() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           id="karya-heading"
-          indexLabel="01 / Selected Works"
-          title="Selected Works"
+          indexLabel="01 / Karya Pilihan"
+          title="Karya Pilihan"
           description="Beberapa proyek frontend yang sudah live di produksi dan studi kasus UI/UX di Figma. Klik langsung untuk coba demo atau lihat desainnya."
         />
 

@@ -97,7 +97,7 @@ export function HeroSection() {
           <dl className="mt-14 grid grid-cols-1 gap-4 border-t border-[#E5E7EB] pt-8 sm:grid-cols-3 sm:gap-8">
             <div>
               <dt className="font-mono text-xs uppercase tracking-wider text-[#6B7280]">
-                Role
+                Peran
               </dt>
               <dd className="mt-1 text-base font-semibold text-[#111827]">
                 {PROFILE.role}
@@ -105,7 +105,7 @@ export function HeroSection() {
             </div>
             <div>
               <dt className="font-mono text-xs uppercase tracking-wider text-[#6B7280]">
-                Core Focus
+                Fokus Utama
               </dt>
               <dd className="mt-1 text-base font-semibold text-[#111827]">
                 UI/UX Design, Design System &amp; Frontend Web
@@ -113,7 +113,7 @@ export function HeroSection() {
             </div>
             <div>
               <dt className="font-mono text-xs uppercase tracking-wider text-[#6B7280]">
-                Tools &amp; Tech Stack
+                Tools Utama
               </dt>
               <dd className="mt-1 text-base font-semibold text-[#111827]">
                 Figma, React, Next.js, TypeScript, Tailwind CSS &amp; Vercel
