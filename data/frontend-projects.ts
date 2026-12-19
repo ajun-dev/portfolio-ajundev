@@ -2,9 +2,27 @@ import type { FrontendProject } from "@/types/portfolio";
 
 /**
  * Daftar proyek Frontend Development (diurutkan berdasarkan hasil audit objektif
- * kompleksitas arsitektur, kualitas visual/UX, relevansi industri, dan standar produksi).
+ * kompleksitas performa & arsitektur, kualitas visual/UX, relevansi industri, dan standar produksi).
  */
 export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
+  {
+    id: "laju-data",
+    title: "LajuData",
+    techLabel: "React 19 · TypeScript · TanStack Virtual · Zod",
+    year: "2026",
+    summary:
+      "Konsol data operasional & pengiriman B2B berperforma tinggi dengan virtualisasi 10.000 baris (~22 node DOM aktif, komputasi filter/sort <10 ms), sortir multi-kolom (Shift+Klik), filter faset tersinkron URL, aksi massal dengan Undo, detail drawer tervalidasi Zod, telemetri performa langsung, dan ekspor CSV RFC 4180 aman OWASP.",
+    highlights: [
+      "10.000 Baris Virtualized",
+      "Multi-Sort & URL Sync",
+      "Bulk Undo & Live Telemetry",
+    ],
+    image: "/images/projects/laju-data.png",
+    imageAlt:
+      "Pratinjau konsol data operasional enterprise 10.000 baris ter-virtualisasi LajuData dengan KPI dinamis, filter faset, dan telemetri performa",
+    liveUrl: "https://laju-data.vercel.app",
+    repoUrl: "https://github.com/ajun-dev/laju-data",
+  },
   {
     id: "alur-kerja",
     title: "AlurKerja",
