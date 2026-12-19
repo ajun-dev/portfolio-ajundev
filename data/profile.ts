@@ -15,7 +15,6 @@ export const PROFILE: ProfileData = {
     src: "/images/personal/arjuna-seated.jpg",
     alt: "Potret monokrom editorial Arjuna Dwi Wijaksono duduk dengan pose tenang mengenakan jas hitam",
     caption: "UI/UX & Frontend · Sukabumi, ID",
-    frameCode: "01 / PORTRAIT",
   },
   aboutTitle:
     "Desain yang tenang terwujud penuh saat dieksekusi dengan kode yang rapi.",

@@ -80,18 +80,13 @@ export function HeroSection() {
                   className="object-cover object-top"
                 />
               </div>
-              <figcaption className="flex items-center justify-between gap-3 px-2 pt-3 pb-1">
-                <div>
-                  <p className="text-sm font-semibold text-[#111827]">
-                    {PROFILE.fullName}
-                  </p>
-                  <p className="font-mono text-xs text-[#6B7280]">
-                    {PROFILE.heroPortrait.caption}
-                  </p>
-                </div>
-                <span className="rounded border border-[#E5E7EB] bg-[#FAFAFA] px-2 py-1 font-mono text-[11px] font-medium text-[#4B5563]">
-                  {PROFILE.heroPortrait.frameCode}
-                </span>
+              <figcaption className="px-2 pt-3 pb-1">
+                <p className="text-sm font-semibold text-[#111827]">
+                  {PROFILE.fullName}
+                </p>
+                <p className="font-mono text-xs text-[#6B7280]">
+                  {PROFILE.heroPortrait.caption}
+                </p>
               </figcaption>
             </figure>
           </FadeInUp>

@@ -42,7 +42,6 @@ export interface PersonalPhoto {
   readonly src: string;
   readonly alt: string;
   readonly caption: string;
-  readonly frameCode: string;
 }
 
 export interface ProfileData {
