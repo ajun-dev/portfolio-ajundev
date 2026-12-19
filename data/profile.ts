@@ -42,6 +42,20 @@ export const PROFILE: ProfileData = {
         "Konsisten menerapkan TypeScript strict, kontras warna terukur, semantic HTML5, CSP hardening, dan alur CI/CD auto-deploy.",
     },
   ],
+  education: [
+    {
+      institution: "Universitas Ibn Khaldun Bogor",
+      status: "Mahasiswa Aktif · Saat Ini",
+      detail:
+        "Sedang menempuh pendidikan sarjana sembari aktif merancang proyek UI/UX dan membangun aplikasi web produksi.",
+    },
+    {
+      institution: "SMK Informatika CBI",
+      status: "Lulus",
+      detail:
+        "Menyelesaikan pendidikan kejuruan bidang informatika sebagai fondasi pemrograman web dan rekayasa perangkat lunak.",
+    },
+  ],
   principles: [
     {
       title: "User-Centered Clarity",

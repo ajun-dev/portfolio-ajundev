@@ -1,4 +1,10 @@
-import { CheckCircle2, Compass, Layers, PenTool } from "lucide-react";
+import {
+  CheckCircle2,
+  Compass,
+  GraduationCap,
+  Layers,
+  PenTool,
+} from "lucide-react";
 import { PROFILE } from "@/data/profile";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Badge } from "@/components/ui/Badge";
@@ -67,6 +73,37 @@ export function AboutSkillsSection() {
                   </p>
                 ))}
               </div>
+            </div>
+
+            {/* Education */}
+            <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 sm:p-8">
+              <h3 className="flex items-center gap-2 text-base font-semibold text-[#111827]">
+                <GraduationCap
+                  className="h-4 w-4 text-[#1F3D2B]"
+                  aria-hidden="true"
+                />
+                Pendidikan
+              </h3>
+              <ol className="mt-5 space-y-4">
+                {PROFILE.education.map((edu) => (
+                  <li
+                    key={edu.institution}
+                    className="border-l-2 border-[#C5D9CD] pl-4"
+                  >
+                    <div className="flex flex-wrap items-baseline justify-between gap-2">
+                      <h4 className="text-base font-semibold text-[#111827]">
+                        {edu.institution}
+                      </h4>
+                      <span className="rounded bg-[#EDF4F0] px-2 py-0.5 font-mono text-[11px] font-medium text-[#1F3D2B]">
+                        {edu.status}
+                      </span>
+                    </div>
+                    <p className="mt-1 text-sm leading-relaxed text-[#4B5563]">
+                      {edu.detail}
+                    </p>
+                  </li>
+                ))}
+              </ol>
             </div>
 
             {/* Design Principles */}

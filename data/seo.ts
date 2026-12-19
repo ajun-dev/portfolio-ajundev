@@ -51,6 +51,16 @@ export function buildPortfolioJsonLd(): Record<string, unknown> {
           addressCountry: "ID",
         },
         sameAs: [PROFILE.contact.githubUrl, PROFILE.contact.instagramUrl],
+        alumniOf: [
+          {
+            "@type": "CollegeOrUniversity",
+            name: "Universitas Ibn Khaldun Bogor",
+          },
+          {
+            "@type": "EducationalOrganization",
+            name: "SMK Informatika CBI",
+          },
+        ],
         knowsAbout: [
           "UI/UX Design",
           "Design System",

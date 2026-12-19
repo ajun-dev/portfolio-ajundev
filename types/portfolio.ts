@@ -60,6 +60,11 @@ export interface ProfileData {
     readonly label: string;
     readonly detail: string;
   }[];
+  readonly education: readonly {
+    readonly institution: string;
+    readonly status: string;
+    readonly detail: string;
+  }[];
   readonly principles: readonly {
     readonly title: string;
     readonly description: string;
