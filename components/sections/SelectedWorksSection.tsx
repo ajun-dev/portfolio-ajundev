@@ -82,13 +82,16 @@ function mapUiUxToUnified(
 function buildCuratedAllWorks(): readonly UnifiedWorkItem[] {
   const frontend = mapFrontendToUnified();
   const uiUx = mapUiUxToUnified(PROJECTS);
-  // 4 karya pertama di tab "Semua Karya" menampilkan 2 Frontend terkuat + 2 UI/UX terkuat
-  return [
-    ...frontend.slice(0, 2),
-    ...uiUx.slice(0, 2),
-    ...frontend.slice(2),
-    ...uiUx.slice(2),
-  ];
+  // Selang-seling per baris (grid 2 kolom desktop): kolom kiri Frontend, kolom kanan UI/UX
+  const interleaved: UnifiedWorkItem[] = [];
+  const maxPairs = Math.max(frontend.length, uiUx.length);
+
+  for (let i = 0; i < maxPairs; i += 1) {
+    if (frontend[i]) interleaved.push(frontend[i]);
+    if (uiUx[i]) interleaved.push(uiUx[i]);
+  }
+
+  return interleaved;
 }
 
 export function SelectedWorksSection() {
