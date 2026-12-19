@@ -24,10 +24,10 @@ export const PROFILE: ProfileData = {
   ],
   careerHighlights: [
     {
-      metric: "4 Web Live",
+      metric: "5 Web Live",
       label: "Aplikasi Produksi di Vercel",
       detail:
-        "BilasRapi, ClearLedger, JelajahDunia, dan RuangSeduh — lengkap dengan source code GitHub, validasi Zod, serta pengujian otomatis Vitest.",
+        "AlurKerja, ClearLedger, RuangSeduh, BilasRapi, dan JelajahDunia — lengkap dengan source code GitHub, validasi Zod, serta pengujian otomatis Vitest.",
     },
     {
       metric: "2 Studi Kasus",

@@ -1,22 +1,27 @@
 import type { FrontendProject } from "@/types/portfolio";
 
 /**
- * Daftar proyek Frontend Development (format visual + deskripsi ringkas + tautan langsung).
+ * Daftar proyek Frontend Development (diurutkan berdasarkan hasil audit objektif
+ * kompleksitas arsitektur, kualitas visual/UX, relevansi industri, dan standar produksi).
  */
 export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
   {
-    id: "bilasrapi",
-    title: "BilasRapi",
-    techLabel: "React · TypeScript · Tailwind · Zod",
+    id: "alur-kerja",
+    title: "AlurKerja",
+    techLabel: "React 19 · TypeScript · @dnd-kit · Zod",
     year: "2026",
     summary:
-      "Aplikasi web layanan laundry modern dengan kalkulator estimasi kiloan (kelipatan 0,5 kg) & satuan, penjadwalan antar-jemput dengan nota digital, pelacak status 5 tahap, dan panduan simbol kain ISO 3758.",
-    highlights: ["OpenAPI 3.1 & Zod", "5-Stage Order Tracker", "ISO 3758 SVG"],
-    image: "/images/projects/bilasrapi.png",
+      "Ruang kerja B2B SaaS papan Kanban & manajemen sprint 4 kolom dengan drag-and-drop pointer/keyboard aksesibel (WCAG 2.2 AA), indikator batas WIP, riwayat Undo/Redo 30 snapshot, Command Palette (Ctrl+K), filter tersinkron URL, serta ekspor/impor JSON & CSV RFC 4180 aman OWASP.",
+    highlights: [
+      "Accessible DnD & WIP Limit",
+      "Undo/Redo & Ctrl+K Palette",
+      "OWASP CSV & OpenAPI 3.1",
+    ],
+    image: "/images/projects/alur-kerja.png",
     imageAlt:
-      "Pratinjau tampilan website layanan laundry modern BilasRapi dengan kalkulator kiloan & satuan, pelacak cucian, dan panduan ISO 3758",
-    liveUrl: "https://bilasrapi-taupe.vercel.app",
-    repoUrl: "https://github.com/ajun-dev/bilasrapi",
+      "Pratinjau ruang kerja papan Kanban dan manajemen sprint B2B SaaS AlurKerja dengan 4 kolom, progres story point, dan batas WIP",
+    liveUrl: "https://alur-kerja.vercel.app",
+    repoUrl: "https://github.com/ajun-dev/alur-kerja",
   },
   {
     id: "clearledger",
@@ -33,20 +38,6 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
     repoUrl: "https://github.com/ajun-dev/clearledger",
   },
   {
-    id: "jelajah-dunia",
-    title: "JelajahDunia",
-    techLabel: "React · TypeScript · Tailwind · Zod",
-    year: "2026",
-    summary:
-      "Atlas interaktif edukatif untuk anak usia 6–10 tahun dilengkapi filter benua, kuis bendera & ibu kota, koleksi paspor penjelajah, serta dukungan mode luring otomatis yang ramah layar sentuh.",
-    highlights: ["Kuis Interaktif", "Paspor & Stiker", "Mode Luring"],
-    image: "/images/projects/jelajah-dunia.png",
-    imageAlt:
-      "Pratinjau tampilan website atlas interaktif, kuis bendera & ibu kota, serta paspor penjelajah anak JelajahDunia",
-    liveUrl: "https://jelajah-dunia.vercel.app",
-    repoUrl: "https://github.com/ajun-dev/jelajah-dunia",
-  },
-  {
     id: "ruangseduh",
     title: "RuangSeduh",
     techLabel: "React · TypeScript · Tailwind · Zod",
@@ -59,5 +50,33 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
       "Pratinjau tampilan website pemesanan kedai kopi spesialti Indonesia dan kalkulator rasio seduh manual RuangSeduh",
     liveUrl: "https://ruangseduh-three.vercel.app",
     repoUrl: "https://github.com/ajun-dev/ruangseduh",
+  },
+  {
+    id: "bilasrapi",
+    title: "BilasRapi",
+    techLabel: "React · TypeScript · Tailwind · Zod",
+    year: "2026",
+    summary:
+      "Aplikasi web layanan laundry modern dengan kalkulator estimasi kiloan (kelipatan 0,5 kg) & satuan, penjadwalan antar-jemput dengan nota digital, pelacak status 5 tahap, dan panduan simbol kain ISO 3758.",
+    highlights: ["OpenAPI 3.1 & Zod", "5-Stage Order Tracker", "ISO 3758 SVG"],
+    image: "/images/projects/bilasrapi.png",
+    imageAlt:
+      "Pratinjau tampilan website layanan laundry modern BilasRapi dengan kalkulator kiloan & satuan, pelacak cucian, dan panduan ISO 3758",
+    liveUrl: "https://bilasrapi-taupe.vercel.app",
+    repoUrl: "https://github.com/ajun-dev/bilasrapi",
+  },
+  {
+    id: "jelajah-dunia",
+    title: "JelajahDunia",
+    techLabel: "React · TypeScript · Tailwind · Zod",
+    year: "2026",
+    summary:
+      "Atlas interaktif edukatif untuk anak usia 6–10 tahun dilengkapi filter benua, kuis bendera & ibu kota, koleksi paspor penjelajah, serta dukungan mode luring otomatis yang ramah layar sentuh.",
+    highlights: ["Kuis Interaktif", "Paspor & Stiker", "Mode Luring"],
+    image: "/images/projects/jelajah-dunia.png",
+    imageAlt:
+      "Pratinjau tampilan website atlas interaktif, kuis bendera & ibu kota, serta paspor penjelajah anak JelajahDunia",
+    liveUrl: "https://jelajah-dunia.vercel.app",
+    repoUrl: "https://github.com/ajun-dev/jelajah-dunia",
   },
 ];

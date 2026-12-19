@@ -93,7 +93,7 @@ export function buildPortfolioJsonLd(): Record<string, unknown> {
         isPartOf: { "@id": websiteId },
         mainEntity: { "@id": personId },
         inLanguage: "id-ID",
-        dateModified: "2026-12-19",
+        dateModified: "2026-12-20",
       },
       {
         "@type": "ItemList",

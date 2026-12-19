@@ -95,7 +95,7 @@ export default function OpenGraphImage() {
         >
           <div style={{ display: "flex", gap: 28 }}>
             <span style={{ fontWeight: 700, color: "#1F3D2B" }}>
-              4 Web Live di Vercel
+              5 Web Live di Vercel
             </span>
             <span>·</span>
             <span style={{ fontWeight: 700, color: "#1F3D2B" }}>
