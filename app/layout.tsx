@@ -26,6 +26,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
+  verification: {
+    google: "dEJMxnh-6QpTNwIcrwBKL-NrqEYN_a2SkPYXbsGXp0M",
+  },
   title: {
     default: `${PROFILE.fullName} (AjunDev) — ${PROFILE.role}`,
     template: `%s | ${PROFILE.fullName} (AjunDev)`,
