@@ -36,7 +36,7 @@ export function Navbar() {
         {/* Brand Logo */}
         <Link
           href="/"
-          aria-label={`${PROFILE.brandMark} (${PROFILE.fullName}) — Kembali ke beranda`}
+          aria-label={`${PROFILE.brandMark} (${PROFILE.fullName}), kembali ke beranda`}
           className="inline-flex min-h-[44px] items-center rounded-lg px-1 text-xl font-bold tracking-tight text-[#111827] transition-colors hover:text-[#1F3D2B]"
         >
           <span>AjunDev</span>

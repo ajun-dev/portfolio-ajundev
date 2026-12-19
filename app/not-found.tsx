@@ -11,8 +11,8 @@ export default function NotFound() {
         Halaman tidak ditemukan
       </h1>
       <p className="mt-4 text-base leading-relaxed text-[#4B5563]">
-        Tautan yang Anda tuju mungkin sudah dipindahkan atau tidak tersedia.
-        Silakan kembali ke beranda untuk melihat karya pilihan.
+        Halaman yang kamu cari mungkin sudah dipindahkan atau tidak tersedia.
+        Balik ke beranda saja untuk lihat daftar karyanya.
       </p>
       <Link
         href="/"

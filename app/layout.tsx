@@ -30,11 +30,11 @@ export const metadata: Metadata = {
     google: "dEJMxnh-6QpTNwIcrwBKL-NrqEYN_a2SkPYXbsGXp0M",
   },
   title: {
-    default: `${PROFILE.fullName} (AjunDev) — ${PROFILE.role}`,
+    default: `${PROFILE.fullName} (AjunDev), ${PROFILE.role}`,
     template: `%s | ${PROFILE.fullName} (AjunDev)`,
   },
   description:
-    "Portofolio resmi Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer yang berdomisili di Sukabumi, Jawa Barat. Menampilkan 7 aplikasi web produksi (LajuData, AlurKerja, NusaLoka, ClearLedger, RuangSeduh, BilasRapi, JelajahDunia) dan studi kasus UI/UX Figma.",
+    "Portofolio Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer dari Sukabumi, Jawa Barat. Berisi 7 aplikasi web live (LajuData, AlurKerja, NusaLoka, ClearLedger, RuangSeduh, BilasRapi, JelajahDunia) dan 3 studi kasus UI/UX Figma (MedikaLoka, Sena, Toko Anjani).",
   applicationName: "AjunDev Portfolio",
   authors: [
     {
@@ -65,6 +65,7 @@ export const metadata: Metadata = {
     "RuangSeduh",
     "BilasRapi",
     "JelajahDunia",
+    "MedikaLoka",
     "Sena",
     "Toko Anjani",
   ],
@@ -80,19 +81,19 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: `${PROFILE.fullName} (AjunDev) — ${PROFILE.role}`,
+    title: `${PROFILE.fullName} (AjunDev), ${PROFILE.role}`,
     description:
-      "Portofolio resmi Arjuna Dwi Wijaksono (AjunDev). Membangun antarmuka web yang rapi, responsif, dan nyaman dipakai — 7 aplikasi web produksi + 2 studi kasus UI/UX Figma.",
+      "Portofolio Arjuna Dwi Wijaksono (AjunDev). Merancang dan membangun tampilan web yang rapi, responsif, dan nyaman dipakai, dengan 7 aplikasi web live dan 3 studi kasus UI/UX Figma.",
     url: "https://portfolio-ajundev.vercel.app",
-    siteName: "AjunDev — Arjuna Dwi Wijaksono",
+    siteName: "AjunDev, Arjuna Dwi Wijaksono",
     locale: "id_ID",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: `${PROFILE.fullName} (AjunDev) — ${PROFILE.role}`,
+    title: `${PROFILE.fullName} (AjunDev), ${PROFILE.role}`,
     description:
-      "Portofolio resmi Arjuna Dwi Wijaksono (AjunDev) — 7 aplikasi web live di Vercel dan 2 studi kasus UI/UX Figma.",
+      "Portofolio Arjuna Dwi Wijaksono (AjunDev), berisi 7 aplikasi web live di Vercel dan 3 studi kasus UI/UX Figma.",
   },
 };
 

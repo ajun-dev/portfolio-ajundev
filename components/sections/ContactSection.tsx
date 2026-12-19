@@ -69,14 +69,14 @@ export function ContactSection() {
     const cleanMessage = sanitizeText(values.message);
 
     if (cleanName.length < 2) {
-      nextErrors.name = "Masukkan nama lengkap Anda (minimal 2 karakter).";
+      nextErrors.name = "Tulis namamu dulu ya (minimal 2 karakter).";
     }
     if (!EMAIL_PATTERN.test(cleanEmail)) {
-      nextErrors.email = "Masukkan alamat email yang valid.";
+      nextErrors.email = "Format emailnya belum valid.";
     }
     if (cleanMessage.length < 10) {
       nextErrors.message =
-        "Tuliskan rincian singkat kebutuhan atau kolaborasi (minimal 10 karakter).";
+        "Tulis sedikit detail pesannya dulu (minimal 10 karakter).";
     }
 
     return nextErrors;
@@ -266,11 +266,11 @@ export function ContactSection() {
                     />
                     <div>
                       <h3 className="text-base font-semibold text-[#111827]">
-                        Draf pesan Anda telah siap dikirim
+                        Draf pesan sudah siap dikirim
                       </h3>
                       <p className="mt-1 text-sm leading-relaxed text-[#374151]">
-                        Pilih kirim langsung lewat WhatsApp atau aplikasi email
-                        Anda dengan isi pesan yang sudah terisi otomatis.
+                        Pilih mau kirim lewat WhatsApp atau email, isi pesannya
+                        sudah otomatis terisi.
                       </p>
                     </div>
                   </div>
@@ -336,7 +336,7 @@ export function ContactSection() {
                         aria-describedby={
                           errors.name ? "kontak-nama-error" : undefined
                         }
-                        placeholder="Contoh: Raka Pratama"
+                        placeholder="Nama kamu"
                         className={`min-h-[44px] w-full rounded-lg border bg-white px-3.5 text-base text-[#111827] placeholder:text-[#6B7280] transition-colors ${
                           errors.name
                             ? "border-[#B91C1C] bg-[#FEF2F2]/40"
@@ -383,7 +383,7 @@ export function ContactSection() {
                         aria-describedby={
                           errors.email ? "kontak-email-error" : undefined
                         }
-                        placeholder="nama@perusahaan.com"
+                        placeholder="email@kamu.com"
                         className={`min-h-[44px] w-full rounded-lg border bg-white px-3.5 text-base text-[#111827] placeholder:text-[#6B7280] transition-colors ${
                           errors.email
                             ? "border-[#B91C1C] bg-[#FEF2F2]/40"
@@ -409,7 +409,7 @@ export function ContactSection() {
                       htmlFor="kontak-pesan"
                       className="mb-1.5 block text-sm font-semibold text-[#111827]"
                     >
-                      Ringkasan Kebutuhan atau Proyek
+                      Pesan atau Detail Proyek
                     </label>
                     <textarea
                       id="kontak-pesan"
@@ -430,7 +430,7 @@ export function ContactSection() {
                       aria-describedby={
                         errors.message ? "kontak-pesan-error" : undefined
                       }
-                      placeholder="Tuliskan info lowongan, jadwal wawancara, atau kebutuhan proyek UI/UX maupun frontend..."
+                      placeholder="Ceritakan singkat soal lowongan, jadwal ngobrol, atau proyek yang lagi dikerjakan..."
                       className={`w-full rounded-lg border bg-white p-3.5 text-base text-[#111827] placeholder:text-[#6B7280] transition-colors ${
                         errors.message
                           ? "border-[#B91C1C] bg-[#FEF2F2]/40"
@@ -452,7 +452,7 @@ export function ContactSection() {
                   {/* Submit Button */}
                   <div className="flex flex-wrap items-center justify-between gap-4 pt-1">
                     <p className="font-mono text-xs text-[#6B7280]">
-                      Estimasi balasan: 1×24 jam kerja
+                      Biasanya dibalas dalam 1×24 jam
                     </p>
                     <button
                       type="submit"

@@ -78,10 +78,10 @@ export function buildPortfolioJsonLd(): Record<string, unknown> {
         "@type": "WebSite",
         "@id": websiteId,
         url: SITE_URL,
-        name: "Arjuna Dwi Wijaksono (AjunDev) — Portfolio",
+        name: "Arjuna Dwi Wijaksono (AjunDev), Portfolio",
         alternateName: ["AjunDev Portfolio", "Portofolio Arjuna Dwi Wijaksono"],
         description:
-          "Website portofolio resmi Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer.",
+          "Website portofolio Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer dari Sukabumi, Jawa Barat.",
         inLanguage: "id-ID",
         publisher: { "@id": personId },
       },
@@ -89,7 +89,7 @@ export function buildPortfolioJsonLd(): Record<string, unknown> {
         "@type": "ProfilePage",
         "@id": `${SITE_URL}/#profilepage`,
         url: SITE_URL,
-        name: "Arjuna Dwi Wijaksono (AjunDev) — UI/UX Designer & Frontend Developer",
+        name: "Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer",
         isPartOf: { "@id": websiteId },
         mainEntity: { "@id": personId },
         inLanguage: "id-ID",
@@ -98,7 +98,7 @@ export function buildPortfolioJsonLd(): Record<string, unknown> {
       {
         "@type": "ItemList",
         "@id": `${SITE_URL}/#selected-works`,
-        name: "Selected Works — Arjuna Dwi Wijaksono (AjunDev)",
+        name: "Selected Works, Arjuna Dwi Wijaksono (AjunDev)",
         numberOfItems: allWorks.length,
         itemListElement: allWorks.map((work, index) => ({
           "@type": "ListItem",

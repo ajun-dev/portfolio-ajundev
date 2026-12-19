@@ -2,10 +2,10 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Arjuna Dwi Wijaksono (AjunDev) — UI/UX Designer & Frontend Developer",
+    name: "Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer",
     short_name: "AjunDev",
     description:
-      "Portofolio resmi Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer yang berdomisili di Sukabumi, Jawa Barat.",
+      "Portofolio Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer dari Sukabumi, Jawa Barat.",
     start_url: "/",
     display: "standalone",
     background_color: "#F9F8F5",

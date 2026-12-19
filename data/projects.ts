@@ -12,7 +12,7 @@ export const PROJECTS: readonly UiUxProject[] = [
     year: "2026",
     filterCategory: "mobile-web",
     summary:
-      "Studi kasus aplikasi Android Material Design 3 untuk telemedisin, janji dokter spesialis, konsultasi chat, resep digital, rekam medis, dan pengingat obat: 13 layar interaktif + Filter Bottom Sheet overlay, 65 Figma Variables (Primitives & Semantic Tokens), 8 Component Sets, Smart Animate M3 motion, serta kepatuhan kontras WCAG 2.2 AA.",
+      "Desain aplikasi Android Material Design 3 untuk layanan telemedisin, janji dokter spesialis, konsultasi chat, resep digital, rekam medis, dan pengingat obat. Terdiri dari 13 layar interaktif + Filter Bottom Sheet overlay, 65 Figma Variables (Primitives & Semantic Tokens), 8 Component Sets, animasi Smart Animate, serta kontras sesuai WCAG 2.2 AA.",
     highlights: [
       "Android Material 3",
       "13 Layar Interaktif",

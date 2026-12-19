@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const alt =
-  "Arjuna Dwi Wijaksono — UI/UX Designer & Frontend Developer Portfolio";
+  "Arjuna Dwi Wijaksono, UI/UX Designer & Frontend Developer Portfolio";
 export const size = {
   width: 1200,
   height: 630,
@@ -69,7 +69,7 @@ export default function OpenGraphImage() {
               maxWidth: 940,
             }}
           >
-            Membangun antarmuka web yang rapi, responsif, dan nyaman dipakai.
+            Merancang dan membangun tampilan web yang rapi, responsif, dan nyaman dipakai.
           </div>
           <div
             style={{
@@ -78,7 +78,7 @@ export default function OpenGraphImage() {
               lineHeight: 1.4,
             }}
           >
-            Arjuna Dwi Wijaksono — UI/UX Designer &amp; Frontend Developer
+            Arjuna Dwi Wijaksono, UI/UX Designer &amp; Frontend Developer
           </div>
         </div>
 
@@ -99,7 +99,7 @@ export default function OpenGraphImage() {
             </span>
             <span>·</span>
             <span style={{ fontWeight: 700, color: "#1F3D2B" }}>
-              2 Studi Kasus Figma
+              3 Studi Kasus Figma
             </span>
             <span>·</span>
             <span>React · Next.js · TypeScript · Tailwind</span>

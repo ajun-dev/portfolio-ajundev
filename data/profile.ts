@@ -5,41 +5,40 @@ export const PROFILE: ProfileData = {
   brandMark: "AjunDev.",
   role: "UI/UX Designer & Frontend Developer",
   location: "Sukabumi, Jawa Barat",
-  availabilityLabel: "Tersedia untuk Full-Time · Magang · Remote",
+  availabilityLabel: "Terbuka untuk Full-Time · Magang · Remote",
   heroHeadline:
-    "Membangun antarmuka web yang rapi, responsif, dan nyaman dipakai.",
+    "Merancang dan membangun tampilan web yang rapi, responsif, dan nyaman dipakai.",
   heroSubheadline:
-    "Saya Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer yang berdomisili di Sukabumi, Jawa Barat. Saya menjembatani riset pengguna, Design System berbasis tokens, hingga implementasi aplikasi web modern dengan React, Next.js, TypeScript, dan Tailwind CSS.",
+    "Halo, saya Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer dari Sukabumi, Jawa Barat. Saya biasa merancang tampilan produk di Figma lalu langsung membangunnya ke kode dengan React, Next.js, TypeScript, dan Tailwind CSS.",
   heroPortrait: {
     id: "arjuna-seated",
     src: "/images/personal/arjuna-seated.jpg",
-    alt: "Potret monokrom editorial Arjuna Dwi Wijaksono duduk dengan pose tenang mengenakan jas hitam",
+    alt: "Potret monokrom Arjuna Dwi Wijaksono duduk dengan jas hitam",
     caption: "UI/UX & Frontend · Sukabumi, ID",
   },
-  aboutTitle:
-    "Desain yang rapi terasa manfaatnya saat dibangun dengan kode yang solid.",
+  aboutTitle: "Dari desain di Figma, langsung jalan rapi di browser.",
   aboutParagraphs: [
-    "Sebagai UI/UX Designer sekaligus Frontend Developer, saya percaya produk digital yang baik tidak hanya terlihat rapi di kanvas Figma, tetapi juga terasa ringan, responsif, dan konsisten saat digunakan langsung di browser.",
-    "Dalam setiap proyek — mulai dari aplikasi mobile e-commerce, alur booking layanan, dashboard keuangan, hingga aplikasi web produksi — saya memadukan metode Design Thinking, Design System berbasis variable tokens, serta arsitektur frontend TypeScript yang teruji dan mudah dipelihara.",
+    "Saya mengerjakan UI/UX sekaligus frontend, jadi desain yang saya buat di Figma bisa langsung dibangun ke kode dengan rapi tanpa banyak selisih di detailnya.",
+    "Sehari-hari saya menangani mulai dari penyusunan alur layar, komponen dan variable tokens di Figma, sampai implementasi aplikasinya memakai React, Next.js, TypeScript, dan Tailwind CSS.",
   ],
   careerHighlights: [
     {
       metric: "7 Web Live",
-      label: "Aplikasi Produksi di Vercel",
+      label: "Aplikasi Web di Vercel",
       detail:
-        "LajuData, AlurKerja, NusaLoka, ClearLedger, RuangSeduh, BilasRapi, dan JelajahDunia — lengkap dengan source code GitHub, validasi Zod, serta pengujian otomatis Vitest.",
+        "LajuData, AlurKerja, NusaLoka, ClearLedger, RuangSeduh, BilasRapi, dan JelajahDunia. Semua dilengkapi repo GitHub, validasi Zod, dan pengujian Vitest.",
     },
     {
       metric: "3 Studi Kasus",
-      label: "End-to-End UI/UX Figma",
+      label: "Desain UI/UX di Figma",
       detail:
-        "MedikaLoka (Android Material Design 3, 13 layar interaktif & 65 Figma Variables), Sena (web bengkel 47 variable tokens), dan Toko Anjani (Mobile & Admin Web).",
+        "MedikaLoka (Android Material Design 3, 13 layar interaktif, dan 65 Figma Variables), Sena (web bengkel dengan 47 variable tokens), serta Toko Anjani (Mobile & Admin Web).",
     },
     {
       metric: "WCAG 2.2 AA",
-      label: "Standar Aksesibilitas & Kualitas",
+      label: "Rapi di Desain & Kode",
       detail:
-        "Konsisten menerapkan TypeScript strict, kontras warna terukur, semantic HTML5, CSP hardening, dan alur CI/CD auto-deploy.",
+        "Terbiasa menjaga kontras warna yang jelas, TypeScript strict, HTML semantik, pengaturan keamanan CSP, dan alur auto-deploy ke Vercel.",
     },
   ],
   education: [
@@ -47,62 +46,62 @@ export const PROFILE: ProfileData = {
       institution: "Universitas Ibn Khaldun Bogor",
       status: "Mahasiswa Aktif · Saat Ini",
       detail:
-        "Sedang menempuh pendidikan sarjana sembari aktif merancang proyek UI/UX dan membangun aplikasi web produksi.",
+        "Sedang kuliah sarjana sambil rutin mengerjakan studi kasus UI/UX dan membangun proyek aplikasi web.",
     },
     {
       institution: "SMK Informatika CBI",
       status: "Lulus",
       detail:
-        "Menyelesaikan pendidikan kejuruan bidang informatika sebagai fondasi pemrograman web dan rekayasa perangkat lunak.",
+        "Lulus dari jurusan informatika, tempat saya mulai belajar dasar pemrograman web dan rekayasa perangkat lunak.",
     },
   ],
   principles: [
     {
-      title: "User-Centered Clarity",
+      title: "Alur yang Jelas & Mudah Dipahami",
       description:
-        "Menyederhanakan alur kompleks menjadi pengalaman yang intuitif berdasarkan riset pengguna dan usability evaluation.",
+        "Menghindari langkah yang berbelit supaya pengguna langsung paham apa yang perlu diklik tanpa harus menebak.",
     },
     {
-      title: "Systematic Design-to-Code",
+      title: "Konsisten dari Figma ke Kode",
       description:
-        "Menerapkan 8pt grid system, semantic color tokens, dan reusable components yang konsisten dari Figma hingga production code.",
+        "Memakai grid 8pt, color tokens, dan komponen yang sama dari tahap desain sampai coding, sehingga hasil di browser sesuai dengan desainnya.",
     },
     {
-      title: "Accessible & Performance-First",
+      title: "Ringan & Nyaman untuk Semua Pengguna",
       description:
-        "Mematuhi standar kontras WCAG 2.2 AA, touch target minimal 44×44 px, semantic HTML5, dan keyboard navigation yang jelas.",
+        "Menjaga kontras teks sesuai standar WCAG 2.2 AA, ukuran tombol minimal 44×44 px, cepat dimuat, dan tetap lancar dipakai lewat keyboard.",
     },
   ],
   skills: [
     {
       name: "UI/UX Design",
       detail:
-        "Perancangan antarmuka web & mobile yang bersih, responsif, dan berorientasi pada task flow pengguna.",
+        "Merancang tampilan web dan mobile yang rapi, responsif, dan jelas alur pakainya.",
     },
     {
       name: "Design System",
       detail:
-        "Penyusunan variable tokens, tipografi, reusable components, dan dokumentasi developer handoff.",
+        "Menyusun variable tokens, skala tipografi, komponen bervarian, dan panduan handoff ke developer.",
     },
     {
       name: "Wireframing & Prototyping",
       detail:
-        "Pemetaan information architecture, user flow, hingga interactive prototype Smart Animate untuk simulasi alur produk nyata.",
+        "Menyusun struktur informasi, alur pengguna, sampai prototipe interaktif Smart Animate untuk menguji skenario pemakaian.",
     },
     {
       name: "Usability Testing",
       detail:
-        "Pengujian task scenario untuk mengidentifikasi friction dan memvalidasi solusi desain secara objektif.",
+        "Menguji alur tugas langsung ke pengguna untuk menemukan bagian yang membingungkan dan merapikannya.",
     },
     {
       name: "Frontend Engineering",
       detail:
-        "Implementasi antarmuka responsif dan type-safe menggunakan React 19, Next.js App Router, TypeScript strict, Tailwind CSS, dan Zod.",
+        "Membangun antarmuka responsif dan type-safe menggunakan React 19, Next.js App Router, TypeScript strict, Tailwind CSS, dan Zod.",
     },
     {
       name: "Testing & Deployment",
       detail:
-        "Pengujian unit & integrasi (Vitest + React Testing Library), ESLint/Prettier, Git workflow, dan auto-deploy produksi di Vercel.",
+        "Menulis pengujian dengan Vitest dan React Testing Library, menjaga kerapian kode lewat ESLint/Prettier, serta auto-deploy ke Vercel.",
     },
   ],
   tools: [
@@ -110,36 +109,36 @@ export const PROFILE: ProfileData = {
       name: "Figma",
       category: "UI Design & Prototyping",
       description:
-        "UI design, variable tokens, auto-layout, component variants, dan interactive prototype Smart Animate.",
+        "Desain antarmuka, variable tokens, auto-layout, component variants, dan prototipe interaktif Smart Animate.",
     },
     {
       name: "Next.js & React",
       category: "Frontend Framework",
       description:
-        "Pengembangan web modern berbasis modular components, App Router, arsitektur berlapis, dan performa optimal.",
+        "Membangun aplikasi web dengan komponen modular, App Router, struktur rapi, dan performa ringan.",
     },
     {
       name: "TypeScript & Tailwind CSS",
       category: "Code & Styling System",
       description:
-        "Type-safe frontend codebase dengan validasi skema Zod serta implementasi semantic design tokens yang konsisten.",
+        "Kode frontend yang aman dengan tipe data ketat, validasi Zod, serta styling yang konsisten dengan design tokens.",
     },
     {
       name: "Git, Vitest & Vercel",
       category: "Quality & Deployment",
       description:
-        "Kontrol versi Git/GitHub, pengujian otomatis Vitest & Testing Library, serta pipeline auto-deploy produksi di Vercel.",
+        "Pengelolaan versi di Git/GitHub, pengujian otomatis Vitest & Testing Library, serta deploy produksi di Vercel.",
     },
   ],
   contact: {
-    heading: "Mari berdiskusi tentang peluang kerja atau proyek berikutnya.",
+    heading: "Ada proyek atau peluang kerja? Yuk ngobrol dulu.",
     description:
-      "Sedang mencari UI/UX Designer atau Frontend Developer untuk posisi full-time, magang, remote, maupun kolaborasi produk digital? Kirim pesan singkat atau hubungi saya langsung melalui kontak di bawah ini.",
+      "Lagi cari UI/UX Designer atau Frontend Developer untuk full-time, magang, remote, atau kerja bareng di proyek digital? Kirim pesan lewat form di bawah atau langsung chat saya lewat WhatsApp dan email.",
     email: "arjunadwi.w07@gmail.com",
     whatsappNumber: "+6285174304536",
     whatsappDisplay: "0851-7430-4536",
     whatsappUrl:
-      "https://wa.me/6285174304536?text=Halo%20Arjuna%2C%20saya%20melihat%20portofolio%20AjunDev%20dan%20ingin%20berdiskusi%20lebih%20lanjut.",
+      "https://wa.me/6285174304536?text=Halo%20Arjuna%2C%20saya%20lihat%20portofolio%20AjunDev%20dan%20mau%20ngobrol%20lebih%20lanjut.",
     instagramUrl: "https://www.instagram.com/ajuunn07",
     instagramLabel: "Instagram",
     githubUrl: "https://github.com/ajun-dev",

@@ -110,7 +110,7 @@ export function AboutSkillsSection() {
             <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 sm:p-8">
               <h3 className="flex items-center gap-2 text-base font-semibold text-[#111827]">
                 <Compass className="h-4 w-4 text-[#1F3D2B]" aria-hidden="true" />
-                Design &amp; Engineering Principles
+                Cara Kerja &amp; Prinsip
               </h3>
               <div className="mt-5 space-y-4">
                 {PROFILE.principles.map((principle) => (
