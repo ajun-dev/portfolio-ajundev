@@ -67,11 +67,11 @@ export function WorkShowcaseCard({
 
       {/* Minimal Editorial Footer & Direct Links */}
       <div className="flex flex-1 flex-col justify-between gap-4 border-t border-[#F3F4F6] bg-white px-5 py-4 sm:px-6 sm:py-5">
-        <div className="flex items-baseline justify-between gap-3">
-          <h3 className="truncate text-base font-bold tracking-tight text-[#111827] sm:text-lg">
+        <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+          <h3 className="text-base font-bold tracking-tight text-[#111827] sm:text-lg">
             {title}
           </h3>
-          <p className="shrink-0 font-mono text-xs text-[#6B7280]">{meta}</p>
+          <p className="font-mono text-xs text-[#6B7280]">{meta}</p>
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
