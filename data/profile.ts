@@ -30,10 +30,10 @@ export const PROFILE: ProfileData = {
         "LajuData, AlurKerja, NusaLoka, ClearLedger, RuangSeduh, BilasRapi, dan JelajahDunia — lengkap dengan source code GitHub, validasi Zod, serta pengujian otomatis Vitest.",
     },
     {
-      metric: "2 Studi Kasus",
+      metric: "3 Studi Kasus",
       label: "End-to-End UI/UX Figma",
       detail:
-        "Toko Anjani (Mobile & Admin Web) dan Sena (7 halaman utama, 47 variable tokens, 3-step booking flow, dan prototype Smart Animate).",
+        "MedikaLoka (Android Material Design 3, 13 layar interaktif & 65 Figma Variables), Sena (web bengkel 47 variable tokens), dan Toko Anjani (Mobile & Admin Web).",
     },
     {
       metric: "WCAG 2.2 AA",

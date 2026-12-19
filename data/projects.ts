@@ -6,6 +6,36 @@ import type { UiUxProject } from "@/types/portfolio";
  */
 export const PROJECTS: readonly UiUxProject[] = [
   {
+    id: "medikaloka",
+    title: "MedikaLoka",
+    categoryLabel: "Android M3 Telemedicine App",
+    year: "2026",
+    filterCategory: "mobile-web",
+    summary:
+      "Studi kasus aplikasi Android Material Design 3 untuk telemedisin, janji dokter spesialis, konsultasi chat, resep digital, rekam medis, dan pengingat obat: 13 layar interaktif + Filter Bottom Sheet overlay, 65 Figma Variables (Primitives & Semantic Tokens), 8 Component Sets, Smart Animate M3 motion, serta kepatuhan kontras WCAG 2.2 AA.",
+    highlights: [
+      "Android Material 3",
+      "13 Layar Interaktif",
+      "Figma Variables & Smart Animate",
+      "WCAG 2.2 AA",
+    ],
+    image: "/images/projects/medikaloka.png",
+    imageAlt:
+      "Pratinjau antarmuka aplikasi Android Material Design 3 telemedisin, profil dokter, dan ruang konsultasi MedikaLoka",
+    links: [
+      {
+        label: "Prototype Interaktif",
+        url: "https://www.figma.com/proto/WOZ4EqNkghywenzv1PkvFg/MedikaLoka?node-id=8-5&starting-point-node-id=8-5&scaling=scale-down&content-scaling=fixed",
+        kind: "prototype",
+      },
+      {
+        label: "File Figma",
+        url: "https://www.figma.com/design/WOZ4EqNkghywenzv1PkvFg/MedikaLoka?node-id=4-2",
+        kind: "figma",
+      },
+    ],
+  },
+  {
     id: "sena",
     title: "Sena",
     categoryLabel: "Workshop Web & Design System",
