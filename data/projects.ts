@@ -12,7 +12,7 @@ export const PROJECTS: readonly UiUxProject[] = [
     year: "2026",
     filterCategory: "mobile-web",
     summary:
-      "Desain aplikasi Android Material Design 3 untuk layanan telemedisin, janji dokter spesialis, konsultasi chat, resep digital, rekam medis, dan pengingat obat. Terdiri dari 13 layar interaktif + Filter Bottom Sheet overlay, 65 Figma Variables (Primitives & Semantic Tokens), 8 Component Sets, animasi Smart Animate, serta kontras sesuai WCAG 2.2 AA.",
+      "Desain aplikasi Android Material Design 3 untuk telemedisin, janji dokter, konsultasi chat, resep digital, rekam medis, dan pengingat obat. Mencakup 13 layar interaktif + Filter Bottom Sheet, 65 Figma Variables, 8 Component Sets, animasi Smart Animate, dan kontras warna WCAG 2.2 AA.",
     highlights: [
       "Android Material 3",
       "13 Layar Interaktif",
@@ -42,7 +42,7 @@ export const PROJECTS: readonly UiUxProject[] = [
     year: "2026",
     filterCategory: "web-platform",
     summary:
-      "Desain web multi-halaman untuk platform manajemen bengkel & booking servis motor: 7 halaman utama, alur booking 3 langkah, live tracking sparepart, dashboard admin bengkel, dan Design System 47 variable tokens.",
+      "Desain web manajemen bengkel dan booking servis motor yang terdiri dari 7 halaman utama, alur booking 3 langkah, pantauan sparepart, serta dashboard admin. Dibangun dengan Design System berisi 47 variable tokens dan prototipe Smart Animate.",
     highlights: ["47 Variable Tokens", "3-Step Booking Flow", "Smart Animate"],
     image: "/images/projects/sena.png",
     imageAlt:
@@ -72,7 +72,7 @@ export const PROJECTS: readonly UiUxProject[] = [
     year: "2025",
     filterCategory: "mobile-web",
     summary:
-      "Perancangan UI/UX mobile e-commerce pelanggan dan dashboard admin web untuk toko kelontong dengan metode Design Thinking, mencakup alur checkout, pengiriman, serta pembayaran COD, transfer bank, dan QRIS.",
+      "Desain aplikasi mobile e-commerce pelanggan sekaligus dashboard admin web untuk toko kelontong. Mencakup alur belanja dari pilih produk, checkout, pengiriman, hingga pilihan bayar COD, transfer bank, dan QRIS.",
     highlights: ["Design Thinking", "Mobile + Admin Web", "Checkout & QRIS"],
     image: "/images/projects/toko-anjani.png",
     imageAlt:

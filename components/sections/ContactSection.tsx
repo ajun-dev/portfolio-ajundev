@@ -138,7 +138,7 @@ export function ContactSection() {
           <FadeInUp className="space-y-4 lg:col-span-5">
             <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 sm:p-8">
               <p className="font-mono text-xs font-medium uppercase tracking-wider text-[#6B7280]">
-                Direct Channels
+                Kontak Langsung
               </p>
 
               <div className="mt-5 space-y-3">
@@ -205,7 +205,7 @@ export function ContactSection() {
               {/* Social Buttons */}
               <div className="mt-6 border-t border-[#E5E7EB] pt-6">
                 <p className="mb-3 font-mono text-xs uppercase tracking-wider text-[#6B7280]">
-                  Social &amp; Code
+                  Sosial &amp; Kode
                 </p>
                 <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                   <a
@@ -250,7 +250,7 @@ export function ContactSection() {
           <FadeInUp delay={0.08} className="lg:col-span-7">
             <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 sm:p-8">
               <p className="font-mono text-xs font-medium uppercase tracking-wider text-[#6B7280]">
-                Quick Inquiry
+                Kirim Pesan Cepat
               </p>
 
               {status === "success" ? (

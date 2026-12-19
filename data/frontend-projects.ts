@@ -11,7 +11,7 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
     techLabel: "React 19 · TypeScript · TanStack Virtual · Zod",
     year: "2026",
     summary:
-      "Konsol data operasional & pengiriman B2B berperforma tinggi dengan virtualisasi 10.000 baris (~22 node DOM aktif, komputasi filter/sort <10 ms), sortir multi-kolom (Shift+Klik), filter faset tersinkron URL, aksi massal dengan Undo, detail drawer tervalidasi Zod, telemetri performa langsung, dan ekspor CSV RFC 4180 aman OWASP.",
+      "Aplikasi tabel data operasional dan pengiriman B2B yang bisa memuat 10.000 baris data tetap mulus pakai virtualisasi (~22 elemen DOM aktif, filter dan sortir di bawah 10 ms). Dilengkapi multi-sort (Shift+Klik), filter yang tersimpan di URL, aksi massal dengan Undo, panel detail bervalidasi Zod, monitor performa, serta ekspor CSV.",
     highlights: [
       "10.000 Baris Virtualized",
       "Multi-Sort & URL Sync",
@@ -29,7 +29,7 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
     techLabel: "React 19 · TypeScript · @dnd-kit · Zod",
     year: "2026",
     summary:
-      "Ruang kerja B2B SaaS papan Kanban & manajemen sprint 4 kolom dengan drag-and-drop pointer/keyboard aksesibel (WCAG 2.2 AA), indikator batas WIP, riwayat Undo/Redo 30 snapshot, Command Palette (Ctrl+K), filter tersinkron URL, serta ekspor/impor JSON & CSV RFC 4180 aman OWASP.",
+      "Papan Kanban 4 kolom untuk manajemen sprint tim dengan drag-and-drop yang bisa dipakai lewat mouse maupun keyboard (WCAG 2.2 AA). Sudah ada batas WIP, Undo/Redo hingga 30 langkah, Command Palette (Ctrl+K), filter lewat URL, serta impor dan ekspor data JSON atau CSV.",
     highlights: [
       "Accessible DnD & WIP Limit",
       "Undo/Redo & Ctrl+K Palette",
@@ -47,7 +47,7 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
     techLabel: "React 19 · TypeScript · HTML5 Canvas · Zod",
     year: "2026",
     summary:
-      "Galeri digital interaktif & atelier generatif 6 mahakarya arsitektur dan wastra Nusantara dengan perender prosedural High-DPI Canvas, titik anotasi kuratorial, audit kontras pigmen W3C WCAG 2.2 langsung, studio 60 FPS (ekspor wallpaper PNG 1920×1080 & W3C Design Tokens JSON), serta koleksi kurasi lokal.",
+      "Galeri interaktif berisi 6 motif arsitektur dan kain tradisional Nusantara yang digambar langsung lewat HTML5 Canvas 60 FPS. Pengunjung bisa melihat catatan tiap motif, mengecek kontras warna WCAG 2.2 secara langsung, menyimpan koleksi favorit, sampai ekspor wallpaper PNG 1920×1080 dan token warna JSON.",
     highlights: [
       "6 Procedural Canvas Engines",
       "WCAG 2.2 Contrast & W3C Tokens",
@@ -65,7 +65,7 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
     techLabel: "React · TypeScript · Recharts · Zod",
     year: "2026",
     summary:
-      "Dashboard manajemen keuangan pribadi multi-mata uang dengan sinkronisasi kurs langsung ECB, perhitungan rasio tabungan bersih, analitik arus kas 6 bulan, serta ekspor/impor transaksi CSV & JSON.",
+      "Dashboard pencatat keuangan pribadi multi-mata uang yang mengambil data kurs langsung dari ECB. Menampilkan perhitungan rasio tabungan, grafik arus kas 6 bulan dengan Recharts, serta fitur impor dan ekspor transaksi ke CSV atau JSON.",
     highlights: ["Kurs ECB Live", "Analitik Recharts", "Multi-Mata Uang"],
     image: "/images/projects/clearledger.png",
     imageAlt:
@@ -79,7 +79,7 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
     techLabel: "React · TypeScript · Tailwind · Zod",
     year: "2026",
     summary:
-      "Website pemesanan kedai kopi spesialti Indonesia dengan kustomisasi minuman (suhu, susu, tingkat gula), keranjang & struk ambil-di-kedai, serta kalkulator rasio seduh manual pour-over.",
+      "Web pemesanan kedai kopi spesialti Indonesia dengan pilihan racikan minuman (suhu, jenis susu, tingkat gula), keranjang belanja, dan struk ambil di tempat. Dilengkapi juga kalkulator rasio seduh manual pour-over.",
     highlights: ["Kustomisasi Menu", "Kalkulator Rasio Seduh", "Struk Digital"],
     image: "/images/projects/ruangseduh.png",
     imageAlt:
@@ -93,7 +93,7 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
     techLabel: "React · TypeScript · Tailwind · Zod",
     year: "2026",
     summary:
-      "Aplikasi web layanan laundry modern dengan kalkulator estimasi kiloan (kelipatan 0,5 kg) & satuan, penjadwalan antar-jemput dengan nota digital, pelacak status 5 tahap, dan panduan simbol kain ISO 3758.",
+      "Web layanan laundry dengan kalkulator biaya kiloan (kelipatan 0,5 kg) dan satuan, jadwal antar-jemput plus nota digital, pelacak status cucian 5 tahap, serta panduan simbol perawatan kain ISO 3758.",
     highlights: ["OpenAPI 3.1 & Zod", "5-Stage Order Tracker", "ISO 3758 SVG"],
     image: "/images/projects/bilasrapi.png",
     imageAlt:
@@ -107,7 +107,7 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
     techLabel: "React · TypeScript · Tailwind · Zod",
     year: "2026",
     summary:
-      "Atlas interaktif edukatif untuk anak usia 6–10 tahun dilengkapi filter benua, kuis bendera & ibu kota, koleksi paspor penjelajah, serta dukungan mode luring otomatis yang ramah layar sentuh.",
+      "Atlas interaktif untuk anak usia 6 sampai 10 tahun lengkap dengan filter benua, kuis bendera dan ibu kota, serta paspor penjelajah untuk mengumpulkan stiker. Dibuat ramah layar sentuh dan tetap bisa dibuka saat offline.",
     highlights: ["Kuis Interaktif", "Paspor & Stiker", "Mode Luring"],
     image: "/images/projects/jelajah-dunia.png",
     imageAlt:

@@ -51,7 +51,7 @@ export function AboutSkillsSection() {
           <FadeInUp className="space-y-6 lg:col-span-6">
             <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 sm:p-8">
               <p className="font-mono text-xs font-medium uppercase tracking-wider text-[#6B7280]">
-                Profile
+                Tentang Saya
               </p>
               <h3 className="mt-2 text-xl font-bold text-[#111827]">
                 {PROFILE.fullName}{" "}
@@ -140,7 +140,7 @@ export function AboutSkillsSection() {
                     className="h-4 w-4 text-[#1F3D2B]"
                     aria-hidden="true"
                   />
-                  Core Skills
+                  Keahlian Utama
                 </h3>
                 <Badge variant="brand" mono>
                   {PROFILE.skills.length} Skills
