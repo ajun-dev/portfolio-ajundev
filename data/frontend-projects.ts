@@ -1,13 +1,7 @@
 import type { FrontendProject } from "@/types/portfolio";
 
 /**
- * Daftar proyek Frontend Development (format visual + tautan langsung).
- *
- * Cara menambahkan proyek frontend:
- * 1. Simpan screenshot website (rasio 16:10 atau 16:9, .png/.jpg/.webp)
- *    ke folder `public/images/projects/`.
- * 2. Tambahkan objek proyek di array di bawah ini — kartu gambar & tombol
- *    Live Demo / GitHub akan langsung tampil di tab "Frontend Development".
+ * Daftar proyek Frontend Development (format visual + deskripsi ringkas + tautan langsung).
  */
 export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
   {
@@ -15,6 +9,9 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
     title: "BilasRapi",
     techLabel: "React · TypeScript · Tailwind · Zod",
     year: "2026",
+    summary:
+      "Aplikasi web layanan laundry modern dengan kalkulator estimasi kiloan (presisi 0,5 kg integer) & satuan, penjadwalan antar-jemput bernota digital, pelacak status 5 tahap, dan panduan simbol kain ISO 3758.",
+    highlights: ["OpenAPI 3.1 & Zod", "5-Stage Order Tracker", "ISO 3758 SVG"],
     image: "/images/projects/bilasrapi.png",
     imageAlt:
       "Pratinjau tampilan website layanan laundry modern BilasRapi dengan kalkulator kiloan & satuan, pelacak cucian, dan panduan ISO 3758",
@@ -26,6 +23,9 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
     title: "ClearLedger",
     techLabel: "React · TypeScript · Recharts · Zod",
     year: "2026",
+    summary:
+      "Dashboard manajemen keuangan pribadi multi-mata uang dengan sinkronisasi kurs langsung ECB, perhitungan rasio tabungan bersih, analitik arus kas 6 bulan, serta ekspor/impor transaksi CSV & JSON.",
+    highlights: ["Kurs ECB Live", "Analitik Recharts", "Multi-Mata Uang"],
     image: "/images/projects/clearledger.png",
     imageAlt:
       "Pratinjau tampilan aplikasi manajemen keuangan pribadi dan analitik arus kas multi-mata uang ClearLedger",
@@ -37,6 +37,9 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
     title: "JelajahDunia",
     techLabel: "React · TypeScript · Tailwind · Zod",
     year: "2026",
+    summary:
+      "Atlas interaktif edukatif untuk anak usia 6–10 tahun dilengkapi filter benua, kuis bendera & ibu kota, koleksi paspor penjelajah, serta dukungan mode luring otomatis yang ramah layar sentuh.",
+    highlights: ["Kuis Interaktif", "Paspor & Stiker", "Mode Luring"],
     image: "/images/projects/jelajah-dunia.png",
     imageAlt:
       "Pratinjau tampilan website atlas interaktif, kuis bendera & ibu kota, serta paspor penjelajah anak JelajahDunia",
@@ -48,6 +51,9 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
     title: "RuangSeduh",
     techLabel: "React · TypeScript · Tailwind · Zod",
     year: "2026",
+    summary:
+      "Web pemesanan kedai kopi spesialti Indonesia dengan kustomisasi minuman (suhu, susu, tingkat gula), keranjang & struk ambil-di-kedai, serta kalkulator rasio seduh manual pour-over presisi.",
+    highlights: ["Kustomisasi Menu", "Kalkulator Rasio Seduh", "Struk Digital"],
     image: "/images/projects/ruangseduh.png",
     imageAlt:
       "Pratinjau tampilan website pemesanan kedai kopi spesialti Indonesia dan kalkulator rasio seduh manual RuangSeduh",

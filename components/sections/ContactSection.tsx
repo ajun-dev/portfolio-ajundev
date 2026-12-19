@@ -11,7 +11,7 @@ import {
   Mail,
   Send,
 } from "lucide-react";
-import { GitHubIcon, LinkedInIcon } from "@/components/ui/BrandIcons";
+import { GitHubIcon, InstagramIcon } from "@/components/ui/BrandIcons";
 import { PROFILE } from "@/data/profile";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { FadeInUp } from "@/components/ui/MotionPrimitives";
@@ -186,15 +186,15 @@ export function ContactSection() {
                 </p>
                 <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                   <a
-                    href={PROFILE.contact.linkedinUrl}
+                    href={PROFILE.contact.instagramUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Kunjungi profil LinkedIn Arjuna Dwi Wijaksono (buka di tab baru)"
+                    aria-label="Kunjungi profil Instagram Arjuna Dwi Wijaksono (buka di tab baru)"
                     className="inline-flex min-h-[48px] items-center justify-between rounded-xl border border-[#E5E7EB] bg-white px-4 py-3 text-sm font-semibold text-[#111827] transition-colors hover:border-[#1F3D2B] hover:bg-[#EDF4F0]/50 hover:text-[#1F3D2B]"
                   >
                     <span className="flex items-center gap-2.5">
-                      <LinkedInIcon className="h-4 w-4" aria-hidden="true" />
-                      <span>{PROFILE.contact.linkedinLabel}</span>
+                      <InstagramIcon className="h-4 w-4" aria-hidden="true" />
+                      <span>{PROFILE.contact.instagramLabel}</span>
                     </span>
                     <ExternalLink
                       className="h-3.5 w-3.5 text-[#6B7280]"

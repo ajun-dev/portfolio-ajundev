@@ -6,6 +6,9 @@ import { GitHubIcon } from "@/components/ui/BrandIcons";
 interface WorkShowcaseCardProps {
   title: string;
   meta: string;
+  disciplineBadge?: string;
+  summary?: string;
+  highlights?: readonly string[];
   image: string;
   imageAlt: string;
   links: readonly WorkLink[];
@@ -18,6 +21,9 @@ function isValidHref(url?: string): url is string {
 export function WorkShowcaseCard({
   title,
   meta,
+  disciplineBadge,
+  summary,
+  highlights = [],
   image,
   imageAlt,
   links,
@@ -36,6 +42,12 @@ export function WorkShowcaseCard({
         sizes="(max-width: 768px) 100vw, 50vw"
         className="object-cover transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.025]"
       />
+
+      {disciplineBadge ? (
+        <span className="pointer-events-none absolute left-3.5 top-3.5 rounded-full border border-[#E5E7EB]/90 bg-white/95 px-2.5 py-1 font-mono text-[11px] font-semibold text-[#1F3D2B] shadow-xs backdrop-blur-xs">
+          {disciplineBadge}
+        </span>
+      ) : null}
 
       {primaryLink ? (
         <span
@@ -65,16 +77,38 @@ export function WorkShowcaseCard({
         imageFrame
       )}
 
-      {/* Minimal Editorial Footer & Direct Links */}
-      <div className="flex flex-1 flex-col justify-between gap-4 border-t border-[#F3F4F6] bg-white px-5 py-4 sm:px-6 sm:py-5">
-        <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
-          <h3 className="text-base font-bold tracking-tight text-[#111827] sm:text-lg">
-            {title}
-          </h3>
-          <p className="font-mono text-xs text-[#6B7280]">{meta}</p>
+      {/* Editorial Body, Highlights & Direct Links */}
+      <div className="flex flex-1 flex-col justify-between gap-4 border-t border-[#F3F4F6] bg-white px-5 py-5 sm:px-6">
+        <div className="space-y-2.5">
+          <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+            <h3 className="text-base font-bold tracking-tight text-[#111827] sm:text-lg">
+              {title}
+            </h3>
+            <p className="font-mono text-xs text-[#6B7280]">{meta}</p>
+          </div>
+
+          {summary ? (
+            <p className="text-sm leading-relaxed text-[#4B5563]">{summary}</p>
+          ) : null}
+
+          {highlights.length > 0 ? (
+            <ul
+              aria-label={`Fitur utama ${title}`}
+              className="flex flex-wrap gap-1.5 pt-0.5"
+            >
+              {highlights.map((item) => (
+                <li
+                  key={item}
+                  className="rounded-md border border-[#E5E7EB] bg-[#F9F8F5] px-2 py-0.5 font-mono text-[11px] font-medium text-[#374151]"
+                >
+                  {item}
+                </li>
+              ))}
+            </ul>
+          ) : null}
         </div>
 
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2 pt-1">
           {validLinks.length > 0 ? (
             validLinks.map((link, index) => {
               const isPrimary = index === 0;

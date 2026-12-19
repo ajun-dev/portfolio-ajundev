@@ -1,4 +1,4 @@
-export type WorkTrack = "ui-ux" | "frontend";
+export type WorkTrack = "semua" | "frontend" | "ui-ux";
 
 export type ProjectCategory = "semua" | "mobile-web" | "web-platform";
 
@@ -14,6 +14,8 @@ export interface UiUxProject {
   readonly categoryLabel: string;
   readonly year: string;
   readonly filterCategory: Exclude<ProjectCategory, "semua">;
+  readonly summary: string;
+  readonly highlights: readonly string[];
   readonly image: string;
   readonly imageAlt: string;
   /** Daftar tautan langsung (link pertama jadi aksi utama saat gambar diklik) */
@@ -25,6 +27,8 @@ export interface FrontendProject {
   readonly title: string;
   readonly techLabel: string;
   readonly year: string;
+  readonly summary: string;
+  readonly highlights: readonly string[];
   readonly image: string;
   readonly imageAlt: string;
   /** Tautan langsung ke website / Live Demo */
@@ -52,6 +56,11 @@ export interface ProfileData {
   readonly heroPortrait: PersonalPhoto;
   readonly aboutTitle: string;
   readonly aboutParagraphs: readonly string[];
+  readonly careerHighlights: readonly {
+    readonly metric: string;
+    readonly label: string;
+    readonly detail: string;
+  }[];
   readonly principles: readonly {
     readonly title: string;
     readonly description: string;
@@ -69,8 +78,8 @@ export interface ProfileData {
     readonly heading: string;
     readonly description: string;
     readonly email: string;
-    readonly linkedinUrl: string;
-    readonly linkedinLabel: string;
+    readonly instagramUrl: string;
+    readonly instagramLabel: string;
     readonly githubUrl: string;
     readonly githubLabel: string;
     readonly cvPath: string;

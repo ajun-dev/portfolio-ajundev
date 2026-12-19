@@ -1,13 +1,7 @@
 import type { UiUxProject } from "@/types/portfolio";
 
 /**
- * Daftar proyek UI/UX Design (format visual + tautan langsung).
- *
- * Cara mengganti gambar & link:
- * 1. Simpan screenshot/cover proyek (rasio 16:9, .png/.jpg/.webp)
- *    ke folder `public/images/projects/`.
- * 2. Ganti properti `image` dengan path file tersebut.
- * 3. Atur array `links` — link pertama otomatis menjadi link utama saat gambar diklik.
+ * Daftar proyek UI/UX Design (format visual + ringkasan studi kasus + tautan langsung).
  */
 export const PROJECTS: readonly UiUxProject[] = [
   {
@@ -16,6 +10,9 @@ export const PROJECTS: readonly UiUxProject[] = [
     categoryLabel: "Mobile Store & Admin Web",
     year: "2025",
     filterCategory: "mobile-web",
+    summary:
+      "Perancangan UI/UX mobile e-commerce pelanggan dan dashboard admin web untuk toko kelontong dengan metode Design Thinking, mencakup alur checkout, pengiriman, serta pembayaran COD, transfer bank, dan QRIS.",
+    highlights: ["Design Thinking", "Mobile + Admin Web", "Checkout & QRIS"],
     image: "/images/projects/toko-anjani.png",
     imageAlt:
       "Pratinjau antarmuka UI/UX Mobile Store dan Admin Web Dashboard Toko Anjani",
@@ -38,6 +35,9 @@ export const PROJECTS: readonly UiUxProject[] = [
     categoryLabel: "Workshop Web & Design System",
     year: "2026",
     filterCategory: "web-platform",
+    summary:
+      "Desain web multi-halaman untuk platform manajemen bengkel & booking servis motor: 7 halaman utama, alur booking 3 langkah, live tracking sparepart, dashboard admin bengkel, dan Design System 47 variable tokens.",
+    highlights: ["47 Variable Tokens", "3-Step Booking Flow", "Smart Animate"],
     image: "/images/projects/sena.png",
     imageAlt:
       "Pratinjau antarmuka UI/UX platform manajemen bengkel dan booking servis motor Sena",

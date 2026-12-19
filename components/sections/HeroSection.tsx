@@ -118,7 +118,7 @@ export function HeroSection() {
                 Tools &amp; Tech Stack
               </dt>
               <dd className="mt-1 text-base font-semibold text-[#111827]">
-                Figma, FigCraft, Next.js, TypeScript &amp; Tailwind CSS
+                Figma, React, Next.js, TypeScript, Tailwind CSS &amp; Vercel
               </dd>
             </div>
           </dl>

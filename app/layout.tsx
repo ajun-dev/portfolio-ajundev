@@ -22,30 +22,40 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://portfolio-ajundev.vercel.app"),
   title: {
     default: `${PROFILE.fullName} — ${PROFILE.role}`,
     template: `%s | ${PROFILE.fullName}`,
   },
   description:
-    "Portofolio pribadi Arjuna Dwi Wijaksono, UI/UX Designer & Frontend Developer berbasis di Sukabumi, Jawa Barat. Menampilkan studi kasus Toko Anjani dan Sena serta pengembangan antarmuka web modern.",
+    "Portofolio Arjuna Dwi Wijaksono, UI/UX Designer & Frontend Developer berbasis di Sukabumi, Jawa Barat. Menampilkan 4 aplikasi web live (BilasRapi, ClearLedger, JelajahDunia, RuangSeduh) serta studi kasus UI/UX Toko Anjani dan Sena.",
   keywords: [
     "Arjuna Dwi Wijaksono",
+    "AjunDev",
     "UI/UX Designer",
     "Frontend Developer",
+    "Portofolio Frontend",
     "Portofolio UI/UX",
     "Design System",
     "Next.js",
     "React",
+    "TypeScript",
     "Sukabumi",
-    "Toko Anjani",
-    "Sena",
   ],
   openGraph: {
     title: `${PROFILE.fullName} — ${PROFILE.role}`,
     description:
-      "Merancang antarmuka digital yang bersih, fungsional, dan membangunnya menjadi kode frontend web yang presisi.",
+      "Merancang UI yang jernih, membangunnya jadi web yang cepat. 4 aplikasi web produksi + 2 studi kasus UI/UX Figma.",
+    url: "https://portfolio-ajundev.vercel.app",
+    siteName: "AjunDev Portfolio",
     locale: "id_ID",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${PROFILE.fullName} — ${PROFILE.role}`,
+    description:
+      "UI/UX Designer & Frontend Developer — 4 aplikasi web produksi di Vercel dan 2 studi kasus UI/UX Figma.",
   },
 };
 

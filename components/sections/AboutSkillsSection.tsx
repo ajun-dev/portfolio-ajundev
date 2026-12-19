@@ -18,6 +18,28 @@ export function AboutSkillsSection() {
           title={PROFILE.aboutTitle}
         />
 
+        {/* Recruiter Quick Highlights */}
+        <FadeInUp className="mb-8">
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
+            {PROFILE.careerHighlights.map((item) => (
+              <div
+                key={item.label}
+                className="rounded-2xl border border-[#E5E7EB] bg-white p-5 sm:p-6"
+              >
+                <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#1F3D2B]">
+                  {item.metric}
+                </p>
+                <h3 className="mt-1.5 text-base font-bold text-[#111827]">
+                  {item.label}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-[#4B5563]">
+                  {item.detail}
+                </p>
+              </div>
+            ))}
+          </div>
+        </FadeInUp>
+
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
           {/* Left Column: Profile & Principles */}
           <FadeInUp className="space-y-6 lg:col-span-6">

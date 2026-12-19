@@ -5,11 +5,11 @@ export const PROFILE: ProfileData = {
   brandMark: "AjunDev.",
   role: "UI/UX Designer & Frontend Developer",
   location: "Sukabumi, Jawa Barat",
-  availabilityLabel: "Open for collaboration & opportunities",
+  availabilityLabel: "Tersedia untuk Full-Time · Magang · Remote",
   heroHeadline:
-    "Merancang antarmuka bersih dan membangunnya menjadi kode frontend yang presisi.",
+    "Merancang UI yang jernih, membangunnya jadi web yang cepat.",
   heroSubheadline:
-    "Saya Arjuna Dwi Wijaksono, UI/UX Designer & Frontend Developer berbasis di Sukabumi, Jawa Barat. Saya menjembatani riset pengguna, Design System yang terstruktur, hingga implementasi frontend web yang cepat, responsif, dan mudah digunakan.",
+    "Saya Arjuna Dwi Wijaksono, UI/UX Designer & Frontend Developer berbasis di Sukabumi, Jawa Barat. Saya menjembatani riset pengguna, Design System berbasis tokens, hingga implementasi aplikasi web modern dengan React, Next.js, TypeScript, dan Tailwind CSS.",
   heroPortrait: {
     id: "arjuna-seated",
     src: "/images/personal/arjuna-seated.jpg",
@@ -21,7 +21,27 @@ export const PROFILE: ProfileData = {
     "Desain yang tenang terwujud penuh saat dieksekusi dengan kode yang rapi.",
   aboutParagraphs: [
     "Sebagai UI/UX Designer sekaligus Frontend Developer, saya percaya produk digital yang baik tidak hanya terlihat rapi di kanvas Figma, tetapi juga terasa ringan, responsif, dan konsisten saat digunakan langsung di browser.",
-    "Dalam setiap proyek—mulai dari aplikasi mobile e-commerce, alur booking layanan, hingga admin dashboard—saya memadukan metode Design Thinking, Design System berbasis variable tokens, serta implementasi frontend modern dengan React, Next.js, TypeScript, dan Tailwind CSS.",
+    "Dalam setiap proyek—mulai dari aplikasi mobile e-commerce, alur booking layanan, dashboard keuangan, hingga web aplikasi produksi—saya memadukan metode Design Thinking, Design System berbasis variable tokens, serta arsitektur frontend TypeScript yang teruji dan mudah dipelihara.",
+  ],
+  careerHighlights: [
+    {
+      metric: "4 Web Live",
+      label: "Aplikasi Produksi di Vercel",
+      detail:
+        "BilasRapi, ClearLedger, JelajahDunia, dan RuangSeduh — lengkap dengan source code GitHub, validasi Zod, serta pengujian otomatis Vitest.",
+    },
+    {
+      metric: "2 Studi Kasus",
+      label: "End-to-End UI/UX Figma",
+      detail:
+        "Toko Anjani (Mobile & Admin Web) dan Sena (7 halaman utama, 47 variable tokens, 3-step booking flow, dan prototype Smart Animate).",
+    },
+    {
+      metric: "WCAG 2.2 AA",
+      label: "Standar Aksesibilitas & Kualitas",
+      detail:
+        "Konsisten menerapkan TypeScript strict, kontras warna terukur, semantic HTML5, CSP hardening, dan alur CI/CD auto-deploy.",
+    },
   ],
   principles: [
     {
@@ -52,14 +72,9 @@ export const PROFILE: ProfileData = {
         "Penyusunan variable tokens, tipografi, reusable components, dan dokumentasi developer handoff.",
     },
     {
-      name: "Wireframing",
+      name: "Wireframing & Prototyping",
       detail:
-        "Pemetaan information architecture, user flow, dan struktur layout sejak tahap eksplorasi awal.",
-    },
-    {
-      name: "Prototyping",
-      detail:
-        "Interactive prototype dengan micro-interaction Smart Animate untuk simulasi alur produk nyata.",
+        "Pemetaan information architecture, user flow, hingga interactive prototype Smart Animate untuk simulasi alur produk nyata.",
     },
     {
       name: "Usability Testing",
@@ -67,9 +82,14 @@ export const PROFILE: ProfileData = {
         "Pengujian task scenario untuk mengidentifikasi friction dan memvalidasi solusi desain secara objektif.",
     },
     {
-      name: "Frontend Development",
+      name: "Frontend Engineering",
       detail:
-        "Implementasi antarmuka responsif dan aksesibel menggunakan React, Next.js, TypeScript, dan Tailwind CSS.",
+        "Implementasi antarmuka responsif dan type-safe menggunakan React 19, Next.js App Router, TypeScript strict, Tailwind CSS, dan Zod.",
+    },
+    {
+      name: "Testing & Deployment",
+      detail:
+        "Pengujian unit & integrasi (Vitest + React Testing Library), ESLint/Prettier, Git workflow, dan auto-deploy produksi di Vercel.",
     },
   ],
   tools: [
@@ -80,31 +100,31 @@ export const PROFILE: ProfileData = {
         "UI design, variable tokens, auto-layout, component variants, dan interactive prototype Smart Animate.",
     },
     {
-      name: "FigCraft",
-      category: "Design System Workflow",
-      description:
-        "Eksplorasi struktur komponen, component mapping, serta dokumentasi layout yang terstruktur.",
-    },
-    {
       name: "Next.js & React",
       category: "Frontend Framework",
       description:
-        "Pengembangan web modern berbasis modular components, App Router, dan performa optimal.",
+        "Pengembangan web modern berbasis modular components, App Router, arsitektur berlapis, dan performa optimal.",
     },
     {
       name: "TypeScript & Tailwind CSS",
       category: "Code & Styling System",
       description:
-        "Type-safe frontend codebase dengan implementasi semantic design tokens yang konsisten.",
+        "Type-safe frontend codebase dengan validasi skema Zod serta implementasi semantic design tokens yang konsisten.",
+    },
+    {
+      name: "Git, Vitest & Vercel",
+      category: "Quality & Deployment",
+      description:
+        "Kontrol versi Git/GitHub, pengujian otomatis Vitest & Testing Library, serta pipeline auto-deploy produksi di Vercel.",
     },
   ],
   contact: {
-    heading: "Mari berdiskusi tentang produk atau kolaborasi berikutnya.",
+    heading: "Mari berdiskusi tentang peran tim atau proyek berikutnya.",
     description:
-      "Sedang mencari UI/UX Designer & Frontend Developer untuk merancang aplikasi mobile, membangun antarmuka web, atau merapikan Design System tim Anda? Kirim pesan singkat atau hubungi saya langsung melalui saluran di bawah ini.",
+      "Sedang mencari UI/UX Designer atau Frontend Developer untuk posisi full-time, magang, remote, maupun kolaborasi produk digital? Kirim pesan singkat atau hubungi saya langsung melalui saluran di bawah ini.",
     email: "arjunadwi.w07@gmail.com",
-    linkedinUrl: "https://www.linkedin.com/in/arjuna-dwi-wijaksono",
-    linkedinLabel: "LinkedIn",
+    instagramUrl: "https://www.instagram.com/ajuunn07",
+    instagramLabel: "Instagram",
     githubUrl: "https://github.com/ajun-dev",
     githubLabel: "GitHub",
     cvPath: "/CV-Arjuna-Dwi-Wijaksono.pdf",

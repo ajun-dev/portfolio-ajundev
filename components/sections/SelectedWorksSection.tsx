@@ -1,15 +1,12 @@
 "use client";
 
 import { useState, useMemo } from "react";
-import { Code2, ExternalLink, Layers } from "lucide-react";
+import { Code2, LayoutGrid, Layers } from "lucide-react";
 import { motion } from "framer-motion";
 import { PROJECTS } from "@/data/projects";
 import { FRONTEND_PROJECTS } from "@/data/frontend-projects";
-import { PROFILE } from "@/data/profile";
-import type { ProjectCategory, WorkTrack } from "@/types/portfolio";
+import type { ProjectCategory, WorkLink, WorkTrack } from "@/types/portfolio";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { Badge } from "@/components/ui/Badge";
-import { GitHubIcon } from "@/components/ui/BrandIcons";
 import { WorkShowcaseCard } from "@/components/sections/WorkShowcaseCard";
 
 interface FilterOption {
@@ -17,23 +14,91 @@ interface FilterOption {
   readonly label: string;
 }
 
+interface UnifiedWorkItem {
+  readonly id: string;
+  readonly title: string;
+  readonly meta: string;
+  readonly disciplineBadge: string;
+  readonly summary: string;
+  readonly highlights: readonly string[];
+  readonly image: string;
+  readonly imageAlt: string;
+  readonly links: readonly WorkLink[];
+}
+
 const FILTER_OPTIONS: readonly FilterOption[] = [
-  { value: "semua", label: "Semua" },
+  { value: "semua", label: "Semua UI/UX" },
   { value: "mobile-web", label: "Mobile & Admin Web" },
   { value: "web-platform", label: "Web Platform" },
 ];
 
+function mapFrontendToUnified(): readonly UnifiedWorkItem[] {
+  return FRONTEND_PROJECTS.map((project) => ({
+    id: `fe-${project.id}`,
+    title: project.title,
+    meta: `${project.year} · ${project.techLabel}`,
+    disciplineBadge: "Frontend Web",
+    summary: project.summary,
+    highlights: project.highlights,
+    image: project.image,
+    imageAlt: project.imageAlt,
+    links: [
+      {
+        label: "Live Demo",
+        url: project.liveUrl,
+        kind: "demo",
+      },
+      ...(project.repoUrl
+        ? [
+            {
+              label: "GitHub",
+              url: project.repoUrl,
+              kind: "github" as const,
+            },
+          ]
+        : []),
+    ],
+  }));
+}
+
+function mapUiUxToUnified(
+  projects: typeof PROJECTS,
+): readonly UnifiedWorkItem[] {
+  return projects.map((project) => ({
+    id: `uiux-${project.id}`,
+    title: project.title,
+    meta: `${project.year} · ${project.categoryLabel}`,
+    disciplineBadge: "UI/UX Design",
+    summary: project.summary,
+    highlights: project.highlights,
+    image: project.image,
+    imageAlt: project.imageAlt,
+    links: project.links,
+  }));
+}
+
 export function SelectedWorksSection() {
-  const [activeTrack, setActiveTrack] = useState<WorkTrack>("ui-ux");
+  const [activeTrack, setActiveTrack] = useState<WorkTrack>("semua");
   const [activeCategory, setActiveCategory] =
     useState<ProjectCategory>("semua");
 
-  const filteredUiUxProjects = useMemo(() => {
-    if (activeCategory === "semua") return PROJECTS;
-    return PROJECTS.filter(
-      (project) => project.filterCategory === activeCategory,
-    );
-  }, [activeCategory]);
+  const totalCount = FRONTEND_PROJECTS.length + PROJECTS.length;
+
+  const visibleWorks = useMemo<readonly UnifiedWorkItem[]>(() => {
+    if (activeTrack === "frontend") {
+      return mapFrontendToUnified();
+    }
+    if (activeTrack === "ui-ux") {
+      const filtered =
+        activeCategory === "semua"
+          ? PROJECTS
+          : PROJECTS.filter(
+              (project) => project.filterCategory === activeCategory,
+            );
+      return mapUiUxToUnified(filtered);
+    }
+    return [...mapFrontendToUnified(), ...mapUiUxToUnified(PROJECTS)];
+  }, [activeCategory, activeTrack]);
 
   const handleTrackChange = (track: WorkTrack) => {
     setActiveTrack(track);
@@ -51,10 +116,10 @@ export function SelectedWorksSection() {
           id="karya-heading"
           indexLabel="01 / Selected Works"
           title="Selected Works"
-          description="Pratinjau visual karya UI/UX Design dan Frontend Development—klik langsung untuk melihat desain atau mencoba live demo proyek."
+          description="Kumpulan proyek Frontend Development yang sudah live di produksi dan studi kasus UI/UX Design di Figma—klik langsung untuk mencoba demo atau melihat desain."
         />
 
-        {/* Primary Discipline Tabs & Category Pills */}
+        {/* Primary Discipline Tabs & UI/UX Sub-Filters */}
         <div className="mb-8 flex flex-col justify-between gap-4 border-b border-[#E5E7EB] pb-6 lg:flex-row lg:items-center">
           <div
             role="tablist"
@@ -62,11 +127,63 @@ export function SelectedWorksSection() {
             className="inline-flex flex-wrap gap-2 rounded-xl border border-[#E5E7EB] bg-white p-1.5"
           >
             <button
+              id="tab-semua"
+              type="button"
+              role="tab"
+              aria-selected={activeTrack === "semua"}
+              aria-controls="panel-karya"
+              onClick={() => handleTrackChange("semua")}
+              className={`inline-flex min-h-[44px] items-center gap-2 rounded-lg px-4 text-sm font-semibold transition-colors ${
+                activeTrack === "semua"
+                  ? "bg-[#1F3D2B] text-white"
+                  : "text-[#374151] hover:bg-[#F3F4F6] hover:text-[#111827]"
+              }`}
+            >
+              <LayoutGrid className="h-4 w-4" aria-hidden="true" />
+              <span>Semua Karya</span>
+              <span
+                className={`rounded px-1.5 py-0.5 font-mono text-xs ${
+                  activeTrack === "semua"
+                    ? "bg-white/15 text-white"
+                    : "bg-[#F3F4F6] text-[#4B5563]"
+                }`}
+              >
+                {totalCount}
+              </span>
+            </button>
+
+            <button
+              id="tab-frontend"
+              type="button"
+              role="tab"
+              aria-selected={activeTrack === "frontend"}
+              aria-controls="panel-karya"
+              onClick={() => handleTrackChange("frontend")}
+              className={`inline-flex min-h-[44px] items-center gap-2 rounded-lg px-4 text-sm font-semibold transition-colors ${
+                activeTrack === "frontend"
+                  ? "bg-[#1F3D2B] text-white"
+                  : "text-[#374151] hover:bg-[#F3F4F6] hover:text-[#111827]"
+              }`}
+            >
+              <Code2 className="h-4 w-4" aria-hidden="true" />
+              <span>Frontend Development</span>
+              <span
+                className={`rounded px-1.5 py-0.5 font-mono text-xs ${
+                  activeTrack === "frontend"
+                    ? "bg-white/15 text-white"
+                    : "bg-[#F3F4F6] text-[#4B5563]"
+                }`}
+              >
+                {FRONTEND_PROJECTS.length}
+              </span>
+            </button>
+
+            <button
               id="tab-ui-ux"
               type="button"
               role="tab"
               aria-selected={activeTrack === "ui-ux"}
-              aria-controls="panel-ui-ux"
+              aria-controls="panel-karya"
               onClick={() => handleTrackChange("ui-ux")}
               className={`inline-flex min-h-[44px] items-center gap-2 rounded-lg px-4 text-sm font-semibold transition-colors ${
                 activeTrack === "ui-ux"
@@ -84,36 +201,6 @@ export function SelectedWorksSection() {
                 }`}
               >
                 {PROJECTS.length}
-              </span>
-            </button>
-
-            <button
-              id="tab-frontend"
-              type="button"
-              role="tab"
-              aria-selected={activeTrack === "frontend"}
-              aria-controls="panel-frontend"
-              onClick={() => handleTrackChange("frontend")}
-              className={`inline-flex min-h-[44px] items-center gap-2 rounded-lg px-4 text-sm font-semibold transition-colors ${
-                activeTrack === "frontend"
-                  ? "bg-[#1F3D2B] text-white"
-                  : "text-[#374151] hover:bg-[#F3F4F6] hover:text-[#111827]"
-              }`}
-            >
-              <Code2 className="h-4 w-4" aria-hidden="true" />
-              <span>Frontend Development</span>
-              <span
-                className={`rounded px-1.5 py-0.5 font-mono text-xs ${
-                  activeTrack === "frontend"
-                    ? "bg-white/15 text-white"
-                    : FRONTEND_PROJECTS.length > 0
-                      ? "bg-[#F3F4F6] text-[#4B5563]"
-                      : "bg-[#FFFBEB] text-[#B45309]"
-                }`}
-              >
-                {FRONTEND_PROJECTS.length > 0
-                  ? FRONTEND_PROJECTS.length
-                  : "Segera"}
               </span>
             </button>
           </div>
@@ -146,140 +233,38 @@ export function SelectedWorksSection() {
           ) : null}
         </div>
 
-        {/* PANEL 1: UI/UX DESIGN VISUAL SHOWCASE */}
-        {activeTrack === "ui-ux" ? (
-          <div
-            id="panel-ui-ux"
-            role="tabpanel"
-            aria-labelledby="tab-ui-ux"
-            className="grid grid-cols-1 gap-8 md:grid-cols-2"
-          >
-            {filteredUiUxProjects.map((project, index) => (
-              <motion.div
-                key={project.id}
-                initial={{ opacity: 0, y: 10 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{
-                  duration: 0.24,
-                  delay: index * 0.05,
-                  ease: [0.22, 1, 0.36, 1],
-                }}
-                className="h-full"
-              >
-                <WorkShowcaseCard
-                  title={project.title}
-                  meta={`${project.year} · ${project.categoryLabel}`}
-                  image={project.image}
-                  imageAlt={project.imageAlt}
-                  links={project.links}
-                />
-              </motion.div>
-            ))}
-          </div>
-        ) : (
-          /* PANEL 2: FRONTEND DEVELOPMENT VISUAL SHOWCASE */
-          <div
-            id="panel-frontend"
-            role="tabpanel"
-            aria-labelledby="tab-frontend"
-          >
-            {FRONTEND_PROJECTS.length === 0 ? (
-              <motion.div
-                initial={{ opacity: 0, y: 10 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
-                className="rounded-2xl border border-[#E5E7EB] bg-white p-8 sm:p-12"
-              >
-                <div className="mx-auto flex max-w-xl flex-col items-center text-center">
-                  <span className="flex h-14 w-14 items-center justify-center rounded-xl border border-[#C5D9CD] bg-[#EDF4F0] text-[#1F3D2B]">
-                    <Code2 className="h-6 w-6" aria-hidden="true" />
-                  </span>
-
-                  <div className="mt-5">
-                    <Badge variant="warning" mono>
-                      In Curation · Coming Soon
-                    </Badge>
-                  </div>
-
-                  <h3 className="mt-4 text-xl font-bold tracking-tight text-[#111827] sm:text-2xl">
-                    Showcase Frontend Development Segera Hadir
-                  </h3>
-
-                  <p className="mt-3 text-base leading-relaxed text-[#4B5563]">
-                    Proyek web berbasis Next.js, React, TypeScript, dan Tailwind
-                    CSS akan segera ditambahkan lengkap dengan pratinjau visual,
-                    tautan Live Demo, dan Source Code GitHub.
-                  </p>
-
-                  <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-                    <button
-                      type="button"
-                      onClick={() => handleTrackChange("ui-ux")}
-                      className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-lg bg-[#1F3D2B] px-5 text-sm font-semibold text-white transition-colors hover:bg-[#162E20] active:bg-[#0F2116]"
-                    >
-                      <Layers className="h-4 w-4" aria-hidden="true" />
-                      <span>Lihat Karya UI/UX</span>
-                    </button>
-
-                    <a
-                      href={PROFILE.contact.githubUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label="Lihat repositori kode di GitHub (buka di tab baru)"
-                      className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-lg border border-[#D1D5DB] bg-white px-5 text-sm font-semibold text-[#111827] transition-colors hover:border-[#1F3D2B] hover:text-[#1F3D2B]"
-                    >
-                      <GitHubIcon className="h-4 w-4" aria-hidden="true" />
-                      <span>Kunjungi GitHub</span>
-                      <ExternalLink
-                        className="h-3.5 w-3.5 text-[#6B7280]"
-                        aria-hidden="true"
-                      />
-                    </a>
-                  </div>
-                </div>
-              </motion.div>
-            ) : (
-              <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
-                {FRONTEND_PROJECTS.map((project, index) => (
-                  <motion.div
-                    key={project.id}
-                    initial={{ opacity: 0, y: 10 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{
-                      duration: 0.24,
-                      delay: index * 0.05,
-                      ease: [0.22, 1, 0.36, 1],
-                    }}
-                    className="h-full"
-                  >
-                    <WorkShowcaseCard
-                      title={project.title}
-                      meta={`${project.year} · ${project.techLabel}`}
-                      image={project.image}
-                      imageAlt={project.imageAlt}
-                      links={[
-                        {
-                          label: "Live Demo",
-                          url: project.liveUrl,
-                          kind: "demo",
-                        },
-                        ...(project.repoUrl
-                          ? [
-                              {
-                                label: "GitHub",
-                                url: project.repoUrl,
-                                kind: "github" as const,
-                              },
-                            ]
-                          : []),
-                      ]}
-                    />
-                  </motion.div>
-                ))}
-              </div>
-            )}
-          </div>
-        )}
+        {/* Unified Showcase Grid */}
+        <div
+          id="panel-karya"
+          role="tabpanel"
+          aria-labelledby={`tab-${activeTrack}`}
+          className="grid grid-cols-1 gap-8 md:grid-cols-2"
+        >
+          {visibleWorks.map((work, index) => (
+            <motion.div
+              key={work.id}
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{
+                duration: 0.24,
+                delay: index * 0.04,
+                ease: [0.22, 1, 0.36, 1],
+              }}
+              className="h-full"
+            >
+              <WorkShowcaseCard
+                title={work.title}
+                meta={work.meta}
+                disciplineBadge={work.disciplineBadge}
+                summary={work.summary}
+                highlights={work.highlights}
+                image={work.image}
+                imageAlt={work.imageAlt}
+                links={work.links}
+              />
+            </motion.div>
+          ))}
+        </div>
       </div>
     </section>
   );
