@@ -10,7 +10,7 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
     techLabel: "React · TypeScript · Tailwind · Zod",
     year: "2026",
     summary:
-      "Aplikasi web layanan laundry modern dengan kalkulator estimasi kiloan (presisi 0,5 kg integer) & satuan, penjadwalan antar-jemput bernota digital, pelacak status 5 tahap, dan panduan simbol kain ISO 3758.",
+      "Aplikasi web layanan laundry modern dengan kalkulator estimasi kiloan (kelipatan 0,5 kg) & satuan, penjadwalan antar-jemput dengan nota digital, pelacak status 5 tahap, dan panduan simbol kain ISO 3758.",
     highlights: ["OpenAPI 3.1 & Zod", "5-Stage Order Tracker", "ISO 3758 SVG"],
     image: "/images/projects/bilasrapi.png",
     imageAlt:
@@ -52,7 +52,7 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
     techLabel: "React · TypeScript · Tailwind · Zod",
     year: "2026",
     summary:
-      "Web pemesanan kedai kopi spesialti Indonesia dengan kustomisasi minuman (suhu, susu, tingkat gula), keranjang & struk ambil-di-kedai, serta kalkulator rasio seduh manual pour-over presisi.",
+      "Website pemesanan kedai kopi spesialti Indonesia dengan kustomisasi minuman (suhu, susu, tingkat gula), keranjang & struk ambil-di-kedai, serta kalkulator rasio seduh manual pour-over.",
     highlights: ["Kustomisasi Menu", "Kalkulator Rasio Seduh", "Struk Digital"],
     image: "/images/projects/ruangseduh.png",
     imageAlt:

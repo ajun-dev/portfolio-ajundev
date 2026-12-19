@@ -116,7 +116,7 @@ export function SelectedWorksSection() {
           id="karya-heading"
           indexLabel="01 / Selected Works"
           title="Selected Works"
-          description="Kumpulan proyek Frontend Development yang sudah live di produksi dan studi kasus UI/UX Design di Figma—klik langsung untuk mencoba demo atau melihat desain."
+          description="Kumpulan proyek Frontend Development yang sudah live di produksi dan studi kasus UI/UX Design di Figma. Klik langsung untuk mencoba demo atau melihat desain."
         />
 
         {/* Primary Discipline Tabs & UI/UX Sub-Filters */}

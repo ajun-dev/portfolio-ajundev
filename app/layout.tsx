@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     template: `%s | ${PROFILE.fullName} (AjunDev)`,
   },
   description:
-    "Portofolio resmi Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer berbasis di Sukabumi, Jawa Barat. Menampilkan 4 aplikasi web produksi (BilasRapi, ClearLedger, JelajahDunia, RuangSeduh) dan studi kasus UI/UX Figma.",
+    "Portofolio resmi Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer yang berdomisili di Sukabumi, Jawa Barat. Menampilkan 4 aplikasi web produksi (BilasRapi, ClearLedger, JelajahDunia, RuangSeduh) dan studi kasus UI/UX Figma.",
   applicationName: "AjunDev Portfolio",
   authors: [
     {

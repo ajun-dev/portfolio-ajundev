@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Arjuna Dwi Wijaksono (AjunDev) — UI/UX Designer & Frontend Developer",
     short_name: "AjunDev",
     description:
-      "Portofolio resmi Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer berbasis di Sukabumi, Jawa Barat.",
+      "Portofolio resmi Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer yang berdomisili di Sukabumi, Jawa Barat.",
     start_url: "/",
     display: "standalone",
     background_color: "#F9F8F5",

@@ -98,7 +98,7 @@ export function ContactSection() {
     const cleanMessage = sanitizeText(formState.message);
 
     const subject = encodeURIComponent(
-      `Kolaborasi UI/UX & Frontend dari ${cleanName}`
+      `Pesan Portofolio AjunDev dari ${cleanName}`
     );
     const plainBody = `Halo Arjuna,\n\nNama: ${cleanName}\nEmail: ${cleanEmail}\n\nPesan:\n${cleanMessage}\n`;
     const body = encodeURIComponent(plainBody);
@@ -430,7 +430,7 @@ export function ContactSection() {
                       aria-describedby={
                         errors.message ? "kontak-pesan-error" : undefined
                       }
-                      placeholder="Ceritakan singkat produk, linimasa, atau ruang lingkup UI/UX maupun frontend yang ingin dibangun..."
+                      placeholder="Tuliskan info lowongan, jadwal wawancara, atau kebutuhan proyek UI/UX maupun frontend..."
                       className={`w-full rounded-lg border bg-white p-3.5 text-base text-[#111827] placeholder:text-[#6B7280] transition-colors ${
                         errors.message
                           ? "border-[#B91C1C] bg-[#FEF2F2]/40"

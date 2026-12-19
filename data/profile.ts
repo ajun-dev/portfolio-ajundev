@@ -9,7 +9,7 @@ export const PROFILE: ProfileData = {
   heroHeadline:
     "Membangun antarmuka web yang rapi, responsif, dan nyaman dipakai.",
   heroSubheadline:
-    "Saya Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer berbasis di Sukabumi, Jawa Barat. Saya menjembatani riset pengguna, Design System berbasis tokens, hingga implementasi aplikasi web modern dengan React, Next.js, TypeScript, dan Tailwind CSS.",
+    "Saya Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer yang berdomisili di Sukabumi, Jawa Barat. Saya menjembatani riset pengguna, Design System berbasis tokens, hingga implementasi aplikasi web modern dengan React, Next.js, TypeScript, dan Tailwind CSS.",
   heroPortrait: {
     id: "arjuna-seated",
     src: "/images/personal/arjuna-seated.jpg",
@@ -17,10 +17,10 @@ export const PROFILE: ProfileData = {
     caption: "UI/UX & Frontend · Sukabumi, ID",
   },
   aboutTitle:
-    "Desain yang tenang terwujud penuh saat dieksekusi dengan kode yang rapi.",
+    "Desain yang rapi terasa manfaatnya saat dibangun dengan kode yang solid.",
   aboutParagraphs: [
     "Sebagai UI/UX Designer sekaligus Frontend Developer, saya percaya produk digital yang baik tidak hanya terlihat rapi di kanvas Figma, tetapi juga terasa ringan, responsif, dan konsisten saat digunakan langsung di browser.",
-    "Dalam setiap proyek—mulai dari aplikasi mobile e-commerce, alur booking layanan, dashboard keuangan, hingga web aplikasi produksi—saya memadukan metode Design Thinking, Design System berbasis variable tokens, serta arsitektur frontend TypeScript yang teruji dan mudah dipelihara.",
+    "Dalam setiap proyek — mulai dari aplikasi mobile e-commerce, alur booking layanan, dashboard keuangan, hingga aplikasi web produksi — saya memadukan metode Design Thinking, Design System berbasis variable tokens, serta arsitektur frontend TypeScript yang teruji dan mudah dipelihara.",
   ],
   careerHighlights: [
     {
@@ -70,7 +70,7 @@ export const PROFILE: ProfileData = {
     {
       title: "Accessible & Performance-First",
       description:
-        "Mematuhi standar kontras WCAG 2.2 AA, touch target minimal 44x44px, semantic HTML5, dan keyboard navigation yang jelas.",
+        "Mematuhi standar kontras WCAG 2.2 AA, touch target minimal 44×44 px, semantic HTML5, dan keyboard navigation yang jelas.",
     },
   ],
   skills: [
@@ -132,9 +132,9 @@ export const PROFILE: ProfileData = {
     },
   ],
   contact: {
-    heading: "Mari berdiskusi tentang peran tim atau proyek berikutnya.",
+    heading: "Mari berdiskusi tentang peluang kerja atau proyek berikutnya.",
     description:
-      "Sedang mencari UI/UX Designer atau Frontend Developer untuk posisi full-time, magang, remote, maupun kolaborasi produk digital? Kirim pesan singkat atau hubungi saya langsung melalui saluran di bawah ini.",
+      "Sedang mencari UI/UX Designer atau Frontend Developer untuk posisi full-time, magang, remote, maupun kolaborasi produk digital? Kirim pesan singkat atau hubungi saya langsung melalui kontak di bawah ini.",
     email: "arjunadwi.w07@gmail.com",
     whatsappNumber: "+6285174304536",
     whatsappDisplay: "0851-7430-4536",
