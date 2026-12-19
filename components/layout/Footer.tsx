@@ -35,6 +35,22 @@ export function Footer() {
           >
             Kontak
           </Link>
+          <a
+            href={PROFILE.contact.githubUrl}
+            target="_blank"
+            rel="me noopener noreferrer"
+            className="inline-flex min-h-[44px] items-center transition-colors hover:text-[#1F3D2B]"
+          >
+            GitHub
+          </a>
+          <a
+            href={PROFILE.contact.instagramUrl}
+            target="_blank"
+            rel="me noopener noreferrer"
+            className="inline-flex min-h-[44px] items-center transition-colors hover:text-[#1F3D2B]"
+          >
+            Instagram
+          </a>
           <span className="font-mono text-xs text-[#6B7280]">
             © {currentYear} {PROFILE.brandMark}
           </span>

@@ -23,39 +23,70 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://portfolio-ajundev.vercel.app"),
+  alternates: {
+    canonical: "/",
+  },
   title: {
-    default: `${PROFILE.fullName} — ${PROFILE.role}`,
-    template: `%s | ${PROFILE.fullName}`,
+    default: `${PROFILE.fullName} (AjunDev) — ${PROFILE.role}`,
+    template: `%s | ${PROFILE.fullName} (AjunDev)`,
   },
   description:
-    "Portofolio Arjuna Dwi Wijaksono, UI/UX Designer & Frontend Developer berbasis di Sukabumi, Jawa Barat. Menampilkan 4 aplikasi web live (BilasRapi, ClearLedger, JelajahDunia, RuangSeduh) serta studi kasus UI/UX Toko Anjani dan Sena.",
+    "Portofolio resmi Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer berbasis di Sukabumi, Jawa Barat. Menampilkan 4 aplikasi web produksi (BilasRapi, ClearLedger, JelajahDunia, RuangSeduh) dan studi kasus UI/UX Figma.",
+  applicationName: "AjunDev Portfolio",
+  authors: [
+    {
+      name: PROFILE.fullName,
+      url: "https://portfolio-ajundev.vercel.app",
+    },
+  ],
+  creator: PROFILE.fullName,
+  publisher: "AjunDev",
+  category: "Portfolio",
   keywords: [
     "Arjuna Dwi Wijaksono",
     "AjunDev",
-    "UI/UX Designer",
-    "Frontend Developer",
-    "Portofolio Frontend",
-    "Portofolio UI/UX",
-    "Design System",
-    "Next.js",
-    "React",
-    "TypeScript",
-    "Sukabumi",
+    "AjunDev Portfolio",
+    "Portofolio Arjuna Dwi Wijaksono",
+    "UI/UX Designer Indonesia",
+    "Frontend Developer Indonesia",
+    "UI/UX Designer Sukabumi",
+    "Frontend Developer Sukabumi",
+    "Design System Figma",
+    "Next.js Developer Indonesia",
+    "React TypeScript Developer",
+    "Tailwind CSS",
+    "BilasRapi",
+    "ClearLedger",
+    "JelajahDunia",
+    "RuangSeduh",
+    "Toko Anjani",
+    "Sena",
   ],
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
   openGraph: {
-    title: `${PROFILE.fullName} — ${PROFILE.role}`,
+    title: `${PROFILE.fullName} (AjunDev) — ${PROFILE.role}`,
     description:
-      "Merancang UI yang jernih, membangunnya jadi web yang cepat. 4 aplikasi web produksi + 2 studi kasus UI/UX Figma.",
+      "Portofolio resmi Arjuna Dwi Wijaksono (AjunDev). Merancang UI yang jernih, membangunnya jadi web yang cepat — 4 aplikasi web produksi + 2 studi kasus UI/UX Figma.",
     url: "https://portfolio-ajundev.vercel.app",
-    siteName: "AjunDev Portfolio",
+    siteName: "AjunDev — Arjuna Dwi Wijaksono",
     locale: "id_ID",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: `${PROFILE.fullName} — ${PROFILE.role}`,
+    title: `${PROFILE.fullName} (AjunDev) — ${PROFILE.role}`,
     description:
-      "UI/UX Designer & Frontend Developer — 4 aplikasi web produksi di Vercel dan 2 studi kasus UI/UX Figma.",
+      "Portofolio resmi Arjuna Dwi Wijaksono (AjunDev) — 4 aplikasi web live di Vercel dan 2 studi kasus UI/UX Figma.",
   },
 };
 

@@ -9,7 +9,7 @@ export const PROFILE: ProfileData = {
   heroHeadline:
     "Merancang UI yang jernih, membangunnya jadi web yang cepat.",
   heroSubheadline:
-    "Saya Arjuna Dwi Wijaksono, UI/UX Designer & Frontend Developer berbasis di Sukabumi, Jawa Barat. Saya menjembatani riset pengguna, Design System berbasis tokens, hingga implementasi aplikasi web modern dengan React, Next.js, TypeScript, dan Tailwind CSS.",
+    "Saya Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer berbasis di Sukabumi, Jawa Barat. Saya menjembatani riset pengguna, Design System berbasis tokens, hingga implementasi aplikasi web modern dengan React, Next.js, TypeScript, dan Tailwind CSS.",
   heroPortrait: {
     id: "arjuna-seated",
     src: "/images/personal/arjuna-seated.jpg",

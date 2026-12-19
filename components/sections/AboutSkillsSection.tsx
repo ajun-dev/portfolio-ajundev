@@ -48,7 +48,10 @@ export function AboutSkillsSection() {
                 Profile
               </p>
               <h3 className="mt-2 text-xl font-bold text-[#111827]">
-                {PROFILE.fullName}
+                {PROFILE.fullName}{" "}
+                <span className="font-mono text-sm font-semibold text-[#1F3D2B]">
+                  (AjunDev)
+                </span>
               </h3>
               <p className="mt-1 font-mono text-xs text-[#1F3D2B]">
                 {PROFILE.role} · {PROFILE.location}

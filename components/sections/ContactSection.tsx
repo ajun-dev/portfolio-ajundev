@@ -188,7 +188,7 @@ export function ContactSection() {
                   <a
                     href={PROFILE.contact.instagramUrl}
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="me noopener noreferrer"
                     aria-label="Kunjungi profil Instagram Arjuna Dwi Wijaksono (buka di tab baru)"
                     className="inline-flex min-h-[48px] items-center justify-between rounded-xl border border-[#E5E7EB] bg-white px-4 py-3 text-sm font-semibold text-[#111827] transition-colors hover:border-[#1F3D2B] hover:bg-[#EDF4F0]/50 hover:text-[#1F3D2B]"
                   >
@@ -205,7 +205,7 @@ export function ContactSection() {
                   <a
                     href={PROFILE.contact.githubUrl}
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="me noopener noreferrer"
                     aria-label="Kunjungi profil GitHub Arjuna Dwi Wijaksono (buka di tab baru)"
                     className="inline-flex min-h-[48px] items-center justify-between rounded-xl border border-[#E5E7EB] bg-white px-4 py-3 text-sm font-semibold text-[#111827] transition-colors hover:border-[#1F3D2B] hover:bg-[#EDF4F0]/50 hover:text-[#1F3D2B]"
                   >

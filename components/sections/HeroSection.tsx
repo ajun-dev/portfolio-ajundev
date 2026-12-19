@@ -29,7 +29,10 @@ export function HeroSection() {
               </span>
             </div>
 
-            {/* Primary Headline */}
+            {/* Primary Brand Identity Eyebrow & Headline */}
+            <p className="mb-3 font-mono text-xs font-semibold uppercase tracking-wider text-[#1F3D2B]">
+              {PROFILE.fullName} · AjunDev
+            </p>
             <h1
               id="hero-heading"
               className="text-3xl font-bold leading-[1.14] tracking-tight text-[#111827] sm:text-5xl lg:text-[3.125rem]"
