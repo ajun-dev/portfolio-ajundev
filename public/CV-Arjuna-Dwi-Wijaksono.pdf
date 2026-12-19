@@ -1,0 +1,59 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 2679 >>
+stream
+0.90 0.91 0.92 RG 1 w 54 732 m 541 732 l S
+BT /F2 20 Tf 0.07 0.09 0.15 rg 54 780 Td (ARJUNA DWI WIJAKSONO) Tj ET
+BT /F1 11 Tf 0.12 0.24 0.17 rg 54 760 Td (UI/UX Designer & Frontend Developer  |  Sukabumi, Jawa Barat) Tj ET
+BT /F1 9.5 Tf 0.29 0.33 0.39 rg 54 744 Td (Email: arjunadwi.w07@gmail.com  |  LinkedIn: /in/arjuna-dwi-wijaksono  |  GitHub: /arjunadwiwijaksono) Tj ET
+BT /F2 11 Tf 0.12 0.24 0.17 rg 54 710 Td (PROFILE SUMMARY) Tj ET
+BT /F1 10 Tf 0.15 0.18 0.23 rg 54 693 Td (UI/UX Designer dan Frontend Developer yang menjembatani riset pengguna, Design System berbasis) Tj ET
+BT /F1 10 Tf 0.15 0.18 0.23 rg 54 679 Td (variable tokens, hingga implementasi frontend web modern yang cepat, responsif, dan aksesibel) Tj ET
+BT /F1 10 Tf 0.15 0.18 0.23 rg 54 665 Td (\(WCAG 2.2 AA\) menggunakan React, Next.js, TypeScript, dan Tailwind CSS.) Tj ET
+BT /F2 11 Tf 0.12 0.24 0.17 rg 54 632 Td (SELECTED WORKS) Tj ET
+BT /F2 10.5 Tf 0.07 0.09 0.15 rg 54 614 Td (1. Toko Anjani \(Mobile Store & Admin Web\) - 2025) Tj ET
+BT /F1 9.5 Tf 0.22 0.25 0.30 rg 54 599 Td (Perancangan UI/UX Mobile E-Commerce pelanggan dan admin web dashboard untuk toko kelontong) Tj ET
+BT /F1 9.5 Tf 0.22 0.25 0.30 rg 54 586 Td (dengan metode Design Thinking, mencakup checkout flow, pengiriman, serta pembayaran COD,) Tj ET
+BT /F1 9.5 Tf 0.22 0.25 0.30 rg 54 573 Td (transfer bank, dan QRIS.) Tj ET
+BT /F2 10.5 Tf 0.07 0.09 0.15 rg 54 546 Td (2. Sena - Platform Manajemen Bengkel & Booking Servis Motor - 2026) Tj ET
+BT /F1 9.5 Tf 0.22 0.25 0.30 rg 54 531 Td (Multi-page web design bergaya clean utilitarian editorial: 7 halaman utama, 3-step booking flow,) Tj ET
+BT /F1 9.5 Tf 0.22 0.25 0.30 rg 54 518 Td (live tracking sparepart, dashboard admin bengkel, Design System \(47 variable tokens\), serta) Tj ET
+BT /F1 9.5 Tf 0.22 0.25 0.30 rg 54 505 Td (interactive prototype Smart Animate.) Tj ET
+BT /F2 11 Tf 0.12 0.24 0.17 rg 54 472 Td (CORE SKILLS) Tj ET
+BT /F1 10 Tf 0.15 0.18 0.23 rg 54 454 Td (- UI/UX Design    - Design System    - Wireframing    - Prototyping    - Usability Testing) Tj ET
+BT /F1 10 Tf 0.15 0.18 0.23 rg 54 439 Td (- Frontend Development \(React, Next.js App Router, TypeScript, Tailwind CSS, Semantic HTML5\)) Tj ET
+BT /F2 11 Tf 0.12 0.24 0.17 rg 54 407 Td (TOOLS & TECH STACK) Tj ET
+BT /F1 10 Tf 0.15 0.18 0.23 rg 54 389 Td (- Figma \(UI Design, Variable Tokens, Auto-Layout, Interactive Prototype Smart Animate\)) Tj ET
+BT /F1 10 Tf 0.15 0.18 0.23 rg 54 374 Td (- FigCraft \(Design System Workflow, Component Mapping & Layout Documentation\)) Tj ET
+BT /F1 10 Tf 0.15 0.18 0.23 rg 54 359 Td (- Next.js, React, TypeScript, Tailwind CSS, Framer Motion \(Frontend Engineering\)) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3126
+%%EOF

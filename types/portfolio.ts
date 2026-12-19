@@ -1,0 +1,79 @@
+export type WorkTrack = "ui-ux" | "frontend";
+
+export type ProjectCategory = "semua" | "mobile-web" | "web-platform";
+
+export interface WorkLink {
+  readonly label: string;
+  readonly url: string;
+  readonly kind?: "prototype" | "figma" | "demo" | "github" | "external";
+}
+
+export interface UiUxProject {
+  readonly id: string;
+  readonly title: string;
+  readonly categoryLabel: string;
+  readonly year: string;
+  readonly filterCategory: Exclude<ProjectCategory, "semua">;
+  readonly image: string;
+  readonly imageAlt: string;
+  /** Daftar tautan langsung (link pertama jadi aksi utama saat gambar diklik) */
+  readonly links: readonly WorkLink[];
+}
+
+export interface FrontendProject {
+  readonly id: string;
+  readonly title: string;
+  readonly techLabel: string;
+  readonly year: string;
+  readonly image: string;
+  readonly imageAlt: string;
+  /** Tautan langsung ke website / Live Demo */
+  readonly liveUrl: string;
+  /** Tautan opsional ke repositori GitHub */
+  readonly repoUrl?: string;
+}
+
+export interface PersonalPhoto {
+  readonly id: string;
+  readonly src: string;
+  readonly alt: string;
+  readonly caption: string;
+  readonly frameCode: string;
+}
+
+export interface ProfileData {
+  readonly fullName: string;
+  readonly brandMark: string;
+  readonly role: string;
+  readonly location: string;
+  readonly availabilityLabel: string;
+  readonly heroHeadline: string;
+  readonly heroSubheadline: string;
+  readonly heroPortrait: PersonalPhoto;
+  readonly aboutTitle: string;
+  readonly aboutParagraphs: readonly string[];
+  readonly principles: readonly {
+    readonly title: string;
+    readonly description: string;
+  }[];
+  readonly skills: readonly {
+    readonly name: string;
+    readonly detail: string;
+  }[];
+  readonly tools: readonly {
+    readonly name: string;
+    readonly category: string;
+    readonly description: string;
+  }[];
+  readonly contact: {
+    readonly heading: string;
+    readonly description: string;
+    readonly email: string;
+    readonly linkedinUrl: string;
+    readonly linkedinLabel: string;
+    readonly githubUrl: string;
+    readonly githubLabel: string;
+    readonly cvPath: string;
+    readonly cvFilename: string;
+  };
+}
