@@ -17,6 +17,7 @@ import {
   WhatsAppIcon,
 } from "@/components/ui/BrandIcons";
 import { PROFILE } from "@/data/profile";
+import { useLanguage } from "@/lib/i18n/LanguageProvider";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { FadeInUp } from "@/components/ui/MotionPrimitives";
 
@@ -41,6 +42,7 @@ function sanitizeText(value: string): string {
 }
 
 export function ContactSection() {
+  const { t, pick } = useLanguage();
   const [copied, setCopied] = useState(false);
   const [formState, setFormState] = useState<FormState>({
     name: "",
@@ -69,14 +71,13 @@ export function ContactSection() {
     const cleanMessage = sanitizeText(values.message);
 
     if (cleanName.length < 2) {
-      nextErrors.name = "Tulis namamu dulu ya (minimal 2 karakter).";
+      nextErrors.name = t.contact.errName;
     }
     if (!EMAIL_PATTERN.test(cleanEmail)) {
-      nextErrors.email = "Format emailnya belum valid.";
+      nextErrors.email = t.contact.errEmail;
     }
     if (cleanMessage.length < 10) {
-      nextErrors.message =
-        "Tulis sedikit detail pesannya dulu (minimal 10 karakter).";
+      nextErrors.message = t.contact.errMessage;
     }
 
     return nextErrors;
@@ -98,12 +99,14 @@ export function ContactSection() {
     const cleanMessage = sanitizeText(formState.message);
 
     const subject = encodeURIComponent(
-      `Pesan Portofolio AjunDev dari ${cleanName}`
+      `${t.contact.draftSubjectPrefix} ${cleanName}`,
     );
-    const plainBody = `Halo Arjuna,\n\nNama: ${cleanName}\nEmail: ${cleanEmail}\n\nPesan:\n${cleanMessage}\n`;
+    const plainBody = `${t.contact.draftGreeting}\n\n${t.contact.draftNameField}: ${cleanName}\n${t.contact.draftEmailField}: ${cleanEmail}\n\n${t.contact.draftMessageField}:\n${cleanMessage}\n`;
     const body = encodeURIComponent(plainBody);
 
-    setPreparedMailto(`mailto:${PROFILE.contact.email}?subject=${subject}&body=${body}`);
+    setPreparedMailto(
+      `mailto:${PROFILE.contact.email}?subject=${subject}&body=${body}`,
+    );
     setPreparedWhatsapp(`https://wa.me/6285174304536?text=${body}`);
 
     window.setTimeout(() => {
@@ -123,32 +126,32 @@ export function ContactSection() {
     <section
       id="kontak"
       aria-labelledby="kontak-heading"
-      className="bg-[#FAFAFA] py-16 sm:py-24"
+      className="bg-page py-16 sm:py-24"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           id="kontak-heading"
-          indexLabel="03 / Kontak"
-          title={PROFILE.contact.heading}
-          description={PROFILE.contact.description}
+          indexLabel={t.contact.indexLabel}
+          title={pick(PROFILE.contact.heading)}
+          description={pick(PROFILE.contact.description)}
         />
 
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
           {/* Direct Channels */}
           <FadeInUp className="space-y-4 lg:col-span-5">
-            <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 sm:p-8">
-              <p className="font-mono text-xs font-medium uppercase tracking-wider text-[#6B7280]">
-                Kontak Langsung
+            <div className="rounded-2xl border border-border-subtle bg-surface p-6 sm:p-8">
+              <p className="font-mono text-xs font-medium uppercase tracking-wider text-ink-muted">
+                {t.contact.directChannelsEyebrow}
               </p>
 
               <div className="mt-5 space-y-3">
                 {/* Primary WhatsApp Action */}
                 <a
-                  href={PROFILE.contact.whatsappUrl}
+                  href={pick(PROFILE.contact.whatsappUrl)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Hubungi Arjuna Dwi Wijaksono via WhatsApp (buka di tab baru)"
-                  className="flex min-h-[52px] w-full items-center justify-between gap-3 rounded-xl bg-[#1F3D2B] px-5 py-3.5 text-white transition-colors hover:bg-[#162E20] active:bg-[#0F2116]"
+                  aria-label={t.contact.whatsappAriaLabel}
+                  className="flex min-h-[52px] w-full items-center justify-between gap-3 rounded-xl bg-brand px-5 py-3.5 text-on-brand transition-colors hover:bg-brand-hover active:bg-brand-active"
                 >
                   <span className="flex min-w-0 items-center gap-3">
                     <WhatsAppIcon className="h-5 w-5 shrink-0" aria-hidden="true" />
@@ -162,65 +165,74 @@ export function ContactSection() {
                 {/* Direct Email Action */}
                 <a
                   href={`mailto:${PROFILE.contact.email}`}
-                  className="flex min-h-[50px] w-full items-center justify-between gap-3 rounded-xl border border-[#D1D5DB] bg-white px-5 py-3 text-[#111827] transition-colors hover:border-[#1F3D2B] hover:bg-[#EDF4F0]/50 hover:text-[#1F3D2B]"
+                  className="flex min-h-[50px] w-full items-center justify-between gap-3 rounded-xl border border-border-strong bg-surface px-5 py-3 text-ink transition-colors hover:border-brand-border hover:bg-brand-subtle hover:text-brand-text"
                 >
                   <span className="flex min-w-0 items-center gap-3">
-                    <Mail className="h-5 w-5 shrink-0 text-[#1F3D2B]" aria-hidden="true" />
+                    <Mail
+                      className="h-5 w-5 shrink-0 text-brand-text"
+                      aria-hidden="true"
+                    />
                     <span className="truncate text-sm font-semibold sm:text-base">
                       {PROFILE.contact.email}
                     </span>
                   </span>
-                  <ExternalLink className="h-4 w-4 shrink-0 text-[#6B7280]" aria-hidden="true" />
+                  <ExternalLink
+                    className="h-4 w-4 shrink-0 text-ink-muted"
+                    aria-hidden="true"
+                  />
                 </a>
 
                 {/* Copy Email Button with Success Feedback */}
                 <button
                   type="button"
                   onClick={handleCopyEmail}
-                  aria-label="Salin alamat email Arjuna"
+                  aria-label={t.contact.copyEmailAriaLabel}
                   className={`flex min-h-[48px] w-full items-center justify-between rounded-xl border px-4 py-3 text-sm font-semibold transition-colors ${
                     copied
-                      ? "border-[#BBF7D0] bg-[#F0FDF4] text-[#15803D]"
-                      : "border-[#E5E7EB] bg-[#FAFAFA] text-[#111827] hover:border-[#D1D5DB] hover:bg-[#F3F4F6] active:bg-[#E5E7EB]"
+                      ? "border-[var(--color-success-border)] bg-[var(--color-success-bg)] text-[var(--color-success)]"
+                      : "border-border-subtle bg-page text-ink hover:border-border-strong hover:bg-surface-subtle"
                   }`}
                 >
                   <span className="flex items-center gap-2.5">
                     {copied ? (
                       <Check className="h-4 w-4" aria-hidden="true" />
                     ) : (
-                      <Copy className="h-4 w-4 text-[#4B5563]" aria-hidden="true" />
+                      <Copy
+                        className="h-4 w-4 text-ink-secondary"
+                        aria-hidden="true"
+                      />
                     )}
                     <span>
                       {copied
-                        ? "Alamat email berhasil disalin"
-                        : "Salin Alamat Email"}
+                        ? t.contact.copiedEmailLabel
+                        : t.contact.copyEmailLabel}
                     </span>
                   </span>
                   <span className="font-mono text-xs">
-                    {copied ? "Tersalin" : "Salin"}
+                    {copied ? t.contact.copiedShort : t.contact.copyShort}
                   </span>
                 </button>
               </div>
 
               {/* Social Buttons */}
-              <div className="mt-6 border-t border-[#E5E7EB] pt-6">
-                <p className="mb-3 font-mono text-xs uppercase tracking-wider text-[#6B7280]">
-                  Sosial &amp; Kode
+              <div className="mt-6 border-t border-border-subtle pt-6">
+                <p className="mb-3 font-mono text-xs uppercase tracking-wider text-ink-muted">
+                  {t.contact.socialHeading}
                 </p>
                 <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                   <a
                     href={PROFILE.contact.instagramUrl}
                     target="_blank"
                     rel="me noopener noreferrer"
-                    aria-label="Kunjungi profil Instagram Arjuna Dwi Wijaksono (buka di tab baru)"
-                    className="inline-flex min-h-[48px] items-center justify-between rounded-xl border border-[#E5E7EB] bg-white px-4 py-3 text-sm font-semibold text-[#111827] transition-colors hover:border-[#1F3D2B] hover:bg-[#EDF4F0]/50 hover:text-[#1F3D2B]"
+                    aria-label={t.contact.instagramAriaLabel}
+                    className="inline-flex min-h-[48px] items-center justify-between rounded-xl border border-border-subtle bg-surface px-4 py-3 text-sm font-semibold text-ink transition-colors hover:border-brand-border hover:bg-brand-subtle hover:text-brand-text"
                   >
                     <span className="flex items-center gap-2.5">
                       <InstagramIcon className="h-4 w-4" aria-hidden="true" />
                       <span>{PROFILE.contact.instagramLabel}</span>
                     </span>
                     <ExternalLink
-                      className="h-3.5 w-3.5 text-[#6B7280]"
+                      className="h-3.5 w-3.5 text-ink-muted"
                       aria-hidden="true"
                     />
                   </a>
@@ -229,15 +241,15 @@ export function ContactSection() {
                     href={PROFILE.contact.githubUrl}
                     target="_blank"
                     rel="me noopener noreferrer"
-                    aria-label="Kunjungi profil GitHub Arjuna Dwi Wijaksono (buka di tab baru)"
-                    className="inline-flex min-h-[48px] items-center justify-between rounded-xl border border-[#E5E7EB] bg-white px-4 py-3 text-sm font-semibold text-[#111827] transition-colors hover:border-[#1F3D2B] hover:bg-[#EDF4F0]/50 hover:text-[#1F3D2B]"
+                    aria-label={t.contact.githubAriaLabel}
+                    className="inline-flex min-h-[48px] items-center justify-between rounded-xl border border-border-subtle bg-surface px-4 py-3 text-sm font-semibold text-ink transition-colors hover:border-brand-border hover:bg-brand-subtle hover:text-brand-text"
                   >
                     <span className="flex items-center gap-2.5">
                       <GitHubIcon className="h-4 w-4" aria-hidden="true" />
                       <span>{PROFILE.contact.githubLabel}</span>
                     </span>
                     <ExternalLink
-                      className="h-3.5 w-3.5 text-[#6B7280]"
+                      className="h-3.5 w-3.5 text-ink-muted"
                       aria-hidden="true"
                     />
                   </a>
@@ -248,29 +260,28 @@ export function ContactSection() {
 
           {/* Collaboration Form with Full Semantic States */}
           <FadeInUp delay={0.08} className="lg:col-span-7">
-            <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 sm:p-8">
-              <p className="font-mono text-xs font-medium uppercase tracking-wider text-[#6B7280]">
-                Kirim Pesan Cepat
+            <div className="rounded-2xl border border-border-subtle bg-surface p-6 sm:p-8">
+              <p className="font-mono text-xs font-medium uppercase tracking-wider text-ink-muted">
+                {t.contact.formEyebrow}
               </p>
 
               {status === "success" ? (
                 <div
                   role="status"
                   aria-live="polite"
-                  className="mt-5 space-y-5 rounded-xl border border-[#BBF7D0] bg-[#F0FDF4] p-6"
+                  className="mt-5 space-y-5 rounded-xl border border-[var(--color-success-border)] bg-[var(--color-success-bg)] p-6"
                 >
                   <div className="flex items-start gap-3">
                     <CheckCircle2
-                      className="mt-0.5 h-5 w-5 shrink-0 text-[#15803D]"
+                      className="mt-0.5 h-5 w-5 shrink-0 text-[var(--color-success)]"
                       aria-hidden="true"
                     />
                     <div>
-                      <h3 className="text-base font-semibold text-[#111827]">
-                        Draf pesan sudah siap dikirim
+                      <h3 className="text-base font-semibold text-ink">
+                        {t.contact.draftReadyTitle}
                       </h3>
-                      <p className="mt-1 text-sm leading-relaxed text-[#374151]">
-                        Pilih mau kirim lewat WhatsApp atau email, isi pesannya
-                        sudah otomatis terisi.
+                      <p className="mt-1 text-sm leading-relaxed text-ink-secondary">
+                        {t.contact.draftReadyDescription}
                       </p>
                     </div>
                   </div>
@@ -280,24 +291,24 @@ export function ContactSection() {
                       href={preparedWhatsapp}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-[#1F3D2B] px-5 text-sm font-semibold text-white transition-colors hover:bg-[#162E20]"
+                      className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-brand px-5 text-sm font-semibold text-on-brand transition-colors hover:bg-brand-hover"
                     >
                       <WhatsAppIcon className="h-4 w-4" aria-hidden="true" />
-                      <span>Kirim via WhatsApp</span>
+                      <span>{t.contact.sendViaWhatsapp}</span>
                     </a>
                     <a
                       href={preparedMailto}
-                      className="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-[#1F3D2B] bg-white px-5 text-sm font-semibold text-[#1F3D2B] transition-colors hover:bg-[#EDF4F0]"
+                      className="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-brand-border bg-surface px-5 text-sm font-semibold text-brand-text transition-colors hover:bg-brand-subtle"
                     >
                       <Mail className="h-4 w-4" aria-hidden="true" />
-                      <span>Kirim via Email</span>
+                      <span>{t.contact.sendViaEmail}</span>
                     </a>
                     <button
                       type="button"
                       onClick={handleResetForm}
-                      className="inline-flex min-h-[44px] items-center rounded-lg border border-[#D1D5DB] bg-white px-5 text-sm font-semibold text-[#111827] transition-colors hover:bg-[#F3F4F6]"
+                      className="inline-flex min-h-[44px] items-center rounded-lg border border-border-strong bg-surface px-5 text-sm font-semibold text-ink transition-colors hover:bg-surface-subtle"
                     >
-                      Tulis Pesan Baru
+                      {t.contact.writeNewMessage}
                     </button>
                   </div>
                 </div>
@@ -312,9 +323,9 @@ export function ContactSection() {
                     <div>
                       <label
                         htmlFor="kontak-nama"
-                        className="mb-1.5 block text-sm font-semibold text-[#111827]"
+                        className="mb-1.5 block text-sm font-semibold text-ink"
                       >
-                        Nama Lengkap
+                        {t.contact.nameLabel}
                       </label>
                       <input
                         id="kontak-nama"
@@ -336,20 +347,23 @@ export function ContactSection() {
                         aria-describedby={
                           errors.name ? "kontak-nama-error" : undefined
                         }
-                        placeholder="Nama kamu"
-                        className={`min-h-[44px] w-full rounded-lg border bg-white px-3.5 text-base text-[#111827] placeholder:text-[#6B7280] transition-colors ${
+                        placeholder={t.contact.namePlaceholder}
+                        className={`min-h-[44px] w-full rounded-lg border bg-page px-3.5 text-base text-ink placeholder:text-ink-muted transition-colors ${
                           errors.name
-                            ? "border-[#B91C1C] bg-[#FEF2F2]/40"
-                            : "border-[#D1D5DB] hover:border-[#9CA3AF] focus:border-[#1F3D2B]"
+                            ? "border-[var(--color-error)] bg-[var(--color-error-bg)]"
+                            : "border-border-strong hover:border-ink-muted focus:border-brand-text"
                         }`}
                       />
                       {errors.name ? (
                         <p
                           id="kontak-nama-error"
                           role="alert"
-                          className="mt-1.5 flex items-center gap-1.5 text-xs font-medium text-[#B91C1C]"
+                          className="mt-1.5 flex items-center gap-1.5 text-xs font-medium text-[var(--color-error)]"
                         >
-                          <AlertCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                          <AlertCircle
+                            className="h-3.5 w-3.5 shrink-0"
+                            aria-hidden="true"
+                          />
                           <span>{errors.name}</span>
                         </p>
                       ) : null}
@@ -359,9 +373,9 @@ export function ContactSection() {
                     <div>
                       <label
                         htmlFor="kontak-email"
-                        className="mb-1.5 block text-sm font-semibold text-[#111827]"
+                        className="mb-1.5 block text-sm font-semibold text-ink"
                       >
-                        Alamat Email
+                        {t.contact.emailLabel}
                       </label>
                       <input
                         id="kontak-email"
@@ -376,27 +390,33 @@ export function ContactSection() {
                             email: event.target.value,
                           }));
                           if (errors.email) {
-                            setErrors((prev) => ({ ...prev, email: undefined }));
+                            setErrors((prev) => ({
+                              ...prev,
+                              email: undefined,
+                            }));
                           }
                         }}
                         aria-invalid={Boolean(errors.email)}
                         aria-describedby={
                           errors.email ? "kontak-email-error" : undefined
                         }
-                        placeholder="email@kamu.com"
-                        className={`min-h-[44px] w-full rounded-lg border bg-white px-3.5 text-base text-[#111827] placeholder:text-[#6B7280] transition-colors ${
+                        placeholder={t.contact.emailPlaceholder}
+                        className={`min-h-[44px] w-full rounded-lg border bg-page px-3.5 text-base text-ink placeholder:text-ink-muted transition-colors ${
                           errors.email
-                            ? "border-[#B91C1C] bg-[#FEF2F2]/40"
-                            : "border-[#D1D5DB] hover:border-[#9CA3AF] focus:border-[#1F3D2B]"
+                            ? "border-[var(--color-error)] bg-[var(--color-error-bg)]"
+                            : "border-border-strong hover:border-ink-muted focus:border-brand-text"
                         }`}
                       />
                       {errors.email ? (
                         <p
                           id="kontak-email-error"
                           role="alert"
-                          className="mt-1.5 flex items-center gap-1.5 text-xs font-medium text-[#B91C1C]"
+                          className="mt-1.5 flex items-center gap-1.5 text-xs font-medium text-[var(--color-error)]"
                         >
-                          <AlertCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                          <AlertCircle
+                            className="h-3.5 w-3.5 shrink-0"
+                            aria-hidden="true"
+                          />
                           <span>{errors.email}</span>
                         </p>
                       ) : null}
@@ -407,9 +427,9 @@ export function ContactSection() {
                   <div>
                     <label
                       htmlFor="kontak-pesan"
-                      className="mb-1.5 block text-sm font-semibold text-[#111827]"
+                      className="mb-1.5 block text-sm font-semibold text-ink"
                     >
-                      Pesan atau Detail Proyek
+                      {t.contact.messageLabel}
                     </label>
                     <textarea
                       id="kontak-pesan"
@@ -423,27 +443,33 @@ export function ContactSection() {
                           message: event.target.value,
                         }));
                         if (errors.message) {
-                          setErrors((prev) => ({ ...prev, message: undefined }));
+                          setErrors((prev) => ({
+                            ...prev,
+                            message: undefined,
+                          }));
                         }
                       }}
                       aria-invalid={Boolean(errors.message)}
                       aria-describedby={
                         errors.message ? "kontak-pesan-error" : undefined
                       }
-                      placeholder="Ceritakan singkat soal lowongan, jadwal ngobrol, atau proyek yang lagi dikerjakan..."
-                      className={`w-full rounded-lg border bg-white p-3.5 text-base text-[#111827] placeholder:text-[#6B7280] transition-colors ${
+                      placeholder={t.contact.messagePlaceholder}
+                      className={`w-full rounded-lg border bg-page p-3.5 text-base text-ink placeholder:text-ink-muted transition-colors ${
                         errors.message
-                          ? "border-[#B91C1C] bg-[#FEF2F2]/40"
-                          : "border-[#D1D5DB] hover:border-[#9CA3AF] focus:border-[#1F3D2B]"
+                          ? "border-[var(--color-error)] bg-[var(--color-error-bg)]"
+                          : "border-border-strong hover:border-ink-muted focus:border-brand-text"
                       }`}
                     />
                     {errors.message ? (
                       <p
                         id="kontak-pesan-error"
                         role="alert"
-                        className="mt-1.5 flex items-center gap-1.5 text-xs font-medium text-[#B91C1C]"
+                        className="mt-1.5 flex items-center gap-1.5 text-xs font-medium text-[var(--color-error)]"
                       >
-                        <AlertCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                        <AlertCircle
+                          className="h-3.5 w-3.5 shrink-0"
+                          aria-hidden="true"
+                        />
                         <span>{errors.message}</span>
                       </p>
                     ) : null}
@@ -451,14 +477,14 @@ export function ContactSection() {
 
                   {/* Submit Button */}
                   <div className="flex flex-wrap items-center justify-between gap-4 pt-1">
-                    <p className="font-mono text-xs text-[#6B7280]">
-                      Biasanya dibalas dalam 1×24 jam
+                    <p className="font-mono text-xs text-ink-muted">
+                      {t.contact.responseTimeNote}
                     </p>
                     <button
                       type="submit"
                       disabled={status === "submitting"}
                       aria-busy={status === "submitting"}
-                      className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-lg bg-[#1F3D2B] px-6 py-3 text-base font-semibold text-white transition-colors hover:bg-[#162E20] active:bg-[#0F2116] disabled:cursor-not-allowed disabled:opacity-70"
+                      className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-lg bg-brand px-6 py-3 text-base font-semibold text-on-brand transition-colors hover:bg-brand-hover active:bg-brand-active disabled:cursor-not-allowed disabled:opacity-70"
                     >
                       {status === "submitting" ? (
                         <>
@@ -466,12 +492,12 @@ export function ContactSection() {
                             className="h-4 w-4 animate-spin"
                             aria-hidden="true"
                           />
-                          <span>Menyiapkan Pesan...</span>
+                          <span>{t.contact.submittingLabel}</span>
                         </>
                       ) : (
                         <>
                           <Send className="h-4 w-4" aria-hidden="true" />
-                          <span>Kirim Pesan</span>
+                          <span>{t.contact.submitLabel}</span>
                         </>
                       )}
                     </button>

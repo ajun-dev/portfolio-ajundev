@@ -5,16 +5,16 @@ import { ChevronDown, ChevronUp, Code2, LayoutGrid, Layers } from "lucide-react"
 import { motion } from "framer-motion";
 import { PROJECTS } from "@/data/projects";
 import { FRONTEND_PROJECTS } from "@/data/frontend-projects";
-import type { ProjectCategory, WorkLink, WorkTrack } from "@/types/portfolio";
+import type { ProjectCategory, WorkTrack } from "@/types/portfolio";
+import { useLanguage } from "@/lib/i18n/LanguageProvider";
+import type { Locale, TranslationDictionary } from "@/lib/i18n/types";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { WorkShowcaseCard } from "@/components/sections/WorkShowcaseCard";
+import {
+  WorkShowcaseCard,
+  type ResolvedWorkLink,
+} from "@/components/sections/WorkShowcaseCard";
 
 const INITIAL_VISIBLE_COUNT = 4;
-
-interface FilterOption {
-  readonly value: ProjectCategory;
-  readonly label: string;
-}
 
 interface UnifiedWorkItem {
   readonly id: string;
@@ -25,65 +25,75 @@ interface UnifiedWorkItem {
   readonly highlights: readonly string[];
   readonly image: string;
   readonly imageAlt: string;
-  readonly links: readonly WorkLink[];
+  readonly links: readonly ResolvedWorkLink[];
 }
 
-const FILTER_OPTIONS: readonly FilterOption[] = [
-  { value: "semua", label: "Semua UI/UX" },
-  { value: "mobile-web", label: "Mobile & Admin Web" },
-  { value: "web-platform", label: "Web Platform" },
-];
-
-function mapFrontendToUnified(): readonly UnifiedWorkItem[] {
+function mapFrontendToUnified(
+  locale: Locale,
+  dict: TranslationDictionary,
+): readonly UnifiedWorkItem[] {
   return FRONTEND_PROJECTS.map((project) => ({
     id: `fe-${project.id}`,
     title: project.title,
     meta: `${project.year} · ${project.techLabel}`,
-    disciplineBadge: "Frontend Web",
-    summary: project.summary,
-    highlights: project.highlights,
+    disciplineBadge: dict.works.badgeFrontend,
+    summary: project.summary[locale],
+    highlights: project.highlights[locale],
     image: project.image,
-    imageAlt: project.imageAlt,
+    imageAlt: project.imageAlt[locale],
     links: [
       {
-        label: "Live Demo",
+        label: dict.works.liveDemoLabel,
         url: project.liveUrl,
         kind: "demo",
       },
       ...(project.repoUrl
         ? [
             {
-              label: "GitHub",
+              label: dict.works.githubLabel,
               url: project.repoUrl,
               kind: "github" as const,
             },
           ]
         : []),
-      ...(project.extraLinks ?? []),
+      ...(project.extraLinks ?? []).map((extra) => ({
+        label: extra.label[locale],
+        url: extra.url,
+        ...(extra.kind !== undefined ? { kind: extra.kind } : {}),
+      })),
     ],
   }));
 }
 
 function mapUiUxToUnified(
   projects: typeof PROJECTS,
+  locale: Locale,
+  dict: TranslationDictionary,
 ): readonly UnifiedWorkItem[] {
   return projects.map((project) => ({
     id: `uiux-${project.id}`,
     title: project.title,
-    meta: `${project.year} · ${project.categoryLabel}`,
-    disciplineBadge: "UI/UX Design",
-    summary: project.summary,
-    highlights: project.highlights,
+    meta: `${project.year} · ${project.categoryLabel[locale]}`,
+    disciplineBadge: dict.works.badgeUiUx,
+    summary: project.summary[locale],
+    highlights: project.highlights[locale],
     image: project.image,
-    imageAlt: project.imageAlt,
-    links: project.links,
+    imageAlt: project.imageAlt[locale],
+    links: project.links.map((link) => ({
+      label: link.label[locale],
+      url: link.url,
+      ...(link.kind !== undefined ? { kind: link.kind } : {}),
+    })),
   }));
 }
 
-function buildCuratedAllWorks(): readonly UnifiedWorkItem[] {
-  const frontend = mapFrontendToUnified();
-  const uiUx = mapUiUxToUnified(PROJECTS);
-  // Selang-seling per baris (grid 2 kolom desktop): kolom kiri Frontend, kolom kanan UI/UX
+function buildCuratedAllWorks(
+  locale: Locale,
+  dict: TranslationDictionary,
+): readonly UnifiedWorkItem[] {
+  const frontend = mapFrontendToUnified(locale, dict);
+  const uiUx = mapUiUxToUnified(PROJECTS, locale, dict);
+  // Alternate per row on 2-col desktop grid: left Frontend, right UI/UX
   const interleaved: UnifiedWorkItem[] = [];
   const maxPairs = Math.max(frontend.length, uiUx.length);
 
@@ -96,6 +106,7 @@ function buildCuratedAllWorks(): readonly UnifiedWorkItem[] {
 }
 
 export function SelectedWorksSection() {
+  const { locale, t } = useLanguage();
   const [activeTrack, setActiveTrack] = useState<WorkTrack>("semua");
   const [activeCategory, setActiveCategory] =
     useState<ProjectCategory>("semua");
@@ -103,9 +114,18 @@ export function SelectedWorksSection() {
 
   const totalCount = FRONTEND_PROJECTS.length + PROJECTS.length;
 
+  const filterOptions: readonly {
+    readonly value: ProjectCategory;
+    readonly label: string;
+  }[] = [
+    { value: "semua", label: t.works.filterAllUiUx },
+    { value: "mobile-web", label: t.works.filterMobileWeb },
+    { value: "web-platform", label: t.works.filterWebPlatform },
+  ];
+
   const filteredWorks = useMemo<readonly UnifiedWorkItem[]>(() => {
     if (activeTrack === "frontend") {
-      return mapFrontendToUnified();
+      return mapFrontendToUnified(locale, t);
     }
     if (activeTrack === "ui-ux") {
       const filtered =
@@ -114,10 +134,10 @@ export function SelectedWorksSection() {
           : PROJECTS.filter(
               (project) => project.filterCategory === activeCategory,
             );
-      return mapUiUxToUnified(filtered);
+      return mapUiUxToUnified(filtered, locale, t);
     }
-    return buildCuratedAllWorks();
-  }, [activeCategory, activeTrack]);
+    return buildCuratedAllWorks(locale, t);
+  }, [activeCategory, activeTrack, locale, t]);
 
   const hasOverflow = filteredWorks.length > INITIAL_VISIBLE_COUNT;
   const displayedWorks =
@@ -156,22 +176,22 @@ export function SelectedWorksSection() {
     <section
       id="karya"
       aria-labelledby="karya-heading"
-      className="border-b border-[#E5E7EB] bg-[#FAFAFA] py-16 sm:py-24"
+      className="border-b border-border-subtle bg-page py-16 sm:py-24"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           id="karya-heading"
-          indexLabel="01 / Karya Pilihan"
-          title="Karya Pilihan"
-          description="Beberapa proyek frontend yang sudah live di produksi dan studi kasus UI/UX di Figma. Klik langsung untuk coba demo atau lihat desainnya."
+          indexLabel={t.works.indexLabel}
+          title={t.works.title}
+          description={t.works.description}
         />
 
         {/* Primary Discipline Tabs & UI/UX Sub-Filters */}
-        <div className="mb-8 flex flex-col justify-between gap-4 border-b border-[#E5E7EB] pb-6 lg:flex-row lg:items-center">
+        <div className="mb-8 flex flex-col justify-between gap-4 border-b border-border-subtle pb-6 lg:flex-row lg:items-center">
           <div
             role="tablist"
-            aria-label="Pilih kategori disiplin proyek"
-            className="inline-flex flex-wrap gap-2 rounded-xl border border-[#E5E7EB] bg-white p-1.5"
+            aria-label={t.works.disciplineTabsAriaLabel}
+            className="inline-flex flex-wrap gap-2 rounded-xl border border-border-subtle bg-surface p-1.5"
           >
             <button
               id="tab-semua"
@@ -182,17 +202,17 @@ export function SelectedWorksSection() {
               onClick={() => handleTrackChange("semua")}
               className={`inline-flex min-h-[44px] items-center gap-2 rounded-lg px-4 text-sm font-semibold transition-colors ${
                 activeTrack === "semua"
-                  ? "bg-[#1F3D2B] text-white"
-                  : "text-[#374151] hover:bg-[#F3F4F6] hover:text-[#111827]"
+                  ? "bg-brand text-on-brand"
+                  : "text-ink-secondary hover:bg-surface-subtle hover:text-ink"
               }`}
             >
               <LayoutGrid className="h-4 w-4" aria-hidden="true" />
-              <span>Semua Karya</span>
+              <span>{t.works.tabAll}</span>
               <span
                 className={`rounded px-1.5 py-0.5 font-mono text-xs ${
                   activeTrack === "semua"
-                    ? "bg-white/15 text-white"
-                    : "bg-[#F3F4F6] text-[#4B5563]"
+                    ? "bg-white/20 text-on-brand"
+                    : "bg-surface-subtle text-ink-secondary"
                 }`}
               >
                 {totalCount}
@@ -208,17 +228,17 @@ export function SelectedWorksSection() {
               onClick={() => handleTrackChange("frontend")}
               className={`inline-flex min-h-[44px] items-center gap-2 rounded-lg px-4 text-sm font-semibold transition-colors ${
                 activeTrack === "frontend"
-                  ? "bg-[#1F3D2B] text-white"
-                  : "text-[#374151] hover:bg-[#F3F4F6] hover:text-[#111827]"
+                  ? "bg-brand text-on-brand"
+                  : "text-ink-secondary hover:bg-surface-subtle hover:text-ink"
               }`}
             >
               <Code2 className="h-4 w-4" aria-hidden="true" />
-              <span>Frontend Development</span>
+              <span>{t.works.tabFrontend}</span>
               <span
                 className={`rounded px-1.5 py-0.5 font-mono text-xs ${
                   activeTrack === "frontend"
-                    ? "bg-white/15 text-white"
-                    : "bg-[#F3F4F6] text-[#4B5563]"
+                    ? "bg-white/20 text-on-brand"
+                    : "bg-surface-subtle text-ink-secondary"
                 }`}
               >
                 {FRONTEND_PROJECTS.length}
@@ -234,17 +254,17 @@ export function SelectedWorksSection() {
               onClick={() => handleTrackChange("ui-ux")}
               className={`inline-flex min-h-[44px] items-center gap-2 rounded-lg px-4 text-sm font-semibold transition-colors ${
                 activeTrack === "ui-ux"
-                  ? "bg-[#1F3D2B] text-white"
-                  : "text-[#374151] hover:bg-[#F3F4F6] hover:text-[#111827]"
+                  ? "bg-brand text-on-brand"
+                  : "text-ink-secondary hover:bg-surface-subtle hover:text-ink"
               }`}
             >
               <Layers className="h-4 w-4" aria-hidden="true" />
-              <span>UI/UX Design</span>
+              <span>{t.works.tabUiUx}</span>
               <span
                 className={`rounded px-1.5 py-0.5 font-mono text-xs ${
                   activeTrack === "ui-ux"
-                    ? "bg-white/15 text-white"
-                    : "bg-[#F3F4F6] text-[#4B5563]"
+                    ? "bg-white/20 text-on-brand"
+                    : "bg-surface-subtle text-ink-secondary"
                 }`}
               >
                 {PROJECTS.length}
@@ -255,10 +275,10 @@ export function SelectedWorksSection() {
           {activeTrack === "ui-ux" ? (
             <div
               role="group"
-              aria-label="Saring karya UI/UX"
+              aria-label={t.works.filterAriaLabel}
               className="flex flex-wrap items-center gap-2"
             >
-              {FILTER_OPTIONS.map((option) => {
+              {filterOptions.map((option) => {
                 const isActive = activeCategory === option.value;
                 return (
                   <button
@@ -268,8 +288,8 @@ export function SelectedWorksSection() {
                     onClick={() => handleCategoryChange(option.value)}
                     className={`inline-flex min-h-[44px] items-center rounded-lg border px-3.5 text-sm font-medium transition-colors ${
                       isActive
-                        ? "border-[#1F3D2B] bg-[#EDF4F0] text-[#1F3D2B]"
-                        : "border-[#E5E7EB] bg-white text-[#374151] hover:border-[#D1D5DB] hover:bg-[#F3F4F6]"
+                        ? "border-brand-border bg-brand-subtle text-brand-text"
+                        : "border-border-subtle bg-surface text-ink-secondary hover:border-border-strong hover:bg-surface-subtle hover:text-ink"
                     }`}
                   >
                     {option.label}
@@ -313,28 +333,30 @@ export function SelectedWorksSection() {
           ))}
         </div>
 
-        {/* Progressive Disclosure Control (berlaku otomatis untuk Semua Karya, Frontend, & UI/UX bila > 4 proyek) */}
+        {/* Progressive Disclosure Control */}
         {hasOverflow ? (
           <div className="mt-10 flex flex-col items-center gap-3">
-            <p className="font-mono text-xs text-[#6B7280]">
-              Menampilkan {displayedWorks.length} dari {filteredWorks.length}{" "}
-              karya
+            <p className="font-mono text-xs text-ink-muted">
+              {t.works.showingPrefix} {displayedWorks.length} {t.works.showingOf}{" "}
+              {filteredWorks.length} {t.works.showingSuffix}
             </p>
             <button
               type="button"
               aria-expanded={isExpanded}
               aria-controls="panel-karya"
               onClick={handleToggleExpand}
-              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl border border-[#1F3D2B] bg-white px-6 text-sm font-semibold text-[#1F3D2B] shadow-[0_1px_2px_rgba(17,24,39,0.04)] transition-colors hover:bg-[#1F3D2B] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F3D2B] active:bg-[#162E20]"
+              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl border border-brand-border bg-surface px-6 text-sm font-semibold text-brand-text shadow-[0_1px_2px_rgba(17,24,39,0.04)] transition-colors hover:bg-brand hover:text-on-brand dark:shadow-none"
             >
               {isExpanded ? (
                 <>
-                  <span>Tampilkan Lebih Sedikit</span>
+                  <span>{t.works.showLess}</span>
                   <ChevronUp className="h-4 w-4" aria-hidden="true" />
                 </>
               ) : (
                 <>
-                  <span>Lihat {hiddenCount} Karya Lainnya</span>
+                  <span>
+                    {t.works.showMorePrefix} {hiddenCount} {t.works.showMoreSuffix}
+                  </span>
                   <ChevronDown className="h-4 w-4" aria-hidden="true" />
                 </>
               )}

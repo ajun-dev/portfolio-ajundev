@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 import { PROFILE } from "@/data/profile";
+import { LanguageProvider } from "@/lib/i18n/LanguageProvider";
+import { ThemeProvider } from "@/lib/theme/ThemeProvider";
 import { MotionProvider } from "@/components/ui/MotionPrimitives";
+import { SkipLink } from "@/components/ui/SkipLink";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import "./globals.css";
@@ -110,19 +113,22 @@ export default function RootLayout({ children }: RootLayoutProps) {
   return (
     <html
       lang="id"
+      suppressHydrationWarning
       className={`${plusJakartaSans.variable} ${jetbrainsMono.variable}`}
     >
-      <body className="min-h-screen flex flex-col bg-[#FAFAFA] text-[#111827] antialiased">
-        <a href="#konten-utama" className="skip-link">
-          Lewati ke konten utama
-        </a>
-        <MotionProvider>
-          <Navbar />
-          <main id="konten-utama" className="flex-1">
-            {children}
-          </main>
-          <Footer />
-        </MotionProvider>
+      <body className="min-h-screen flex flex-col bg-page text-ink antialiased">
+        <LanguageProvider>
+          <ThemeProvider>
+            <SkipLink />
+            <MotionProvider>
+              <Navbar />
+              <main id="konten-utama" className="flex-1">
+                {children}
+              </main>
+              <Footer />
+            </MotionProvider>
+          </ThemeProvider>
+        </LanguageProvider>
       </body>
     </html>
   );

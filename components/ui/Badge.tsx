@@ -10,11 +10,14 @@ interface BadgeProps {
 }
 
 const VARIANT_CLASSES: Record<BadgeVariant, string> = {
-  neutral: "bg-[#F3F4F6] text-[#374151] border-[#E5E7EB]",
-  brand: "bg-[#EDF4F0] text-[#1F3D2B] border-[#C5D9CD]",
-  success: "bg-[#F0FDF4] text-[#15803D] border-[#BBF7D0]",
-  warning: "bg-[#FFFBEB] text-[#B45309] border-[#FDE68A]",
-  error: "bg-[#FEF2F2] text-[#B91C1C] border-[#FECACA]",
+  neutral: "bg-surface-subtle text-ink-secondary border-border-subtle",
+  brand: "bg-brand-subtle text-brand-text border-brand-border",
+  success:
+    "bg-[var(--color-success-bg)] text-[var(--color-success)] border-[var(--color-success-border)]",
+  warning:
+    "bg-[var(--color-warning-bg)] text-[var(--color-warning)] border-[var(--color-warning-border)]",
+  error:
+    "bg-[var(--color-error-bg)] text-[var(--color-error)] border-[var(--color-error-border)]",
 };
 
 export function Badge({

@@ -4,21 +4,18 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
-import { PROFILE } from "@/data/profile";
-
-interface NavItem {
-  readonly label: string;
-  readonly href: string;
-}
-
-const NAV_ITEMS: readonly NavItem[] = [
-  { label: "Karya", href: "/#karya" },
-  { label: "Tentang", href: "/#tentang" },
-  { label: "Kontak", href: "/#kontak" },
-];
+import { useLanguage } from "@/lib/i18n/LanguageProvider";
+import { HeaderPreferences } from "@/components/ui/HeaderPreferences";
 
 export function Navbar() {
+  const { t } = useLanguage();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  const navItems = [
+    { label: t.nav.works, href: "/#karya" },
+    { label: t.nav.about, href: "/#tentang" },
+    { label: t.nav.contact, href: "/#kontak" },
+  ] as const;
 
   useEffect(() => {
     const handleKeyDown = (event: KeyboardEvent) => {
@@ -31,26 +28,29 @@ export function Navbar() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-[#E5E7EB] bg-[#FAFAFA]/95 backdrop-blur-[2px]">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-40 border-b border-border-subtle bg-page/95 backdrop-blur-[2px]">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
         {/* Brand Logo */}
         <Link
           href="/"
-          aria-label={`${PROFILE.brandMark} (${PROFILE.fullName}), kembali ke beranda`}
-          className="inline-flex min-h-[44px] items-center rounded-lg px-1 text-xl font-bold tracking-tight text-[#111827] transition-colors hover:text-[#1F3D2B]"
+          aria-label={t.nav.homeAriaLabel}
+          className="inline-flex min-h-[44px] shrink-0 items-center rounded-lg px-1 text-xl font-bold tracking-tight text-ink transition-colors hover:text-brand-text"
         >
           <span>AjunDev</span>
-          <span className="text-[#1F3D2B]">.</span>
+          <span className="text-brand-text">.</span>
         </Link>
 
-        {/* Desktop Navigation */}
-        <nav aria-label="Navigasi utama" className="hidden items-center gap-2 md:flex">
+        {/* Desktop Navigation + ID/EN + Theme Controls */}
+        <nav
+          aria-label={t.nav.primaryAriaLabel}
+          className="hidden items-center gap-2 md:flex"
+        >
           <ul className="flex items-center gap-1">
-            {NAV_ITEMS.map((item) => (
+            {navItems.map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}
-                  className="inline-flex min-h-[44px] items-center rounded-lg px-4 text-sm font-medium text-[#374151] transition-colors hover:bg-[#F3F4F6] hover:text-[#111827] active:bg-[#E5E7EB]"
+                  className="inline-flex min-h-[44px] items-center rounded-lg px-3.5 text-sm font-medium text-ink-secondary transition-colors hover:bg-surface-subtle hover:text-ink"
                 >
                   {item.label}
                 </Link>
@@ -58,31 +58,35 @@ export function Navbar() {
             ))}
           </ul>
 
-          <div className="ml-2 pl-2 border-l border-[#E5E7EB]">
+          <div className="ml-1 flex items-center gap-2.5 border-l border-border-subtle pl-3">
+            <HeaderPreferences />
             <Link
               href="/#kontak"
-              className="inline-flex min-h-[44px] items-center justify-center rounded-lg bg-[#1F3D2B] px-5 text-sm font-semibold text-white transition-colors hover:bg-[#162E20] active:bg-[#0F2116]"
+              className="inline-flex min-h-[44px] shrink-0 items-center justify-center whitespace-nowrap rounded-lg bg-brand px-4 text-sm font-semibold text-on-brand transition-colors hover:bg-brand-hover active:bg-brand-active"
             >
-              Hubungi Saya
+              {t.nav.contactCta}
             </Link>
           </div>
         </nav>
 
-        {/* Mobile Menu Button (44x44px touch target) */}
-        <button
-          type="button"
-          onClick={() => setMobileMenuOpen((prev) => !prev)}
-          aria-expanded={mobileMenuOpen}
-          aria-controls="mobile-navigation"
-          aria-label={mobileMenuOpen ? "Tutup menu navigasi" : "Buka menu navigasi"}
-          className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-[#E5E7EB] bg-white text-[#111827] transition-colors hover:bg-[#F3F4F6] active:bg-[#E5E7EB] md:hidden"
-        >
-          {mobileMenuOpen ? (
-            <X className="h-5 w-5" aria-hidden="true" />
-          ) : (
-            <Menu className="h-5 w-5" aria-hidden="true" />
-          )}
-        </button>
+        {/* Mobile Quick Controls + Menu Button */}
+        <div className="flex items-center gap-2 md:hidden">
+          <HeaderPreferences compact />
+          <button
+            type="button"
+            onClick={() => setMobileMenuOpen((prev) => !prev)}
+            aria-expanded={mobileMenuOpen}
+            aria-controls="mobile-navigation"
+            aria-label={mobileMenuOpen ? t.nav.closeMenu : t.nav.openMenu}
+            className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-border-subtle bg-surface text-ink transition-colors hover:bg-surface-subtle"
+          >
+            {mobileMenuOpen ? (
+              <X className="h-5 w-5" aria-hidden="true" />
+            ) : (
+              <Menu className="h-5 w-5" aria-hidden="true" />
+            )}
+          </button>
+        </div>
       </div>
 
       {/* Mobile Navigation Panel */}
@@ -90,20 +94,20 @@ export function Navbar() {
         {mobileMenuOpen ? (
           <motion.nav
             id="mobile-navigation"
-            aria-label="Navigasi seluler"
+            aria-label={t.nav.mobileAriaLabel}
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
-            className="overflow-hidden border-t border-[#E5E7EB] bg-white md:hidden"
+            className="overflow-hidden border-t border-border-subtle bg-surface md:hidden"
           >
             <div className="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-4">
-              {NAV_ITEMS.map((item) => (
+              {navItems.map((item) => (
                 <Link
                   key={item.href}
                   href={item.href}
                   onClick={() => setMobileMenuOpen(false)}
-                  className="inline-flex min-h-[44px] items-center rounded-lg px-3 text-base font-medium text-[#111827] transition-colors hover:bg-[#F3F4F6] active:bg-[#E5E7EB]"
+                  className="inline-flex min-h-[44px] items-center rounded-lg px-3 text-base font-medium text-ink transition-colors hover:bg-surface-subtle"
                 >
                   {item.label}
                 </Link>
@@ -111,9 +115,9 @@ export function Navbar() {
               <Link
                 href="/#kontak"
                 onClick={() => setMobileMenuOpen(false)}
-                className="mt-2 inline-flex min-h-[48px] items-center justify-center rounded-lg bg-[#1F3D2B] px-5 text-base font-semibold text-white transition-colors hover:bg-[#162E20] active:bg-[#0F2116]"
+                className="mt-2 inline-flex min-h-[48px] items-center justify-center rounded-lg bg-brand px-5 text-base font-semibold text-on-brand transition-colors hover:bg-brand-hover active:bg-brand-active"
               >
-                Hubungi Saya
+                {t.nav.contactCta}
               </Link>
             </div>
           </motion.nav>

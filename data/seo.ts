@@ -14,7 +14,7 @@ export function buildPortfolioJsonLd(): Record<string, unknown> {
       name: project.title,
       applicationCategory: "WebApplication",
       operatingSystem: "Web",
-      description: project.summary,
+      description: project.summary.id,
       url: project.liveUrl,
       image: `${SITE_URL}${project.image}`,
       author: { "@id": personId },
@@ -22,8 +22,8 @@ export function buildPortfolioJsonLd(): Record<string, unknown> {
     ...PROJECTS.map((project) => ({
       "@type": "CreativeWork",
       name: project.title,
-      genre: project.categoryLabel,
-      description: project.summary,
+      genre: project.categoryLabel.id,
+      description: project.summary.id,
       url: project.links[0]?.url ?? SITE_URL,
       image: `${SITE_URL}${project.image}`,
       author: { "@id": personId },
@@ -41,7 +41,7 @@ export function buildPortfolioJsonLd(): Record<string, unknown> {
         url: SITE_URL,
         image: `${SITE_URL}${PROFILE.heroPortrait.src}`,
         jobTitle: PROFILE.role,
-        description: PROFILE.heroSubheadline,
+        description: PROFILE.heroSubheadline.id,
         email: `mailto:${PROFILE.contact.email}`,
         telephone: PROFILE.contact.whatsappNumber,
         address: {
@@ -82,7 +82,7 @@ export function buildPortfolioJsonLd(): Record<string, unknown> {
         alternateName: ["AjunDev Portfolio", "Portofolio Arjuna Dwi Wijaksono"],
         description:
           "Website portofolio Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer dari Sukabumi, Jawa Barat.",
-        inLanguage: "id-ID",
+        inLanguage: ["id-ID", "en-US"],
         publisher: { "@id": personId },
       },
       {
@@ -93,7 +93,7 @@ export function buildPortfolioJsonLd(): Record<string, unknown> {
         isPartOf: { "@id": websiteId },
         mainEntity: { "@id": personId },
         inLanguage: "id-ID",
-        dateModified: "2026-12-20",
+        dateModified: "2026-12-21",
       },
       {
         "@type": "ItemList",
