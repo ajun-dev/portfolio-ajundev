@@ -35,6 +35,8 @@ export interface FrontendProject {
   readonly liveUrl: string;
   /** Tautan opsional ke repositori GitHub */
   readonly repoUrl?: string;
+  /** Tautan tambahan opsional (misal Prototype Figma & File Figma untuk proyek Design-to-Code) */
+  readonly extraLinks?: readonly WorkLink[];
 }
 
 export interface PersonalPhoto {

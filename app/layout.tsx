@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     template: `%s | ${PROFILE.fullName} (AjunDev)`,
   },
   description:
-    "Portofolio Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer dari Sukabumi, Jawa Barat. Berisi 7 aplikasi web live (LajuData, AlurKerja, NusaLoka, ClearLedger, RuangSeduh, BilasRapi, JelajahDunia) dan 5 studi kasus UI/UX Figma (Lintas, Teduh, MedikaLoka, Sena, Toko Anjani).",
+    "Portofolio Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer dari Sukabumi, Jawa Barat. Berisi 8 aplikasi web live (LajuData, Lintas Web, AlurKerja, NusaLoka, ClearLedger, RuangSeduh, BilasRapi, JelajahDunia) dan 5 studi kasus UI/UX Figma (Lintas, Teduh, MedikaLoka, Sena, Toko Anjani).",
   applicationName: "AjunDev Portfolio",
   authors: [
     {
@@ -59,6 +59,7 @@ export const metadata: Metadata = {
     "React TypeScript Developer",
     "Tailwind CSS",
     "LajuData",
+    "Lintas Web",
     "AlurKerja",
     "NusaLoka",
     "ClearLedger",
@@ -85,7 +86,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `${PROFILE.fullName} (AjunDev), ${PROFILE.role}`,
     description:
-      "Portofolio Arjuna Dwi Wijaksono (AjunDev). Merancang dan membangun tampilan web yang rapi, responsif, dan nyaman dipakai, dengan 7 aplikasi web live dan 5 studi kasus UI/UX Figma.",
+      "Portofolio Arjuna Dwi Wijaksono (AjunDev). Merancang dan membangun tampilan web yang rapi, responsif, dan nyaman dipakai, dengan 8 aplikasi web live dan 5 studi kasus UI/UX Figma.",
     url: "https://portfolio-ajundev.vercel.app",
     siteName: "AjunDev, Arjuna Dwi Wijaksono",
     locale: "id_ID",
@@ -95,7 +96,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${PROFILE.fullName} (AjunDev), ${PROFILE.role}`,
     description:
-      "Portofolio Arjuna Dwi Wijaksono (AjunDev), berisi 7 aplikasi web live di Vercel dan 5 studi kasus UI/UX Figma.",
+      "Portofolio Arjuna Dwi Wijaksono (AjunDev), berisi 8 aplikasi web live di Vercel dan 5 studi kasus UI/UX Figma.",
   },
 };
 

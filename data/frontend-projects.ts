@@ -24,6 +24,36 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
     repoUrl: "https://github.com/ajun-dev/laju-data",
   },
   {
+    id: "lintas-web",
+    title: "Lintas Web",
+    techLabel: "React 19 · TypeScript · SVG Map · Zod · Figma",
+    year: "2026",
+    summary:
+      "Aplikasi web perencana rute kereta kota Indonesia (MRT, KRL, LRT, Whoosh) hasil Design-to-Code dari sistem desain Figma 1440×900 (81 Variables). Dilengkapi peta jaringan SVG interaktif 19 stasiun, algoritma Dijkstra untuk perbandingan rute Tercepat vs Termurah yang sinkron ke URL, diagram kepadatan 6 gerbong, serta E-Pass QR vektor lokal.",
+    highlights: [
+      "Peta SVG & Dijkstra",
+      "6-Car Occupancy",
+      "Vector QR & Design-to-Code",
+    ],
+    image: "/images/projects/lintas-web.png",
+    imageAlt:
+      "Pratinjau antarmuka web perencana rute kereta kota Lintas Web menampilkan sidebar perencana rute dan peta skematik SVG interaktif 19 stasiun",
+    liveUrl: "https://lintas-web.vercel.app",
+    repoUrl: "https://github.com/ajun-dev/lintas-web",
+    extraLinks: [
+      {
+        label: "Prototype Figma",
+        url: "https://www.figma.com/proto/nM7kjR37n9RhfKussAxTkc/Lintas-Web-Desktop-Transit?node-id=3-7&starting-point-node-id=3-7&scaling=scale-down-width&content-scaling=fixed",
+        kind: "figma",
+      },
+      {
+        label: "File Figma",
+        url: "https://www.figma.com/design/nM7kjR37n9RhfKussAxTkc/Lintas-Web-Desktop-Transit?node-id=1-2",
+        kind: "figma",
+      },
+    ],
+  },
+  {
     id: "alur-kerja",
     title: "AlurKerja",
     techLabel: "React 19 · TypeScript · @dnd-kit · Zod",

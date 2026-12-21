@@ -59,6 +59,7 @@ function mapFrontendToUnified(): readonly UnifiedWorkItem[] {
             },
           ]
         : []),
+      ...(project.extraLinks ?? []),
     ],
   }));
 }
