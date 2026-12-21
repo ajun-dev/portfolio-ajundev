@@ -6,6 +6,36 @@ import type { UiUxProject } from "@/types/portfolio";
  */
 export const PROJECTS: readonly UiUxProject[] = [
   {
+    id: "lintas",
+    title: "Lintas",
+    categoryLabel: "iOS HIG Transit App",
+    year: "2026",
+    filterCategory: "mobile-web",
+    summary:
+      "Desain aplikasi iPhone (Apple HIG 393×852) untuk perjalanan kereta urban MRT, KRL, LRT, dan Whoosh dengan Swiss Transit wayfinding, diagram kepadatan 6 gerbong, peta jalur skematik, dan Apple Wallet NFC/QR Tap-In Pass. Mencakup 14 layar interaktif + iOS Modal Sheet, 81 Figma Variables, 9 Component Sets, animasi Smart Animate, kontras WCAG 2.2 AA, dan lulus audit Principal QA dengan 0 defects.",
+    highlights: [
+      "iOS HIG 393×852",
+      "14 Layar & 6-Car Crowd",
+      "81 Figma Variables",
+      "QA Sign-Off 0 Defects",
+    ],
+    image: "/images/projects/lintas.png",
+    imageAlt:
+      "Pratinjau antarmuka aplikasi iOS transportasi kereta urban Lintas menampilkan beranda commuter, diagram kepadatan 6 gerbong, dan kartu pass tap-in",
+    links: [
+      {
+        label: "Prototype Interaktif",
+        url: "https://www.figma.com/proto/avT0ZsedMDefMkVGrAluoi/Lintas-iOS-HIG?node-id=3-5&starting-point-node-id=3-5&scaling=scale-down&content-scaling=fixed",
+        kind: "prototype",
+      },
+      {
+        label: "File Figma",
+        url: "https://www.figma.com/design/avT0ZsedMDefMkVGrAluoi/Lintas-iOS-HIG?node-id=1-2",
+        kind: "figma",
+      },
+    ],
+  },
+  {
     id: "teduh",
     title: "Teduh",
     categoryLabel: "iOS HIG Smart Home App",
