@@ -6,6 +6,36 @@ import type { UiUxProject } from "@/types/portfolio";
  */
 export const PROJECTS: readonly UiUxProject[] = [
   {
+    id: "teduh",
+    title: "Teduh",
+    categoryLabel: "iOS HIG Smart Home App",
+    year: "2026",
+    filterCategory: "mobile-web",
+    summary:
+      "Desain aplikasi iPhone (Apple HIG 393×852) untuk kendali rumah pintar, termostat AC presisi, dimmer lampu hangat, keamanan pintu, otomasi jadwal, dan pantauan konsumsi listrik PLN (kWh). Terdiri dari 14 layar interaktif + iOS Modal Sheet, 67 Figma Variables, 9 Component Sets, animasi Smart Animate, dan kontras warna WCAG 2.2 AA.",
+    highlights: [
+      "iOS HIG 393×852",
+      "14 Layar Interaktif",
+      "67 Figma Variables",
+      "Smart Animate & WCAG 2.2 AA",
+    ],
+    image: "/images/projects/teduh.png",
+    imageAlt:
+      "Pratinjau antarmuka aplikasi iOS rumah pintar dan pemantau energi listrik PLN Teduh menampilkan beranda, kontrol termostat AC, dan halaman energi",
+    links: [
+      {
+        label: "Prototype Interaktif",
+        url: "https://www.figma.com/proto/rfY6ChIn5evcPP6nsslFaL/Teduh-iOS-HIG?node-id=3-5&starting-point-node-id=3-5&scaling=scale-down&content-scaling=fixed",
+        kind: "prototype",
+      },
+      {
+        label: "File Figma",
+        url: "https://www.figma.com/design/rfY6ChIn5evcPP6nsslFaL/Teduh-iOS-HIG?node-id=1-2",
+        kind: "figma",
+      },
+    ],
+  },
+  {
     id: "medikaloka",
     title: "MedikaLoka",
     categoryLabel: "Android M3 Telemedicine App",

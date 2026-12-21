@@ -99,7 +99,7 @@ export default function OpenGraphImage() {
             </span>
             <span>·</span>
             <span style={{ fontWeight: 700, color: "#1F3D2B" }}>
-              3 Studi Kasus Figma
+              4 Studi Kasus Figma
             </span>
             <span>·</span>
             <span>React · Next.js · TypeScript · Tailwind</span>
