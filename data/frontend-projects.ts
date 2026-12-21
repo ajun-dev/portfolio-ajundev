@@ -24,6 +24,36 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
     repoUrl: "https://github.com/ajun-dev/laju-data",
   },
   {
+    id: "huni-nusa",
+    title: "HuniNusa",
+    techLabel: "React 19 · TypeScript · Recharts · Zod · Figma",
+    year: "2026",
+    summary:
+      "Aplikasi web eksplorasi 12 hunian arsitektur Indonesia hasil Design-to-Code dari sistem desain Figma 1440×900 (72 Variables). Dilengkapi filter tersinkron ke URL, matriks perbandingan hingga 3 properti side-by-side, kalkulator KPR Fixed + Floating dengan rasio DSR, grafik pokok vs bunga Recharts, jadwal amortisasi tahunan, serta ekspor CSV aman OWASP.",
+    highlights: [
+      "Bandingkan 3 Properti",
+      "KPR Fixed + Floating",
+      "Recharts & Design-to-Code",
+    ],
+    image: "/images/projects/huni-nusa.png",
+    imageAlt:
+      "Pratinjau antarmuka web eksplorasi hunian arsitektur dan simulasi KPR HuniNusa menampilkan katalog properti, ilustrasi fasad vektor, dan compare tray",
+    liveUrl: "https://huni-nusa.vercel.app",
+    repoUrl: "https://github.com/ajun-dev/huni-nusa",
+    extraLinks: [
+      {
+        label: "Prototype Figma",
+        url: "https://www.figma.com/proto/JrsghIXI48LI3G4W5t9bCN/HuniNusa-Web-Property-KPR?node-id=3-8&starting-point-node-id=3-8&scaling=scale-down-width&content-scaling=fixed",
+        kind: "figma",
+      },
+      {
+        label: "File Figma",
+        url: "https://www.figma.com/design/JrsghIXI48LI3G4W5t9bCN/HuniNusa-Web-Property-KPR?node-id=1-2",
+        kind: "figma",
+      },
+    ],
+  },
+  {
     id: "lintas-web",
     title: "Lintas Web",
     techLabel: "React 19 · TypeScript · SVG Map · Zod · Figma",
