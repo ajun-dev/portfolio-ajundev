@@ -23,10 +23,10 @@ export const PROFILE: ProfileData = {
   ],
   careerHighlights: [
     {
-      metric: "9 Web Live",
+      metric: "10 Web Live",
       label: "Aplikasi Web di Vercel",
       detail:
-        "LajuData, HuniNusa, Lintas Web, AlurKerja, NusaLoka, ClearLedger, RuangSeduh, BilasRapi, dan JelajahDunia. Semua dilengkapi repo GitHub, validasi Zod, dan pengujian Vitest.",
+        "LajuData, KarsaCV, HuniNusa, Lintas Web, AlurKerja, NusaLoka, ClearLedger, RuangSeduh, BilasRapi, dan JelajahDunia. Semua dilengkapi repo GitHub, validasi Zod, dan pengujian Vitest.",
     },
     {
       metric: "5 Studi Kasus",

@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     template: `%s | ${PROFILE.fullName} (AjunDev)`,
   },
   description:
-    "Portofolio Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer dari Sukabumi, Jawa Barat. Berisi 9 aplikasi web live (LajuData, HuniNusa, Lintas Web, AlurKerja, NusaLoka, ClearLedger, RuangSeduh, BilasRapi, JelajahDunia) dan 5 studi kasus UI/UX Figma (Lintas, Teduh, MedikaLoka, Sena, Toko Anjani).",
+    "Portofolio Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer dari Sukabumi, Jawa Barat. Berisi 10 aplikasi web live (LajuData, KarsaCV, HuniNusa, Lintas Web, AlurKerja, NusaLoka, ClearLedger, RuangSeduh, BilasRapi, JelajahDunia) dan 5 studi kasus UI/UX Figma (Lintas, Teduh, MedikaLoka, Sena, Toko Anjani).",
   applicationName: "AjunDev Portfolio",
   authors: [
     {
@@ -59,6 +59,7 @@ export const metadata: Metadata = {
     "React TypeScript Developer",
     "Tailwind CSS",
     "LajuData",
+    "KarsaCV",
     "HuniNusa",
     "Lintas Web",
     "AlurKerja",
@@ -87,7 +88,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `${PROFILE.fullName} (AjunDev), ${PROFILE.role}`,
     description:
-      "Portofolio Arjuna Dwi Wijaksono (AjunDev). Merancang dan membangun tampilan web yang rapi, responsif, dan nyaman dipakai, dengan 9 aplikasi web live dan 5 studi kasus UI/UX Figma.",
+      "Portofolio Arjuna Dwi Wijaksono (AjunDev). Merancang dan membangun tampilan web yang rapi, responsif, dan nyaman dipakai, dengan 10 aplikasi web live dan 5 studi kasus UI/UX Figma.",
     url: "https://portfolio-ajundev.vercel.app",
     siteName: "AjunDev, Arjuna Dwi Wijaksono",
     locale: "id_ID",
@@ -97,7 +98,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${PROFILE.fullName} (AjunDev), ${PROFILE.role}`,
     description:
-      "Portofolio Arjuna Dwi Wijaksono (AjunDev), berisi 9 aplikasi web live di Vercel dan 5 studi kasus UI/UX Figma.",
+      "Portofolio Arjuna Dwi Wijaksono (AjunDev), berisi 10 aplikasi web live di Vercel dan 5 studi kasus UI/UX Figma.",
   },
 };
 

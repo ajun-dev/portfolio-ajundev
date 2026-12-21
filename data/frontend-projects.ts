@@ -24,6 +24,36 @@ export const FRONTEND_PROJECTS: readonly FrontendProject[] = [
     repoUrl: "https://github.com/ajun-dev/laju-data",
   },
   {
+    id: "karsa-cv",
+    title: "KarsaCV",
+    techLabel: "React 19 · TypeScript · CSS Print A4 · Zod · Figma",
+    year: "2026",
+    summary:
+      "Studio penyusun CV ramah ATS bergaya split-pane hasil Design-to-Code dari sistem desain Figma 1440×900 (62 Variables). Dilengkapi 3 template tipografi A4 satu kolom yang sinkron ke URL, analisis kesiapan ATS deterministik 10 kriteria dengan tombol fokus langsung ke editor, Undo/Redo 25 langkah, cetak PDF A4 vektor native, serta impor dan ekspor cadangan JSON bervalidasi Zod.",
+    highlights: [
+      "Audit ATS 10 Kriteria",
+      "Cetak PDF A4 Vektor",
+      "Undo/Redo & Design-to-Code",
+    ],
+    image: "/images/projects/karsa-cv.png",
+    imageAlt:
+      "Pratinjau antarmuka studio penyusun CV ramah ATS KarsaCV menampilkan panel editor terstruktur di kiri, pratinjau kertas A4 langsung di kanan, dan skor ATS 100/100",
+    liveUrl: "https://karsa-cv.vercel.app",
+    repoUrl: "https://github.com/ajun-dev/karsa-cv",
+    extraLinks: [
+      {
+        label: "Prototype Figma",
+        url: "https://www.figma.com/proto/SN5lwJ02pe8vrtQNv0pETo/KarsaCV-Web-ATS-Studio?node-id=4-2&starting-point-node-id=4-2&scaling=scale-down-width&content-scaling=fixed",
+        kind: "figma",
+      },
+      {
+        label: "File Figma",
+        url: "https://www.figma.com/design/SN5lwJ02pe8vrtQNv0pETo/KarsaCV-Web-ATS-Studio?node-id=1-2",
+        kind: "figma",
+      },
+    ],
+  },
+  {
     id: "huni-nusa",
     title: "HuniNusa",
     techLabel: "React 19 · TypeScript · Recharts · Zod · Figma",
