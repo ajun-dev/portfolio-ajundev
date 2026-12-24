@@ -24,8 +24,8 @@ export const PROJECTS: readonly UiUxProject[] = [
     },
     image: "/images/projects/nota.png",
     imageAlt: {
-      id: "Pratinjau studi kasus UI/UX Nota untuk Web dan iOS dengan rincian invoice dan pajak Indonesia",
-      en: "Preview of Nota UI/UX case study for Web and iOS featuring Indonesian invoice and tax breakdown",
+      id: "Pratinjau antarmuka UI/UX Nota versi Web dan iOS untuk invoicing dan pelacakan pajak Indonesia",
+      en: "Preview of Nota Web and iOS UI/UX for Indonesian invoicing and tax tracking",
     },
     links: [
       {
@@ -33,7 +33,7 @@ export const PROJECTS: readonly UiUxProject[] = [
           id: "Prototype Web",
           en: "Web Prototype",
         },
-        url: "https://www.figma.com/proto/v44EQAHMntPe5BoNI0DX2M/Nota-%E2%80%94-UI-UX-Case-Study-(Web-%26-iOS)?page-id=1%3A4&node-id=3-2&starting-point-node-id=3%3A2&scaling=scale-down-width&content-scaling=fixed",
+        url: "https://www.figma.com/proto/Tlz9wDuhhphbizNHJQnn4B/Nota-%E2%80%94-Invoicing-%26-Tax-(Web-%26-iOS)?page-id=1%3A4&node-id=3-2&starting-point-node-id=3%3A2&scaling=scale-down-width&content-scaling=fixed",
         kind: "prototype",
       },
       {
@@ -41,15 +41,7 @@ export const PROJECTS: readonly UiUxProject[] = [
           id: "Prototype Mobile",
           en: "Mobile Prototype",
         },
-        url: "https://www.figma.com/proto/v44EQAHMntPe5BoNI0DX2M/Nota-%E2%80%94-UI-UX-Case-Study-(Web-%26-iOS)?page-id=1%3A4&node-id=3-373&starting-point-node-id=3%3A373&scaling=scale-down&content-scaling=fixed",
-        kind: "prototype",
-      },
-      {
-        label: {
-          id: "Wireframe",
-          en: "Wireframe",
-        },
-        url: "https://www.figma.com/proto/v44EQAHMntPe5BoNI0DX2M/Nota-%E2%80%94-UI-UX-Case-Study-(Web-%26-iOS)?page-id=1%3A2&node-id=2-264&starting-point-node-id=2%3A264&scaling=scale-down&content-scaling=fixed",
+        url: "https://www.figma.com/proto/Tlz9wDuhhphbizNHJQnn4B/Nota-%E2%80%94-Invoicing-%26-Tax-(Web-%26-iOS)?page-id=1%3A4&node-id=3-492&starting-point-node-id=3%3A492&scaling=scale-down&content-scaling=fixed",
         kind: "prototype",
       },
       {
@@ -57,7 +49,7 @@ export const PROJECTS: readonly UiUxProject[] = [
           id: "File Figma",
           en: "Figma File",
         },
-        url: "https://www.figma.com/design/v44EQAHMntPe5BoNI0DX2M/Nota-%E2%80%94-UI-UX-Case-Study-(Web-%26-iOS)?node-id=0-1",
+        url: "https://www.figma.com/design/Tlz9wDuhhphbizNHJQnn4B/Nota-%E2%80%94-Invoicing-%26-Tax-(Web-%26-iOS)?node-id=0-1",
         kind: "figma",
       },
     ],
