@@ -6,6 +6,63 @@ import type { UiUxProject } from "@/types/portfolio";
  */
 export const PROJECTS: readonly UiUxProject[] = [
   {
+    id: "langkah",
+    title: "Langkah",
+    categoryLabel: {
+      id: "Web & iOS App · Lari & Komunitas",
+      en: "Web & iOS App · Running & Clubs",
+    },
+    year: "2026",
+    filterCategory: "web-platform",
+    summary: {
+      id: "Studi kasus UI/UX aplikasi pelacakan lari, penemuan rute lokal Indonesia (GBK, Suropati, Tahura Dago), HUD rekam lari kontras tinggi, pelacak keausan sepatu, dan komunitas klub lari untuk Web dan iOS.",
+      en: "End-to-end UI/UX case study for an Indonesian running tracker, local route discovery (GBK, Suropati, Tahura Dago), high-contrast live run HUD, shoe mileage wear tracker, and running club companion across Web and iOS.",
+    },
+    highlights: {
+      id: ["Web + iOS HIG", "36+ SVG Icons", "Smart Animate"],
+      en: ["Web + iOS HIG", "36+ SVG Icons", "Smart Animate"],
+    },
+    image: "/langkah.png",
+    imageAlt: {
+      id: "Pratinjau antarmuka UI/UX Langkah versi Web Analitik dan iOS Live Run HUD",
+      en: "Preview of Langkah Web Analytics and iOS Live Run HUD UI/UX",
+    },
+    links: [
+      {
+        label: {
+          id: "Prototype Web",
+          en: "Web Prototype",
+        },
+        url: "https://www.figma.com/proto/mPDyqSgKR6dIoO1t1Vh1Zp/Langkah-%E2%80%94-Running-%26-Fitness-UX-(Web-%26-iOS)?page-id=1%3A6&node-id=1-1141&starting-point-node-id=1%3A1141&scaling=scale-down-width&content-scaling=fixed",
+        kind: "prototype",
+      },
+      {
+        label: {
+          id: "Prototype Mobile",
+          en: "Mobile Prototype",
+        },
+        url: "https://www.figma.com/proto/mPDyqSgKR6dIoO1t1Vh1Zp/Langkah-%E2%80%94-Running-%26-Fitness-UX-(Web-%26-iOS)?page-id=1%3A5&node-id=1-634&starting-point-node-id=1%3A634&scaling=scale-down&content-scaling=fixed",
+        kind: "prototype",
+      },
+      {
+        label: {
+          id: "Wireframe",
+          en: "Wireframe",
+        },
+        url: "https://www.figma.com/proto/mPDyqSgKR6dIoO1t1Vh1Zp/Langkah-%E2%80%94-Running-%26-Fitness-UX-(Web-%26-iOS)?page-id=1%3A3&node-id=1-45&starting-point-node-id=1%3A45&scaling=scale-down&content-scaling=fixed",
+        kind: "prototype",
+      },
+      {
+        label: {
+          id: "File Figma",
+          en: "Figma File",
+        },
+        url: "https://www.figma.com/design/mPDyqSgKR6dIoO1t1Vh1Zp/Langkah-%E2%80%94-Running-%26-Fitness-UX-(Web-%26-iOS)?node-id=0-1",
+        kind: "figma",
+      },
+    ],
+  },
+  {
     id: "nota",
     title: "Nota",
     categoryLabel: {
