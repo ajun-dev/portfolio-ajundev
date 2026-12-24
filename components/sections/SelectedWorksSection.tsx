@@ -60,16 +60,16 @@ export function SelectedWorksSection() {
     readonly label: string;
   }[] = [
     { value: "semua", label: t.works.filterAllUiUx },
-    { value: "mobile-web", label: t.works.filterMobileWeb },
-    { value: "web-platform", label: t.works.filterWebPlatform },
+    { value: "mobile", label: t.works.filterMobileWeb },
+    { value: "web", label: t.works.filterWebPlatform },
   ];
 
   const filteredWorks = useMemo<readonly UnifiedWorkItem[]>(() => {
     const filtered =
       activeCategory === "semua"
         ? PROJECTS
-        : PROJECTS.filter(
-            (project) => project.filterCategory === activeCategory,
+        : PROJECTS.filter((project) =>
+            project.filterCategories.includes(activeCategory),
           );
     return mapUiUxToUnified(filtered, locale, t);
   }, [activeCategory, locale, t]);

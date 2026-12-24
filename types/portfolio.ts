@@ -1,6 +1,6 @@
 import type { LocalizedStringList, LocalizedText } from "@/lib/i18n/types";
 
-export type ProjectCategory = "semua" | "mobile-web" | "web-platform";
+export type ProjectCategory = "semua" | "mobile" | "web";
 
 export interface WorkLink {
   readonly label: LocalizedText;
@@ -13,7 +13,7 @@ export interface UiUxProject {
   readonly title: string;
   readonly categoryLabel: LocalizedText;
   readonly year: string;
-  readonly filterCategory: Exclude<ProjectCategory, "semua">;
+  readonly filterCategories: readonly Exclude<ProjectCategory, "semua">[];
   readonly summary: LocalizedText;
   readonly highlights: LocalizedStringList;
   readonly image: string;
