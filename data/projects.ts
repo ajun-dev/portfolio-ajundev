@@ -6,26 +6,26 @@ import type { UiUxProject } from "@/types/portfolio";
  */
 export const PROJECTS: readonly UiUxProject[] = [
   {
-    id: "langkah",
-    title: "Langkah",
+    id: "sini",
+    title: "Sini",
     categoryLabel: {
-      id: "Web & iOS App · Lari & Komunitas",
-      en: "Web & iOS App · Running & Clubs",
+      id: "Web & iOS App · Studio & Ruang Kreatif",
+      en: "Web & iOS App · Creative Spaces",
     },
     year: "2026",
     filterCategory: "web-platform",
     summary: {
-      id: "Studi kasus UI/UX aplikasi pelacakan lari, penemuan rute lokal Indonesia (GBK, Suropati, Tahura Dago), HUD rekam lari kontras tinggi, pelacak keausan sepatu, dan komunitas klub lari untuk Web dan iOS.",
-      en: "End-to-end UI/UX case study for an Indonesian running tracker, local route discovery (GBK, Suropati, Tahura Dago), high-contrast live run HUD, shoe mileage wear tracker, and running club companion across Web and iOS.",
+      id: "Studi kasus UI/UX platform pemesanan studio foto, bilik podcast, ruang kerja, dan ruang rapat per jam di Indonesia. Mencakup pencarian slot jam real-time, add-on peralatan studio, serta akses pintu Smart-Lock PIN.",
+      en: "End-to-end UI/UX case study for hourly booking of photo studios, podcast booths, coworking lofts, and meeting rooms in Indonesia. Covers real-time hourly slot selection, studio gear add-ons, and Smart-Lock PIN access.",
     },
     highlights: {
-      id: ["Web + iOS HIG", "36+ SVG Icons", "Smart Animate"],
-      en: ["Web + iOS HIG", "36+ SVG Icons", "Smart Animate"],
+      id: ["Web + iOS HIG", "36+ SVG Icons", "Smart-Lock PIN"],
+      en: ["Web + iOS HIG", "36+ SVG Icons", "Smart-Lock PIN"],
     },
-    image: "/langkah.png",
+    image: "/sini.png",
     imageAlt: {
-      id: "Pratinjau antarmuka UI/UX Langkah versi Web Analitik dan iOS Live Run HUD",
-      en: "Preview of Langkah Web Analytics and iOS Live Run HUD UI/UX",
+      id: "Pratinjau antarmuka UI/UX Sini versi iOS Detail Ruang dan Desktop Web Beranda",
+      en: "Preview of Sini iOS Room Detail and Desktop Web Home UI/UX",
     },
     links: [
       {
@@ -33,7 +33,7 @@ export const PROJECTS: readonly UiUxProject[] = [
           id: "Prototype Web",
           en: "Web Prototype",
         },
-        url: "https://www.figma.com/proto/mPDyqSgKR6dIoO1t1Vh1Zp/Langkah-%E2%80%94-Running-%26-Fitness-UX-(Web-%26-iOS)?page-id=1%3A6&node-id=1-1141&starting-point-node-id=1%3A1141&scaling=scale-down-width&content-scaling=fixed",
+        url: "https://www.figma.com/proto/woAqhkYEFc9RphK8QBOrrS/Sini-%E2%80%94-Creative-Space-%26-Studio-Booking-UX-(Web-%26-iOS)?page-id=1%3A5&node-id=2-592&starting-point-node-id=2%3A592&scaling=scale-down-width&content-scaling=fixed",
         kind: "prototype",
       },
       {
@@ -41,15 +41,7 @@ export const PROJECTS: readonly UiUxProject[] = [
           id: "Prototype Mobile",
           en: "Mobile Prototype",
         },
-        url: "https://www.figma.com/proto/mPDyqSgKR6dIoO1t1Vh1Zp/Langkah-%E2%80%94-Running-%26-Fitness-UX-(Web-%26-iOS)?page-id=1%3A5&node-id=1-634&starting-point-node-id=1%3A634&scaling=scale-down&content-scaling=fixed",
-        kind: "prototype",
-      },
-      {
-        label: {
-          id: "Wireframe",
-          en: "Wireframe",
-        },
-        url: "https://www.figma.com/proto/mPDyqSgKR6dIoO1t1Vh1Zp/Langkah-%E2%80%94-Running-%26-Fitness-UX-(Web-%26-iOS)?page-id=1%3A3&node-id=1-45&starting-point-node-id=1%3A45&scaling=scale-down&content-scaling=fixed",
+        url: "https://www.figma.com/proto/woAqhkYEFc9RphK8QBOrrS/Sini-%E2%80%94-Creative-Space-%26-Studio-Booking-UX-(Web-%26-iOS)?page-id=1%3A4&node-id=2-2&starting-point-node-id=2%3A2&scaling=scale-down&content-scaling=fixed",
         kind: "prototype",
       },
       {
@@ -57,56 +49,7 @@ export const PROJECTS: readonly UiUxProject[] = [
           id: "File Figma",
           en: "Figma File",
         },
-        url: "https://www.figma.com/design/mPDyqSgKR6dIoO1t1Vh1Zp/Langkah-%E2%80%94-Running-%26-Fitness-UX-(Web-%26-iOS)?node-id=0-1",
-        kind: "figma",
-      },
-    ],
-  },
-  {
-    id: "nota",
-    title: "Nota",
-    categoryLabel: {
-      id: "Web & iOS App · Invoicing & Pajak",
-      en: "Web & iOS App · Invoicing & Tax",
-    },
-    year: "2026",
-    filterCategory: "web-platform",
-    summary: {
-      id: "Studi kasus UI/UX aplikasi invoicing, kuitansi PDF, direktori klien, dan rincian pajak Indonesia (PPN 11% & PPh 23 2%) untuk desainer lepas dan studio kecil. Dirancang di Figma dengan sistem token Light/Dark dan prototipe Web + iOS HIG.",
-      en: "UI/UX case study for invoicing, PDF receipts, client directory, and Indonesian tax breakdown (PPN 11% & PPh 23 2%) tailored for independent designers and small studios. Built in Figma with Light/Dark variable tokens and Web + iOS HIG prototypes.",
-    },
-    highlights: {
-      id: ["Web + iOS HIG", "Figma Variables", "PPN 11% & PPh 23"],
-      en: ["Web + iOS HIG", "Figma Variables", "PPN 11% & PPh 23"],
-    },
-    image: "/images/projects/nota.png",
-    imageAlt: {
-      id: "Pratinjau antarmuka UI/UX Nota versi Web dan iOS untuk invoicing dan pelacakan pajak Indonesia",
-      en: "Preview of Nota Web and iOS UI/UX for Indonesian invoicing and tax tracking",
-    },
-    links: [
-      {
-        label: {
-          id: "Prototype Web",
-          en: "Web Prototype",
-        },
-        url: "https://www.figma.com/proto/Tlz9wDuhhphbizNHJQnn4B/Nota-%E2%80%94-Invoicing-%26-Tax-(Web-%26-iOS)?page-id=1%3A4&node-id=3-2&starting-point-node-id=3%3A2&scaling=scale-down-width&content-scaling=fixed",
-        kind: "prototype",
-      },
-      {
-        label: {
-          id: "Prototype Mobile",
-          en: "Mobile Prototype",
-        },
-        url: "https://www.figma.com/proto/Tlz9wDuhhphbizNHJQnn4B/Nota-%E2%80%94-Invoicing-%26-Tax-(Web-%26-iOS)?page-id=1%3A4&node-id=3-492&starting-point-node-id=3%3A492&scaling=scale-down&content-scaling=fixed",
-        kind: "prototype",
-      },
-      {
-        label: {
-          id: "File Figma",
-          en: "Figma File",
-        },
-        url: "https://www.figma.com/design/Tlz9wDuhhphbizNHJQnn4B/Nota-%E2%80%94-Invoicing-%26-Tax-(Web-%26-iOS)?node-id=0-1",
+        url: "https://www.figma.com/design/woAqhkYEFc9RphK8QBOrrS/Sini-%E2%80%94-Creative-Space-%26-Studio-Booking-UX-(Web-%26-iOS)?node-id=0-1",
         kind: "figma",
       },
     ],
