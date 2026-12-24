@@ -38,11 +38,11 @@ export const PROFILE: ProfileData = {
   },
   aboutParagraphs: {
     id: [
-      "Saya berfokus pada perancangan UI/UX untuk produk web dan mobile — mulai dari memetakan masalah pengguna, menyusun arsitektur informasi, hingga merancang antarmuka berstandar produksi di Figma.",
+      "Saya berfokus pada perancangan pengalaman dan antarmuka produk web maupun mobile — mulai dari memetakan kebutuhan pengguna dan menyusun struktur alur, hingga menghasilkan desain yang siap diuji dan diimplementasikan.",
       "Setiap studi kasus saya susun dengan fondasi token warna Light & Dark mode, komponen bervarian yang teratur, tipografi yang tegas, serta prototipe interaktif yang bisa langsung diuji pada skenario nyata.",
     ],
     en: [
-      "I focus on UI/UX design for web and mobile products — from mapping user pain points and information architecture to crafting production-ready interfaces in Figma.",
+      "I focus on designing user experiences and interfaces for web and mobile products — from mapping user needs and structuring flows to delivering prototypes ready for testing and engineering handoff.",
       "Every case study is built on structured Light & Dark color tokens, disciplined component variant sets, clear typographic hierarchy, and interactive prototypes ready for real-task validation.",
     ],
   },

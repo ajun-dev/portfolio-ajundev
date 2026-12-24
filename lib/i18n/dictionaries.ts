@@ -40,7 +40,7 @@ export const DICTIONARIES: Record<Locale, TranslationDictionary> = {
       focusLabel: "Fokus Utama",
       focusValue: "UI/UX Design, Design System & Prototyping",
       toolsLabel: "Tools Utama",
-      toolsValue: "Figma, FigJam, Figma Variables & Usability QA",
+      toolsValue: "Figma, FigJam & Interactive Prototyping",
     },
     works: {
       indexLabel: "01 / Studi Kasus Pilihan",
@@ -157,7 +157,7 @@ export const DICTIONARIES: Record<Locale, TranslationDictionary> = {
       focusLabel: "Core Focus",
       focusValue: "UI/UX Design, Design Systems & Prototyping",
       toolsLabel: "Core Stack",
-      toolsValue: "Figma, FigJam, Figma Variables & Usability QA",
+      toolsValue: "Figma, FigJam & Interactive Prototyping",
     },
     works: {
       indexLabel: "01 / Selected Case Studies",
