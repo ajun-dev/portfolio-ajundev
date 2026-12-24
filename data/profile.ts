@@ -39,11 +39,11 @@ export const PROFILE: ProfileData = {
   aboutParagraphs: {
     id: [
       "Saya berfokus pada perancangan UI/UX untuk produk web dan mobile — mulai dari memetakan masalah pengguna, menyusun arsitektur informasi, hingga merancang antarmuka berstandar produksi di Figma.",
-      "Setiap studi kasus saya susun dengan fondasi Figma Variables (Light & Dark mode), komponen bervarian yang teratur, tipografi yang tegas, serta prototipe interaktif yang bisa langsung diuji pada skenario nyata.",
+      "Setiap studi kasus saya susun dengan fondasi token warna Light & Dark mode, komponen bervarian yang teratur, tipografi yang tegas, serta prototipe interaktif yang bisa langsung diuji pada skenario nyata.",
     ],
     en: [
       "I focus on UI/UX design for web and mobile products — from mapping user pain points and information architecture to crafting production-ready interfaces in Figma.",
-      "Every case study is built on structured Figma Variables (Light & Dark modes), disciplined component variant sets, clear typographic hierarchy, and interactive prototypes ready for real-task validation.",
+      "Every case study is built on structured Light & Dark color tokens, disciplined component variant sets, clear typographic hierarchy, and interactive prototypes ready for real-task validation.",
     ],
   },
   careerHighlights: [
@@ -71,8 +71,8 @@ export const PROFILE: ProfileData = {
         en: "Figma Variables & Components",
       },
       detail: {
-        id: "Terbiasa menyusun token warna, tipografi, spasi 4/8pt, serta ComponentSet bervarian dengan Auto-Layout yang rapi untuk handoff.",
-        en: "Experienced in structuring color, typography, and 4/8pt spacing tokens alongside Auto-Layout component variant sets for clean handoff.",
+        id: "Terbiasa menyusun token warna, tipografi, spasi 4/8pt, serta komponen bervarian (variant system) dengan Auto-Layout yang rapi untuk handoff.",
+        en: "Experienced in structuring color, typography, and 4/8pt spacing tokens alongside Auto-Layout component variant systems for clean handoff.",
       },
     },
     {
@@ -157,8 +157,8 @@ export const PROFILE: ProfileData = {
     {
       name: "Design System",
       detail: {
-        id: "Menyusun Figma Variables, skala tipografi, komponen bervarian, dan panduan handoff yang konsisten.",
-        en: "Building Figma Variables, typography scales, component variant sets, and consistent developer handoff specs.",
+        id: "Menyusun sistem komponen, skala tipografi, token warna, dan panduan handoff yang konsisten.",
+        en: "Building component libraries, typography scales, color tokens, and consistent developer handoff specs.",
       },
     },
     {

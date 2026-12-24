@@ -5,7 +5,7 @@ export const DICTIONARIES: Record<Locale, TranslationDictionary> = {
     meta: {
       title: "Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer",
       description:
-        "Portofolio UI/UX Design Arjuna Dwi Wijaksono (AjunDev) dari Sukabumi, Jawa Barat. Berisi studi kasus UI/UX di Figma (Nota dan Toko Anjani) lengkap dengan wireframe, design system, dan prototipe interaktif.",
+        "Portofolio UI/UX Design Arjuna Dwi Wijaksono (AjunDev) dari Sukabumi, Jawa Barat. Berisi studi kasus UI/UX di Figma lengkap dengan alur pengguna, wireframe, design system, dan prototipe interaktif.",
     },
     common: {
       skipToContent: "Lewati ke konten utama",
@@ -81,7 +81,7 @@ export const DICTIONARIES: Record<Locale, TranslationDictionary> = {
       copiedEmailLabel: "Alamat email berhasil disalin",
       copyShort: "Salin",
       copiedShort: "Tersalin",
-      socialHeading: "Sosial & Kode",
+      socialHeading: "Sosial & Profil",
       instagramAriaLabel: "Kunjungi profil Instagram Arjuna Dwi Wijaksono (buka di tab baru)",
       githubAriaLabel: "Kunjungi profil GitHub Arjuna Dwi Wijaksono (buka di tab baru)",
       formEyebrow: "Kirim Pesan Cepat",
@@ -122,7 +122,7 @@ export const DICTIONARIES: Record<Locale, TranslationDictionary> = {
     meta: {
       title: "Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer",
       description:
-        "UI/UX Design portfolio of Arjuna Dwi Wijaksono (AjunDev) from Sukabumi, Indonesia. Featuring Figma UI/UX case studies (Nota and Toko Anjani) with wireframes, design systems, and interactive prototypes.",
+        "UI/UX Design portfolio of Arjuna Dwi Wijaksono (AjunDev) from Sukabumi, Indonesia. Featuring Figma UI/UX case studies with user flows, wireframes, design systems, and interactive prototypes.",
     },
     common: {
       skipToContent: "Skip to main content",
@@ -198,7 +198,7 @@ export const DICTIONARIES: Record<Locale, TranslationDictionary> = {
       copiedEmailLabel: "Email address copied",
       copyShort: "Copy",
       copiedShort: "Copied",
-      socialHeading: "Social & Code",
+      socialHeading: "Social & Links",
       instagramAriaLabel: "Visit Arjuna Dwi Wijaksono's Instagram profile (opens in a new tab)",
       githubAriaLabel: "Visit Arjuna Dwi Wijaksono's GitHub profile (opens in a new tab)",
       formEyebrow: "Send a Quick Message",

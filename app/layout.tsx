@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     template: `%s | ${PROFILE.fullName} (AjunDev)`,
   },
   description:
-    "Portofolio UI/UX Design Arjuna Dwi Wijaksono (AjunDev) dari Sukabumi, Jawa Barat. Berisi studi kasus UI/UX di Figma (Nota dan Toko Anjani) lengkap dengan wireframe, design system, dan prototipe interaktif.",
+    "Portofolio UI/UX Design Arjuna Dwi Wijaksono (AjunDev) dari Sukabumi, Jawa Barat. Berisi studi kasus UI/UX di Figma lengkap dengan alur pengguna, wireframe, design system, dan prototipe interaktif.",
   applicationName: "AjunDev Portfolio",
   authors: [
     {
@@ -58,7 +58,6 @@ export const metadata: Metadata = {
     "Product Designer Indonesia",
     "Design System Figma",
     "Figma Variables",
-    "Nota",
     "Toko Anjani",
   ],
   robots: {
