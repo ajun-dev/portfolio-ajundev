@@ -6,6 +6,73 @@ import type { UiUxProject } from "@/types/portfolio";
  */
 export const PROJECTS: readonly UiUxProject[] = [
   {
+    id: "pawon",
+    title: "Pawon",
+    categoryLabel: {
+      id: "UX Case Study · Web & iOS App",
+      en: "UX Case Study · Web & iOS App",
+    },
+    year: "2026",
+    filterCategory: "mobile-web",
+    summary: {
+      id: "Studi kasus UX end-to-end (ISO 9241-210) untuk aplikasi penemuan resep Nusantara, rencana menu mingguan, dan daftar belanja otomatis dengan estimasi anggaran IDR. Mencakup riset pengguna (2 persona, journey map, user flow, IA), 19 wireframe low-fidelity beranotasi, design system (Primitives, Semantic, Mode Light/Dark, 10 Component Sets), 7 halaman Desktop Web (1440×900) + Modal, serta 12 layar iPhone (Apple HIG 393×852) + Bottom Sheet dengan prototipe interaktif.",
+      en: "End-to-end UX case study (ISO 9241-210) for an Indonesian recipe discovery, weekly meal planner, and auto-generated grocery list app with IDR budget estimates. Covers user research (2 personas, journey map, user flow, IA), 19 annotated low-fidelity wireframes, a W3C token design system (Primitives, Semantic, Light/Dark modes, 10 Component Sets), 7 Desktop Web pages (1440×900) + Modal, and 12 iPhone screens (Apple HIG 393×852) + Bottom Sheet with interactive prototypes.",
+    },
+    highlights: {
+      id: [
+        "Riset UX & 19 Wireframe",
+        "Web 1440px & iOS 393pt",
+        "Light/Dark Tokens & 10 Sets",
+        "QA Sign-Off 0 Defects",
+      ],
+      en: [
+        "UX Research & 19 Wireframes",
+        "Web 1440px & iOS 393pt",
+        "Light/Dark Tokens & 10 Sets",
+        "0-Defect QA Sign-Off",
+      ],
+    },
+    image: "/images/projects/pawon.png",
+    imageAlt: {
+      id: "Sampul studi kasus UX Pawon menampilkan judul, ringkasan desain, dan ilustrasi hidangan Nusantara Sayur Asem Betawi",
+      en: "Pawon UX case study cover featuring title, design summary, and a custom flat vector illustration of Indonesian Sayur Asem Betawi",
+    },
+    links: [
+      {
+        label: {
+          id: "Prototype Web",
+          en: "Web Prototype",
+        },
+        url: "https://www.figma.com/proto/REZHTFJJTAbBMQCvFVLAHm/Pawon?node-id=6-2&starting-point-node-id=6-2&scaling=scale-down&content-scaling=fixed",
+        kind: "prototype",
+      },
+      {
+        label: {
+          id: "Prototype Mobile",
+          en: "Mobile Prototype",
+        },
+        url: "https://www.figma.com/proto/REZHTFJJTAbBMQCvFVLAHm/Pawon?node-id=8-60&starting-point-node-id=8-60&scaling=scale-down&content-scaling=fixed",
+        kind: "prototype",
+      },
+      {
+        label: {
+          id: "Wireframe",
+          en: "Wireframe",
+        },
+        url: "https://www.figma.com/proto/REZHTFJJTAbBMQCvFVLAHm/Pawon?node-id=2-412&starting-point-node-id=2-412&scaling=scale-down&content-scaling=fixed",
+        kind: "prototype",
+      },
+      {
+        label: {
+          id: "File Figma",
+          en: "Figma File",
+        },
+        url: "https://www.figma.com/design/REZHTFJJTAbBMQCvFVLAHm/Pawon?node-id=0-1",
+        kind: "figma",
+      },
+    ],
+  },
+  {
     id: "lintas",
     title: "Lintas",
     categoryLabel: {
