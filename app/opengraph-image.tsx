@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const alt =
-  "Arjuna Dwi Wijaksono, UI/UX Designer & Frontend Developer Portfolio";
+  "Arjuna Dwi Wijaksono, UI/UX Designer Portfolio";
 export const size = {
   width: 1200,
   height: 630,
@@ -69,7 +69,7 @@ export default function OpenGraphImage() {
               maxWidth: 940,
             }}
           >
-            Merancang dan membangun tampilan web yang rapi, responsif, dan nyaman dipakai.
+            Merancang antarmuka produk digital yang jernih, terstruktur, dan nyaman dipakai.
           </div>
           <div
             style={{
@@ -78,7 +78,7 @@ export default function OpenGraphImage() {
               lineHeight: 1.4,
             }}
           >
-            Arjuna Dwi Wijaksono, UI/UX Designer &amp; Frontend Developer
+            Arjuna Dwi Wijaksono · UI/UX Designer
           </div>
         </div>
 
@@ -95,14 +95,14 @@ export default function OpenGraphImage() {
         >
           <div style={{ display: "flex", gap: 28 }}>
             <span style={{ fontWeight: 700, color: "#1F3D2B" }}>
-              10 Web Live di Vercel
+              Studi Kasus UI/UX Figma
             </span>
             <span>·</span>
             <span style={{ fontWeight: 700, color: "#1F3D2B" }}>
-              5 Studi Kasus Figma
+              Design System &amp; Prototyping
             </span>
             <span>·</span>
-            <span>React · Next.js · TypeScript · Tailwind</span>
+            <span>WCAG 2.2 AA</span>
           </div>
           <span style={{ color: "#6B7280" }}>portfolio-ajundev.vercel.app</span>
         </div>

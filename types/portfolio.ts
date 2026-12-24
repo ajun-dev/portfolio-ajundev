@@ -1,7 +1,5 @@
 import type { LocalizedStringList, LocalizedText } from "@/lib/i18n/types";
 
-export type WorkTrack = "semua" | "frontend" | "ui-ux";
-
 export type ProjectCategory = "semua" | "mobile-web" | "web-platform";
 
 export interface WorkLink {
@@ -22,23 +20,6 @@ export interface UiUxProject {
   readonly imageAlt: LocalizedText;
   /** Direct links (first link is primary action when clicking cover image) */
   readonly links: readonly WorkLink[];
-}
-
-export interface FrontendProject {
-  readonly id: string;
-  readonly title: string;
-  readonly techLabel: string;
-  readonly year: string;
-  readonly summary: LocalizedText;
-  readonly highlights: LocalizedStringList;
-  readonly image: string;
-  readonly imageAlt: LocalizedText;
-  /** Direct live demo URL */
-  readonly liveUrl: string;
-  /** Optional GitHub repository URL */
-  readonly repoUrl?: string;
-  /** Optional extra links (e.g., Figma Prototype & Figma Design File) */
-  readonly extraLinks?: readonly WorkLink[];
 }
 
 export interface PersonalPhoto {

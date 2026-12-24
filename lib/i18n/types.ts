@@ -57,18 +57,11 @@ export interface TranslationDictionary {
     readonly indexLabel: string;
     readonly title: string;
     readonly description: string;
-    readonly disciplineTabsAriaLabel: string;
-    readonly tabAll: string;
-    readonly tabFrontend: string;
-    readonly tabUiUx: string;
     readonly filterAriaLabel: string;
     readonly filterAllUiUx: string;
     readonly filterMobileWeb: string;
     readonly filterWebPlatform: string;
-    readonly badgeFrontend: string;
     readonly badgeUiUx: string;
-    readonly liveDemoLabel: string;
-    readonly githubLabel: string;
     readonly openLinkPrefix: string;
     readonly keyFeaturesPrefix: string;
     readonly comingSoon: string;

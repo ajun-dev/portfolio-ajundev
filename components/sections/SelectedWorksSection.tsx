@@ -1,11 +1,10 @@
 "use client";
 
 import { useState, useMemo } from "react";
-import { ChevronDown, ChevronUp, Code2, LayoutGrid, Layers } from "lucide-react";
+import { ChevronDown, ChevronUp } from "lucide-react";
 import { motion } from "framer-motion";
 import { PROJECTS } from "@/data/projects";
-import { FRONTEND_PROJECTS } from "@/data/frontend-projects";
-import type { ProjectCategory, WorkTrack } from "@/types/portfolio";
+import type { ProjectCategory } from "@/types/portfolio";
 import { useLanguage } from "@/lib/i18n/LanguageProvider";
 import type { Locale, TranslationDictionary } from "@/lib/i18n/types";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -26,43 +25,6 @@ interface UnifiedWorkItem {
   readonly image: string;
   readonly imageAlt: string;
   readonly links: readonly ResolvedWorkLink[];
-}
-
-function mapFrontendToUnified(
-  locale: Locale,
-  dict: TranslationDictionary,
-): readonly UnifiedWorkItem[] {
-  return FRONTEND_PROJECTS.map((project) => ({
-    id: `fe-${project.id}`,
-    title: project.title,
-    meta: `${project.year} · ${project.techLabel}`,
-    disciplineBadge: dict.works.badgeFrontend,
-    summary: project.summary[locale],
-    highlights: project.highlights[locale],
-    image: project.image,
-    imageAlt: project.imageAlt[locale],
-    links: [
-      {
-        label: dict.works.liveDemoLabel,
-        url: project.liveUrl,
-        kind: "demo",
-      },
-      ...(project.repoUrl
-        ? [
-            {
-              label: dict.works.githubLabel,
-              url: project.repoUrl,
-              kind: "github" as const,
-            },
-          ]
-        : []),
-      ...(project.extraLinks ?? []).map((extra) => ({
-        label: extra.label[locale],
-        url: extra.url,
-        ...(extra.kind !== undefined ? { kind: extra.kind } : {}),
-      })),
-    ],
-  }));
 }
 
 function mapUiUxToUnified(
@@ -87,32 +49,11 @@ function mapUiUxToUnified(
   }));
 }
 
-function buildCuratedAllWorks(
-  locale: Locale,
-  dict: TranslationDictionary,
-): readonly UnifiedWorkItem[] {
-  const frontend = mapFrontendToUnified(locale, dict);
-  const uiUx = mapUiUxToUnified(PROJECTS, locale, dict);
-  // Alternate per row on 2-col desktop grid: left Frontend, right UI/UX
-  const interleaved: UnifiedWorkItem[] = [];
-  const maxPairs = Math.max(frontend.length, uiUx.length);
-
-  for (let i = 0; i < maxPairs; i += 1) {
-    if (frontend[i]) interleaved.push(frontend[i]);
-    if (uiUx[i]) interleaved.push(uiUx[i]);
-  }
-
-  return interleaved;
-}
-
 export function SelectedWorksSection() {
   const { locale, t } = useLanguage();
-  const [activeTrack, setActiveTrack] = useState<WorkTrack>("semua");
   const [activeCategory, setActiveCategory] =
     useState<ProjectCategory>("semua");
   const [isExpanded, setIsExpanded] = useState(false);
-
-  const totalCount = FRONTEND_PROJECTS.length + PROJECTS.length;
 
   const filterOptions: readonly {
     readonly value: ProjectCategory;
@@ -124,20 +65,14 @@ export function SelectedWorksSection() {
   ];
 
   const filteredWorks = useMemo<readonly UnifiedWorkItem[]>(() => {
-    if (activeTrack === "frontend") {
-      return mapFrontendToUnified(locale, t);
-    }
-    if (activeTrack === "ui-ux") {
-      const filtered =
-        activeCategory === "semua"
-          ? PROJECTS
-          : PROJECTS.filter(
-              (project) => project.filterCategory === activeCategory,
-            );
-      return mapUiUxToUnified(filtered, locale, t);
-    }
-    return buildCuratedAllWorks(locale, t);
-  }, [activeCategory, activeTrack, locale, t]);
+    const filtered =
+      activeCategory === "semua"
+        ? PROJECTS
+        : PROJECTS.filter(
+            (project) => project.filterCategory === activeCategory,
+          );
+    return mapUiUxToUnified(filtered, locale, t);
+  }, [activeCategory, locale, t]);
 
   const hasOverflow = filteredWorks.length > INITIAL_VISIBLE_COUNT;
   const displayedWorks =
@@ -145,12 +80,6 @@ export function SelectedWorksSection() {
       ? filteredWorks
       : filteredWorks.slice(0, INITIAL_VISIBLE_COUNT);
   const hiddenCount = filteredWorks.length - displayedWorks.length;
-
-  const handleTrackChange = (track: WorkTrack) => {
-    setActiveTrack(track);
-    setActiveCategory("semua");
-    setIsExpanded(false);
-  };
 
   const handleCategoryChange = (category: ProjectCategory) => {
     setActiveCategory(category);
@@ -186,125 +115,40 @@ export function SelectedWorksSection() {
           description={t.works.description}
         />
 
-        {/* Primary Discipline Tabs & UI/UX Sub-Filters */}
-        <div className="mb-8 flex flex-col justify-between gap-4 border-b border-border-subtle pb-6 lg:flex-row lg:items-center">
+        {/* UI/UX Category Filters */}
+        <div className="mb-8 flex flex-wrap items-center justify-between gap-4 border-b border-border-subtle pb-6">
           <div
-            role="tablist"
-            aria-label={t.works.disciplineTabsAriaLabel}
-            className="inline-flex flex-wrap gap-2 rounded-xl border border-border-subtle bg-surface p-1.5"
+            role="group"
+            aria-label={t.works.filterAriaLabel}
+            className="flex flex-wrap items-center gap-2"
           >
-            <button
-              id="tab-semua"
-              type="button"
-              role="tab"
-              aria-selected={activeTrack === "semua"}
-              aria-controls="panel-karya"
-              onClick={() => handleTrackChange("semua")}
-              className={`inline-flex min-h-[44px] items-center gap-2 rounded-lg px-4 text-sm font-semibold transition-colors ${
-                activeTrack === "semua"
-                  ? "bg-brand text-on-brand"
-                  : "text-ink-secondary hover:bg-surface-subtle hover:text-ink"
-              }`}
-            >
-              <LayoutGrid className="h-4 w-4" aria-hidden="true" />
-              <span>{t.works.tabAll}</span>
-              <span
-                className={`rounded px-1.5 py-0.5 font-mono text-xs ${
-                  activeTrack === "semua"
-                    ? "bg-white/20 text-on-brand"
-                    : "bg-surface-subtle text-ink-secondary"
-                }`}
-              >
-                {totalCount}
-              </span>
-            </button>
-
-            <button
-              id="tab-frontend"
-              type="button"
-              role="tab"
-              aria-selected={activeTrack === "frontend"}
-              aria-controls="panel-karya"
-              onClick={() => handleTrackChange("frontend")}
-              className={`inline-flex min-h-[44px] items-center gap-2 rounded-lg px-4 text-sm font-semibold transition-colors ${
-                activeTrack === "frontend"
-                  ? "bg-brand text-on-brand"
-                  : "text-ink-secondary hover:bg-surface-subtle hover:text-ink"
-              }`}
-            >
-              <Code2 className="h-4 w-4" aria-hidden="true" />
-              <span>{t.works.tabFrontend}</span>
-              <span
-                className={`rounded px-1.5 py-0.5 font-mono text-xs ${
-                  activeTrack === "frontend"
-                    ? "bg-white/20 text-on-brand"
-                    : "bg-surface-subtle text-ink-secondary"
-                }`}
-              >
-                {FRONTEND_PROJECTS.length}
-              </span>
-            </button>
-
-            <button
-              id="tab-ui-ux"
-              type="button"
-              role="tab"
-              aria-selected={activeTrack === "ui-ux"}
-              aria-controls="panel-karya"
-              onClick={() => handleTrackChange("ui-ux")}
-              className={`inline-flex min-h-[44px] items-center gap-2 rounded-lg px-4 text-sm font-semibold transition-colors ${
-                activeTrack === "ui-ux"
-                  ? "bg-brand text-on-brand"
-                  : "text-ink-secondary hover:bg-surface-subtle hover:text-ink"
-              }`}
-            >
-              <Layers className="h-4 w-4" aria-hidden="true" />
-              <span>{t.works.tabUiUx}</span>
-              <span
-                className={`rounded px-1.5 py-0.5 font-mono text-xs ${
-                  activeTrack === "ui-ux"
-                    ? "bg-white/20 text-on-brand"
-                    : "bg-surface-subtle text-ink-secondary"
-                }`}
-              >
-                {PROJECTS.length}
-              </span>
-            </button>
+            {filterOptions.map((option) => {
+              const isActive = activeCategory === option.value;
+              return (
+                <button
+                  key={option.value}
+                  type="button"
+                  aria-pressed={isActive}
+                  onClick={() => handleCategoryChange(option.value)}
+                  className={`inline-flex min-h-[44px] items-center rounded-lg border px-3.5 text-sm font-medium transition-colors ${
+                    isActive
+                      ? "border-brand-border bg-brand-subtle text-brand-text"
+                      : "border-border-subtle bg-surface text-ink-secondary hover:border-border-strong hover:bg-surface-subtle hover:text-ink"
+                  }`}
+                >
+                  {option.label}
+                </button>
+              );
+            })}
           </div>
-
-          {activeTrack === "ui-ux" ? (
-            <div
-              role="group"
-              aria-label={t.works.filterAriaLabel}
-              className="flex flex-wrap items-center gap-2"
-            >
-              {filterOptions.map((option) => {
-                const isActive = activeCategory === option.value;
-                return (
-                  <button
-                    key={option.value}
-                    type="button"
-                    aria-pressed={isActive}
-                    onClick={() => handleCategoryChange(option.value)}
-                    className={`inline-flex min-h-[44px] items-center rounded-lg border px-3.5 text-sm font-medium transition-colors ${
-                      isActive
-                        ? "border-brand-border bg-brand-subtle text-brand-text"
-                        : "border-border-subtle bg-surface text-ink-secondary hover:border-border-strong hover:bg-surface-subtle hover:text-ink"
-                    }`}
-                  >
-                    {option.label}
-                  </button>
-                );
-              })}
-            </div>
-          ) : null}
+          <p className="font-mono text-xs text-ink-muted">
+            {filteredWorks.length} {t.works.showingSuffix}
+          </p>
         </div>
 
-        {/* Unified Showcase Grid */}
+        {/* Showcase Grid */}
         <div
           id="panel-karya"
-          role="tabpanel"
-          aria-labelledby={`tab-${activeTrack}`}
           className="grid grid-cols-1 gap-8 md:grid-cols-2"
         >
           {displayedWorks.map((work, index) => (

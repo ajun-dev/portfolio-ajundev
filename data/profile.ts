@@ -3,7 +3,7 @@ import type { ProfileData } from "@/types/portfolio";
 export const PROFILE: ProfileData = {
   fullName: "Arjuna Dwi Wijaksono",
   brandMark: "AjunDev.",
-  role: "UI/UX Designer & Frontend Developer",
+  role: "UI/UX Designer",
   location: {
     id: "Sukabumi, Jawa Barat",
     en: "Sukabumi, Indonesia",
@@ -13,12 +13,12 @@ export const PROFILE: ProfileData = {
     en: "Open for Full-Time · Internship · Remote",
   },
   heroHeadline: {
-    id: "Merancang dan membangun tampilan web yang rapi, responsif, dan nyaman dipakai.",
-    en: "Designing and building clean, responsive web interfaces people enjoy using.",
+    id: "Merancang antarmuka produk digital yang jernih, terstruktur, dan nyaman dipakai.",
+    en: "Designing clear, structured digital product interfaces people trust and enjoy using.",
   },
   heroSubheadline: {
-    id: "Halo, saya Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer & Frontend Developer dari Sukabumi, Jawa Barat. Saya biasa merancang tampilan produk di Figma lalu langsung membangunnya ke kode dengan React, Next.js, TypeScript, dan Tailwind CSS.",
-    en: "Hi, I am Arjuna Dwi Wijaksono (AjunDev), a UI/UX Designer & Frontend Developer based in Sukabumi, Indonesia. I design product interfaces in Figma and build them directly into production code using React, Next.js, TypeScript, and Tailwind CSS.",
+    id: "Halo, saya Arjuna Dwi Wijaksono (AjunDev), UI/UX Designer dari Sukabumi, Jawa Barat. Saya merancang alur pengguna, wireframe, design system dengan Figma Variables, hingga prototipe interaktif untuk aplikasi web dan mobile.",
+    en: "Hi, I am Arjuna Dwi Wijaksono (AjunDev), a UI/UX Designer based in Sukabumi, Indonesia. I craft user flows, wireframes, token-driven design systems in Figma, and interactive prototypes for web and mobile products.",
   },
   heroPortrait: {
     id: "arjuna-seated",
@@ -28,51 +28,51 @@ export const PROFILE: ProfileData = {
       en: "Monochrome portrait of Arjuna Dwi Wijaksono seated in a dark suit",
     },
     caption: {
-      id: "UI/UX & Frontend · Sukabumi, ID",
-      en: "UI/UX & Frontend · Sukabumi, ID",
+      id: "UI/UX Designer · Sukabumi, ID",
+      en: "UI/UX Designer · Sukabumi, ID",
     },
   },
   aboutTitle: {
-    id: "Dari desain di Figma, langsung jalan rapi di browser.",
-    en: "From Figma design systems straight into crisp production code.",
+    id: "Dari riset alur pengguna hingga sistem komponen yang siap diuji.",
+    en: "From user flow research to token-driven component systems ready for testing.",
   },
   aboutParagraphs: {
     id: [
-      "Saya mengerjakan UI/UX sekaligus frontend, jadi desain yang saya buat di Figma bisa langsung dibangun ke kode dengan rapi tanpa banyak selisih di detailnya.",
-      "Sehari-hari saya menangani mulai dari penyusunan alur layar, komponen dan variable tokens di Figma, sampai implementasi aplikasinya memakai React, Next.js, TypeScript, dan Tailwind CSS.",
+      "Saya berfokus pada perancangan UI/UX untuk produk web dan mobile — mulai dari memetakan masalah pengguna, menyusun arsitektur informasi, hingga merancang antarmuka berstandar produksi di Figma.",
+      "Setiap studi kasus saya susun dengan fondasi Figma Variables (Light & Dark mode), komponen bervarian yang teratur, tipografi yang tegas, serta prototipe interaktif yang bisa langsung diuji pada skenario nyata.",
     ],
     en: [
-      "I work across both UI/UX design and frontend engineering, which lets me turn Figma layouts directly into production code without losing the small details along the way.",
-      "Day to day, I handle user flows, component libraries, and variable tokens in Figma, then ship the full responsive interface with React, Next.js, TypeScript, and Tailwind CSS.",
+      "I focus on UI/UX design for web and mobile products — from mapping user pain points and information architecture to crafting production-ready interfaces in Figma.",
+      "Every case study is built on structured Figma Variables (Light & Dark modes), disciplined component variant sets, clear typographic hierarchy, and interactive prototypes ready for real-task validation.",
     ],
   },
   careerHighlights: [
     {
       metric: {
-        id: "10 Web Live",
-        en: "10 Live Web Apps",
+        id: "End-to-End UX",
+        en: "End-to-End UX",
       },
       label: {
-        id: "Aplikasi Web di Vercel",
-        en: "Deployed on Vercel",
+        id: "Riset, Wireframe & Prototipe",
+        en: "Research, Wireframes & Prototypes",
       },
       detail: {
-        id: "LajuData, KarsaCV, HuniNusa, Lintas Web, AlurKerja, NusaLoka, ClearLedger, RuangSeduh, BilasRapi, dan JelajahDunia. Semua dilengkapi repo GitHub, validasi Zod, dan pengujian Vitest.",
-        en: "LajuData, KarsaCV, HuniNusa, Lintas Web, AlurKerja, NusaLoka, ClearLedger, RuangSeduh, BilasRapi, and JelajahDunia. Every project includes a GitHub repo, Zod validation, and Vitest coverage.",
+        id: "Setiap studi kasus mencakup problem statement, persona, user flow, wireframe lo-fi, hingga prototipe interaktif Web dan iOS.",
+        en: "Each case study covers problem framing, grounded personas, user flows, lo-fi wireframes, and interactive Web and iOS prototypes.",
       },
     },
     {
       metric: {
-        id: "5 Studi Kasus",
-        en: "5 Case Studies",
+        id: "Design System",
+        en: "Design System",
       },
       label: {
-        id: "Desain UI/UX di Figma",
-        en: "UI/UX Systems in Figma",
+        id: "Figma Variables & Komponen",
+        en: "Figma Variables & Components",
       },
       detail: {
-        id: "Lintas (iOS HIG Transit, 14 layar & 81 Variables), Teduh (iOS HIG Smart Home, 14 layar & 67 Variables), MedikaLoka (Android Material 3, 13 layar & 65 Variables), Sena (47 tokens), dan Toko Anjani.",
-        en: "Lintas (iOS HIG Transit, 14 screens & 81 Variables), Teduh (iOS HIG Smart Home, 14 screens & 67 Variables), MedikaLoka (Android Material 3, 13 screens & 65 Variables), Sena (47 tokens), and Toko Anjani.",
+        id: "Terbiasa menyusun token warna, tipografi, spasi 4/8pt, serta ComponentSet bervarian dengan Auto-Layout yang rapi untuk handoff.",
+        en: "Experienced in structuring color, typography, and 4/8pt spacing tokens alongside Auto-Layout component variant sets for clean handoff.",
       },
     },
     {
@@ -81,12 +81,12 @@ export const PROFILE: ProfileData = {
         en: "WCAG 2.2 AA",
       },
       label: {
-        id: "Rapi di Desain & Kode",
-        en: "Precision in Design & Code",
+        id: "Aksesibilitas & Presisi Visual",
+        en: "Accessibility & Visual Precision",
       },
       detail: {
-        id: "Terbiasa menjaga kontras warna yang jelas, TypeScript strict, HTML semantik, pengaturan keamanan CSP, dan alur auto-deploy ke Vercel.",
-        en: "Committed to accessible color contrast, strict TypeScript, semantic HTML, strict CSP security headers, and automated Vercel deployments.",
+        id: "Menjaga rasio kontras teks minimal 4.5:1, target sentuh minimal 44pt di iOS dan 40px di web, serta hierarki informasi tanpa clutter.",
+        en: "Enforcing at least 4.5:1 text contrast, 44pt iOS / 40px web minimum touch targets, and clutter-free information hierarchy.",
       },
     },
   ],
@@ -98,8 +98,8 @@ export const PROFILE: ProfileData = {
         en: "Current Undergraduate",
       },
       detail: {
-        id: "Sedang kuliah sarjana sambil rutin mengerjakan studi kasus UI/UX dan membangun proyek aplikasi web.",
-        en: "Pursuing an undergraduate degree while regularly shipping UI/UX case studies and production web applications.",
+        id: "Sedang kuliah sarjana sambil rutin mengerjakan studi kasus UI/UX dan mendalami perancangan sistem produk digital.",
+        en: "Pursuing an undergraduate degree while regularly crafting UI/UX case studies and digital product design systems.",
       },
     },
     {
@@ -109,8 +109,8 @@ export const PROFILE: ProfileData = {
         en: "Graduated",
       },
       detail: {
-        id: "Lulus dari jurusan informatika, tempat saya mulai belajar dasar pemrograman web dan rekayasa perangkat lunak.",
-        en: "Graduated in Informatics, where I built my foundation in web programming and software engineering.",
+        id: "Lulus dari jurusan informatika, tempat saya membangun dasar logika produk digital dan pemahaman teknis antarmuka.",
+        en: "Graduated in Informatics, building a technical foundation that helps bridge design decisions with real engineering constraints.",
       },
     },
   ],
@@ -121,28 +121,28 @@ export const PROFILE: ProfileData = {
         en: "Clear Flows Without Guesswork",
       },
       description: {
-        id: "Menghindari langkah yang berbelit supaya pengguna langsung paham apa yang perlu diklik tanpa harus menebak.",
+        id: "Menghindari langkah yang berbelit supaya pengguna langsung paham apa yang perlu dilakukan tanpa harus menebak.",
         en: "Keeping journeys direct and uncluttered so people know what to do next without hunting through menus.",
       },
     },
     {
       title: {
-        id: "Konsisten dari Figma ke Kode",
-        en: "Consistent From Figma to Code",
+        id: "Struktur Data & Tipografi yang Jujur",
+        en: "Honest Hierarchy & Real Data",
       },
       description: {
-        id: "Memakai grid 8pt, color tokens, dan komponen yang sama dari tahap desain sampai coding, sehingga hasil di browser sesuai dengan desainnya.",
-        en: "Using the same 8pt grid, color tokens, and component states from Figma to React so the live product matches the design.",
+        id: "Merancang antarmuka dengan data nyata, angka tabular, dan garis pemisah tipis alih-alih dekorasi berlebih.",
+        en: "Designing interfaces around realistic domain data, tabular numerals, and crisp hairline dividers instead of decorative clutter.",
       },
     },
     {
       title: {
         id: "Ringan & Nyaman untuk Semua Pengguna",
-        en: "Fast & Accessible for Everyone",
+        en: "Accessible for Everyone",
       },
       description: {
-        id: "Menjaga kontras teks sesuai standar WCAG 2.2 AA, ukuran tombol minimal 44×44 px, cepat dimuat, dan tetap lancar dipakai lewat keyboard.",
-        en: "Enforcing WCAG 2.2 AA contrast, 44×44 px touch targets, fast page loads, and full keyboard usability.",
+        id: "Menjaga kontras teks sesuai standar WCAG 2.2 AA, ukuran tombol minimal 44×44 pt di mobile, dan keterbacaan di mode terang maupun gelap.",
+        en: "Enforcing WCAG 2.2 AA contrast, 44×44 pt mobile touch targets, and effortless legibility across light and dark modes.",
       },
     },
   ],
@@ -150,43 +150,29 @@ export const PROFILE: ProfileData = {
     {
       name: "UI/UX Design",
       detail: {
-        id: "Merancang tampilan web dan mobile yang rapi, responsif, dan jelas alur pakainya.",
-        en: "Designing clean, responsive web and mobile interfaces with intuitive user journeys.",
+        id: "Merancang tampilan web dan mobile (iOS HIG & Web) yang rapi, terstruktur, dan jelas alur pakainya.",
+        en: "Designing clean, structured web and mobile (iOS HIG & Web) interfaces with intuitive user journeys.",
       },
     },
     {
       name: "Design System",
       detail: {
-        id: "Menyusun variable tokens, skala tipografi, komponen bervarian, dan panduan handoff ke developer.",
-        en: "Building variable tokens, typography scales, component variant sets, and clean developer handoff specs.",
+        id: "Menyusun Figma Variables, skala tipografi, komponen bervarian, dan panduan handoff yang konsisten.",
+        en: "Building Figma Variables, typography scales, component variant sets, and consistent developer handoff specs.",
       },
     },
     {
       name: "Wireframing & Prototyping",
       detail: {
-        id: "Menyusun struktur informasi, alur pengguna, sampai prototipe interaktif Smart Animate untuk menguji skenario pemakaian.",
-        en: "Structuring information architecture, task flows, and interactive Smart Animate prototypes for usability validation.",
+        id: "Menyusun arsitektur informasi, alur pengguna, wireframe lo-fi, sampai prototipe interaktif untuk menguji skenario pemakaian.",
+        en: "Structuring information architecture, user flows, lo-fi wireframes, and interactive prototypes for task validation.",
       },
     },
     {
-      name: "Usability Testing",
+      name: "Usability & Accessibility QA",
       detail: {
-        id: "Menguji alur tugas langsung ke pengguna untuk menemukan bagian yang membingungkan dan merapikannya.",
-        en: "Testing real user task flows to spot friction early and refine clarity before release.",
-      },
-    },
-    {
-      name: "Frontend Engineering",
-      detail: {
-        id: "Membangun antarmuka responsif dan type-safe menggunakan React 19, Next.js App Router, TypeScript strict, Tailwind CSS, dan Zod.",
-        en: "Engineering responsive, type-safe web apps with React 19, Next.js App Router, strict TypeScript, Tailwind CSS, and Zod.",
-      },
-    },
-    {
-      name: "Testing & Deployment",
-      detail: {
-        id: "Menulis pengujian dengan Vitest dan React Testing Library, menjaga kerapian kode lewat ESLint/Prettier, serta auto-deploy ke Vercel.",
-        en: "Writing unit and integration tests with Vitest and React Testing Library, enforcing ESLint/Prettier, and automating Vercel releases.",
+        id: "Mengaudit alur tugas, kontras WCAG 2.2 AA, ukuran target sentuh, dan konsistensi komponen sebelum handoff.",
+        en: "Auditing task flows, WCAG 2.2 AA contrast, touch target sizing, and component consistency before handoff.",
       },
     },
   ],
@@ -198,41 +184,41 @@ export const PROFILE: ProfileData = {
         en: "UI Design & Prototyping",
       },
       description: {
-        id: "Desain antarmuka, variable tokens, auto-layout, component variants, dan prototipe interaktif Smart Animate.",
-        en: "Interface design, variable tokens, auto-layout, component variants, and Smart Animate interactive prototypes.",
+        id: "Desain antarmuka, Figma Variables, Auto-Layout, component variants, dan prototipe interaktif.",
+        en: "Interface design, Figma Variables, Auto-Layout, component variants, and interactive prototypes.",
       },
     },
     {
-      name: "Next.js & React",
+      name: "FigJam & IA Mapping",
       category: {
-        id: "Frontend Framework",
-        en: "Frontend Framework",
+        id: "UX Flow & Architecture",
+        en: "UX Flow & Architecture",
       },
       description: {
-        id: "Membangun aplikasi web dengan komponen modular, App Router, struktur rapi, dan performa ringan.",
-        en: "Building modular web applications with App Router, clean architecture, and fast client performance.",
+        id: "Pemetaan persona, user flow, sitemap, dan eksplorasi struktur informasi sebelum masuk ke wireframe.",
+        en: "Persona framing, user flows, sitemaps, and information architecture exploration prior to wireframing.",
       },
     },
     {
-      name: "TypeScript & Tailwind CSS",
+      name: "Design Tokens",
       category: {
-        id: "Code & Styling System",
-        en: "Code & Styling System",
+        id: "Primitives & Semantic Modes",
+        en: "Primitives & Semantic Modes",
       },
       description: {
-        id: "Kode frontend yang aman dengan tipe data ketat, validasi Zod, serta styling yang konsisten dengan design tokens.",
-        en: "Type-safe frontend code with strict compiler checks, Zod schemas, and token-aligned utility styling.",
+        id: "Pengelolaan token warna Light/Dark, skala spasi 4/8pt, dan tipografi terstruktur untuk konsistensi lintas platform.",
+        en: "Managing Light/Dark color tokens, 4/8pt spacing scales, and structured typography for cross-platform consistency.",
       },
     },
     {
-      name: "Git, Vitest & Vercel",
+      name: "UX Audit & WCAG",
       category: {
-        id: "Quality & Deployment",
-        en: "Quality & Deployment",
+        id: "Quality & Accessibility",
+        en: "Quality & Accessibility",
       },
       description: {
-        id: "Pengelolaan versi di Git/GitHub, pengujian otomatis Vitest & Testing Library, serta deploy produksi di Vercel.",
-        en: "Version control on Git/GitHub, automated Vitest & Testing Library suites, and continuous Vercel deployments.",
+        id: "Validasi kontras warna, keterbacaan angka finansial, dan kelengkapan alur interaksi tanpa dead link.",
+        en: "Validating color contrast, financial numeral legibility, and complete interaction flows with zero dead links.",
       },
     },
   ],
@@ -242,8 +228,8 @@ export const PROFILE: ProfileData = {
       en: "Have a role or project in mind? Let's talk.",
     },
     description: {
-      id: "Lagi cari UI/UX Designer atau Frontend Developer untuk full-time, magang, remote, atau kerja bareng di proyek digital? Kirim pesan lewat form di bawah atau langsung chat saya lewat WhatsApp dan email.",
-      en: "Looking for a UI/UX Designer or Frontend Developer for full-time, internship, remote work, or a digital product collaboration? Send a note below or reach out directly via WhatsApp or email.",
+      id: "Lagi cari UI/UX Designer untuk full-time, magang, remote, atau kolaborasi perancangan produk digital? Kirim pesan lewat form di bawah atau langsung chat saya lewat WhatsApp dan email.",
+      en: "Looking for a UI/UX Designer for full-time, internship, remote work, or a digital product design collaboration? Send a note below or reach out directly via WhatsApp or email.",
     },
     email: "arjunadwi.w07@gmail.com",
     whatsappNumber: "+6285174304536",
