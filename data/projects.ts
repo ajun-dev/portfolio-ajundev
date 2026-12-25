@@ -6,6 +6,547 @@ import type { UiUxProject } from "@/types/portfolio";
  */
 export const PROJECTS: readonly UiUxProject[] = [
   {
+    id: "coretax-djp-lapor-spt",
+    title: "DJP Online / Coretax — Lapor SPT Tahunan",
+    categoryLabel: {
+      id: "Redesign Web & Mobile iOS",
+      en: "Web & Mobile iOS Redesign",
+    },
+    year: "2026",
+    filterCategories: ["mobile", "web"],
+    summary: {
+      id: "Studi kasus konsep independen (non-afiliasi DJP / Kemenkeu) untuk menyederhanakan pelaporan SPT Tahunan Orang Pribadi (Formulir 1770 SS / Sederhana) menjadi Guided Wizard 5 langkah berbahasa awam, lengkap dengan data pre-populated Bukti Potong A1, transparansi status Nihil / Kurang Bayar, dan arsip BPE.",
+      en: "Independent concept redesign (non-affiliated with DJP / Kemenkeu) simplifying annual individual tax filing (Form 1770 SS) into a plain-language 5-step Guided Wizard with pre-populated A1 slips, transparent Nil / Underpaid summaries, and printable BPE archives.",
+    },
+    highlights: {
+      id: [
+        "12 Mobile + 6 Web Hi-Fi",
+        "Before / After & UT Kit",
+        "WCAG 2.2 AA · 8pt Grid",
+      ],
+      en: [
+        "12 Mobile + 6 Web Hi-Fi",
+        "Before / After & UT Kit",
+        "WCAG 2.2 AA · 8pt Grid",
+      ],
+    },
+    image: "/coretax-spt.png",
+    imageAlt: {
+      id: "Pratinjau berdampingan layar Desktop Web ringkasan status SPT Nihil dan iPhone Bukti Penerimaan Elektronik (BPE) DJP Online / Coretax",
+      en: "Side-by-side preview of the Desktop Web Nil tax summary wizard and iPhone BPE receipt screen for DJP Online / Coretax",
+    },
+    imageAspect: "4/3",
+    links: [
+      {
+        label: {
+          id: "Prototype Web",
+          en: "Web Prototype",
+        },
+        url: "https://www.figma.com/proto/XTFg0hzGxrFO8Gh6nbIDW7/Coretax-DJP-Redesign-Lapor-SPT-Tahunan?node-id=4-2&starting-point-node-id=4%3A2&page-id=1%3A5&scaling=min-zoom&content-scaling=fixed",
+        kind: "prototype",
+      },
+      {
+        label: {
+          id: "Prototype Mobile",
+          en: "Mobile Prototype",
+        },
+        url: "https://www.figma.com/proto/XTFg0hzGxrFO8Gh6nbIDW7/Coretax-DJP-Redesign-Lapor-SPT-Tahunan?node-id=2-2&starting-point-node-id=2%3A2&page-id=1%3A4&scaling=scale-down&content-scaling=fixed",
+        kind: "prototype",
+      },
+      {
+        label: {
+          id: "File Figma",
+          en: "Figma File",
+        },
+        url: "https://www.figma.com/design/XTFg0hzGxrFO8Gh6nbIDW7/Coretax-DJP-Redesign-Lapor-SPT-Tahunan?node-id=0-1",
+        kind: "figma",
+      },
+    ],
+    caseStudy: {
+      disclaimer: {
+        id: "Studi kasus konsep independen (tidak terafiliasi dengan Direktorat Jenderal Pajak / Kementerian Keuangan RI). Data wajib pajak & nominal merupakan simulasi fiktif. Tidak ada data partisipan UT fiktif, kutipan rekaan, atau klaim kenaikan konversi palsu.",
+        en: "Independent concept redesign (non-affiliated with DJP / Ministry of Finance Indonesia). Taxpayer records and figures are simulated. Zero fabricated participant counts, fake quotes, or invented filing-completion lift metrics.",
+      },
+      role: {
+        id: "UI/UX Designer, UX Researcher & Design-Ops",
+        en: "UI/UX Designer, UX Researcher & Design-Ops",
+      },
+      scope: {
+        id: "Desktop Web (1440×900) & Mobile iOS (393×852)",
+        en: "Desktop Web (1440×900) & Mobile iOS (393×852)",
+      },
+      standards: [
+        "10 Usability Heuristics",
+        "WCAG 2.2 AA / AAA",
+        "8pt Grid",
+        "Plain Language",
+      ],
+      figjamUrl: "https://www.figma.com/board/ebflsTfjuDXTTBcrVQDl5F",
+      figjamLabel: {
+        id: "Buka FigJam Board (Riset, Flow & UT Plan)",
+        en: "Open FigJam Board (Research, Flow & UT Plan)",
+      },
+      overviewParagraphs: {
+        id: [
+          "Studi kasus ini berfokus pada satu layanan publik tahunan berfriksi tinggi bagi pekerja di Indonesia: Pelaporan SPT Tahunan Orang Pribadi (Formulir 1770 SS / Sederhana). Tujuannya adalah menurunkan kecemasan salah isi dengan bahasa awam yang tenang, alur bertahap yang jelas, serta transparansi penuh terhadap hasil akhir Nihil, Kurang Bayar, maupun Lebih Bayar.",
+          "Seluruh proses dimulai dari FigJam board (5 masalah audit heuristik & WCAG 2.2 AA, 2 persona: Nadia 24 & Bambang 47, diagram User Flow end-to-end, Sitemap, 5 skenario UT siap diuji, dan Iteration Log), lalu diterjemahkan ke Design System Figma Variables Light/Dark, 36 ikon SVG single-stroke, papan Before vs After, 12 layar Mobile iOS + 2 sheets, serta 6 layar Desktop Web + 1 modal rumus pajak.",
+        ],
+        en: [
+          "This case study reimagines one high-friction public service flow in Indonesia: annual individual income tax filing (Form 1770 SS). The goal is lowering filing anxiety through calm plain-language guidance, clear step-by-step progress, and transparent Nil / Underpaid / Overpaid outcomes.",
+          "Work progressed from a dedicated FigJam board (5 heuristic & WCAG 2.2 AA issues, 2 personas: Nadia 24 & Bambang 47, end-to-end User Flow diagram, Sitemap, 5 ready-to-run UT tasks, and Iteration Log) into a Figma Design System with Light/Dark variables, 36 single-stroke SVG icons, a Before vs After board, 12 iOS screens + 2 sheets, and 6 Desktop Web screens + 1 formula modal.",
+        ],
+      },
+      deliverables: {
+        id: [
+          "FigJam Board (7 bagian: Brief Non-Afiliasi, 5 Masalah, 2 Persona, Flow Diagram, Sitemap, UT Kit & Iteration Log)",
+          "Design System (Primitives + Semantic Light/Dark Variables, Spacing 8pt, 36 ikon SVG stroke, 7 Component Sets)",
+          "12 Layar Hi-Fi Mobile iPhone (393×852) + 2 Bottom Sheet + Prototype Mobile (47 interaksi, 0 dead links)",
+          "6 Layar Hi-Fi Desktop Web (1440×900) + 1 Modal Rumus Pajak + Prototype Web (46 interaksi, 0 dead links)",
+          "Papan Before vs After (3 layar kritis) + Wireframe statis grayscale (tanpa tombol Play Wireframe)",
+        ],
+        en: [
+          "FigJam Board (7 sections: Non-affiliation brief, 5 Problems, 2 Personas, Flow Diagram, Sitemap, UT Kit & Iteration Log)",
+          "Design System (Primitives + Semantic Light/Dark Variables, 8pt Spacing, 36 SVG stroke icons, 7 Component Sets)",
+          "12 Hi-Fi iPhone Screens (393×852) + 2 Bottom Sheets + Mobile Prototype (47 interactions, 0 dead links)",
+          "6 Hi-Fi Desktop Web Screens (1440×900) + 1 Formula Modal + Web Prototype (46 interactions, 0 dead links)",
+          "Before vs After Board (3 critical screens) + Static grayscale wireframes (no Wireframe play button)",
+        ],
+      },
+      problems: [
+        {
+          id: "P1",
+          rule: "H2 Match System & Real World",
+          title: {
+            id: "Jargon Pajak Tanpa Bahasa Awam",
+            en: "Tax Jargon Without Plain-Language Guidance",
+          },
+          description: {
+            id: "Istilah A1, PTKP, dan PPh Final ditampilkan mentah tanpa penjelasan sederhana bagi pekerja yang baru pertama kali melapor.",
+            en: "Terms like A1, PTKP, and Final Tax appear raw without plain-language explanations for first-time filers.",
+          },
+          userImpact: {
+            id: "Takut salah isi dan cenderung menunda pelaporan.",
+            en: "Anxiety about making mistakes causes delayed filing.",
+          },
+          businessImpact: {
+            id: "Lonjakan antrean call center dan loket KPP menjelang 31 Maret.",
+            en: "Heavy call-center and tax-office queue surges ahead of March 31.",
+          },
+        },
+        {
+          id: "P2",
+          rule: "H1 Visibility of System Status · H7 Flexibility",
+          title: {
+            id: "Formulir Panjang Tanpa Progres & Simpan Draf",
+            en: "Long Forms Without Progress or Auto-Save Drafts",
+          },
+          description: {
+            id: "Wajib pajak tidak mengetahui sisa langkah pengisian maupun apakah data tersimpan otomatis bila sesi terputus.",
+            en: "Taxpayers cannot tell how many steps remain or whether entries auto-save if a session times out.",
+          },
+          userImpact: {
+            id: "Cemas kehilangan isian di tengah proses.",
+            en: "Fear of losing entered data mid-way.",
+          },
+          businessImpact: {
+            id: "Drop-off pelaporan sebelum tahap kirim selesai.",
+            en: "Abandonment before completing submission.",
+          },
+        },
+        {
+          id: "P3",
+          rule: "H5 Error Prevention · H9 Error Recovery",
+          title: {
+            id: "Validasi Terlambat & Pesan Error Kaku",
+            en: "Late Validation & Rigid Error Codes",
+          },
+          description: {
+            id: "Pesan kesalahan baru muncul di akhir dengan kode teknis tanpa petunjuk jelas kolom mana yang perlu diperbaiki.",
+            en: "Errors surface only at submission with terse technical codes instead of actionable field guidance.",
+          },
+          userImpact: {
+            id: "Bingung menemukan dan memperbaiki kesalahan.",
+            en: "Confusion locating and correcting mistakes.",
+          },
+          businessImpact: {
+            id: "Pengulangan pengiriman gagal & beban bantuan meningkat.",
+            en: "Repeated failed submissions and higher support volume.",
+          },
+        },
+        {
+          id: "P4",
+          rule: "H1 Visibility · H6 Recognition Over Recall",
+          title: {
+            id: "Status Nihil / Kurang / Lebih Bayar Tidak Transparan",
+            en: "Opaque Nil / Underpaid / Overpaid Tax Status",
+          },
+          description: {
+            id: "Sulit memahami mengapa status akhir Nihil atau muncul selisih Kurang Bayar yang memerlukan Kode Billing.",
+            en: "Hard to see why a return ends at Nil or requires a Billing Code for an Underpaid balance.",
+          },
+          userImpact: {
+            id: "Kecemasan salah bayar atau terkena sanksi administrasi.",
+            en: "Worry about overpaying, underpaying, or incurring penalties.",
+          },
+          businessImpact: {
+            id: "Peningkatan klarifikasi dan salah setor pajak.",
+            en: "More billing clarifications and mistaken payments.",
+          },
+        },
+        {
+          id: "P5",
+          rule: "WCAG 2.2 AA (1.4.3, 2.5.8, 3.3.1)",
+          title: {
+            id: "Aksesibilitas & Kontras Lemah Lintas Usia",
+            en: "Weak Accessibility & Contrast Across Age Groups",
+          },
+          description: {
+            id: "Teks kecil, target klik rapat di ponsel, dan penandaan error yang hanya mengandalkan warna merah.",
+            en: "Small text, tight mobile targets, and errors indicated by red color alone.",
+          },
+          userImpact: {
+            id: "Menyulitkan wajib pajak senior maupun pengguna ponsel satu tangan.",
+            en: "Creates friction for older taxpayers and one-handed mobile users.",
+          },
+          businessImpact: {
+            id: "Risiko inklusi dan kepercayaan pada layanan publik digital.",
+            en: "Erodes inclusion and trust in digital public services.",
+          },
+        },
+      ],
+      beforeAfter: [
+        {
+          id: "CBA1",
+          linkedProblem: "P1 & P2",
+          title: {
+            id: "Formulir & Istilah Pajak → Guided Wizard",
+            en: "Tax Jargon & Dense Form → Guided Wizard",
+          },
+          before: {
+            id: "Semua kolom kode 1101, PTKP, dan PPh ditampilkan sekaligus tanpa progres langkah maupun tooltip awam.",
+            en: "Raw fields (1101, PTKP, PPh) shown together without step progress or plain-language helpers.",
+          },
+          after: {
+            id: "Wizard 5 langkah dengan data Bukti Potong A1 otomatis, indikator Draf Tersimpan, dan Sheet glosarium awam.",
+            en: "5-step wizard with pre-populated A1 data, auto-save draft indicator, and a plain-language glossary sheet.",
+          },
+        },
+        {
+          id: "CBA2",
+          linkedProblem: "P4",
+          title: {
+            id: "Ringkasan Status SPT (Nihil / Kurang Bayar)",
+            en: "Tax Outcome Summary (Nil / Underpaid)",
+          },
+          before: {
+            id: "Kotak angka padat tanpa penjelasan asal nilai atau artinya bagi wajib pajak.",
+            en: "Dense numeric boxes with no explanation of how the final amount was calculated.",
+          },
+          after: {
+            id: "Banner hijau tenang 'Status SPT: Nihil (Rp0)' disertai alur hitung akurat: Bruto Rp96jt − Biaya Jabatan Rp4,8jt − PTKP Rp54jt = PKP Rp37,2jt → PPh 5% Rp1.860.000 − A1 Rp1.860.000 = Rp0.",
+            en: "Calm green 'Status: Nil (Rp0 due)' banner with exact math: Gross Rp96M − Deduction Rp4.8M − PTKP Rp54M = Taxable Rp37.2M → 5% Tax Rp1,860,000 − A1 Rp1,860,000 = Rp0.",
+          },
+        },
+        {
+          id: "CBA3",
+          linkedProblem: "P3 & P5",
+          title: {
+            id: "Konfirmasi & Bukti Lapor BPE Resmi",
+            en: "Calm Confirmation & Official BPE Archive",
+          },
+          before: {
+            id: "Popup kirim singkat tanpa tombol salin kode atau akses cepat arsip tahunan.",
+            en: "Brief confirmation popup with no copyable code or direct multi-year archive access.",
+          },
+          after: {
+            id: "Halaman sukses tenang dengan BPE-2027-481029, tombol Salin, Sheet Unduh PDF A4, dan Arsip 2024–2026.",
+            en: "Calm completion screen showing BPE-2027-481029, one-tap copy, PDF A4 download sheet, and 2024–2026 archive.",
+          },
+        },
+      ],
+      testingStatus: {
+        id: "Siap Diuji",
+        en: "Ready to Test",
+      },
+      testingNote: {
+        id: "5 skenario tugas UT disiapkan di FigJam untuk pengujian moderasi bersama 3–5 responden nyata (teman/keluarga). Baris P1–P3 sengaja kosong siap diisi dan 2 baris ditandai eksplisit sebagai [Contoh].",
+        en: "5 UT task scenarios are prepared in FigJam for moderated testing with 3–5 real participants. Rows P1–P3 remain blank ready to fill, with 2 rows explicitly tagged as [Example].",
+      },
+      utTasks: [
+        {
+          id: "T1",
+          scenario: {
+            id: "Cek apakah SPT tahun pajak 2026 harus dilaporkan dan dokumen apa yang perlu disiapkan.",
+            en: "Check whether the 2026 tax return is due and what documents are needed.",
+          },
+          startPoint: { id: "Beranda 2026", en: "Home 2026" },
+          successCriteria: {
+            id: "Menemukan batas 31 Mar 2027 dan checklist A1 tanpa ragu.",
+            en: "Finds the March 31, 2027 deadline and A1 checklist without hesitation.",
+          },
+          followUpQuestion: {
+            id: "Seberapa mudah memahami persiapan awal?",
+            en: "How easy was it to understand what to prepare?",
+          },
+        },
+        {
+          id: "T2",
+          scenario: {
+            id: "Periksa Bukti Potong A1 PT Nusantara Karya Mandiri lalu cari arti istilah PTKP.",
+            en: "Inspect the A1 slip for PT Nusantara Karya Mandiri and look up PTKP meaning.",
+          },
+          startPoint: { id: "Langkah 2 (A1)", en: "Step 2 (A1)" },
+          successCriteria: {
+            id: "Membuka detail A1 dan memunculkan penjelasan bahasa awam PTKP.",
+            en: "Opens A1 details and reads the plain-language PTKP explanation.",
+          },
+          followUpQuestion: {
+            id: "Apakah penjelasan PTKP mudah dimengerti?",
+            en: "Was the PTKP explanation clear?",
+          },
+        },
+        {
+          id: "T3",
+          scenario: {
+            id: "Tinjau daftar harta Anda lalu lanjutkan sampai melihat hasil akhir perhitungan SPT.",
+            en: "Review saved assets and proceed to the final tax calculation summary.",
+          },
+          startPoint: { id: "Langkah 3–4", en: "Steps 3–4" },
+          successCriteria: {
+            id: "Menemukan status Nihil (Rp0) dan memahami asal angkanya.",
+            en: "Finds Nil status (Rp0) and understands how it was derived.",
+          },
+          followUpQuestion: {
+            id: "Apa yang membuat Anda yakin angkanya benar?",
+            en: "What made you confident the calculation was accurate?",
+          },
+        },
+        {
+          id: "T4",
+          scenario: {
+            id: "Bandingkan layar status Nihil dan Kurang Bayar untuk tahu tindakan selanjutnya.",
+            en: "Compare the Nil and Underpaid screens to identify the next required action.",
+          },
+          startPoint: { id: "Langkah 4 Varian", en: "Step 4 Variant" },
+          successCriteria: {
+            id: "Mengetahui Kurang Bayar perlu Kode Billing sebelum selesai.",
+            en: "Recognizes Underpaid status requires a Billing Code before filing.",
+          },
+          followUpQuestion: {
+            id: "Apakah perbedaan status terasa jelas?",
+            en: "Was the difference between statuses unmistakable?",
+          },
+        },
+        {
+          id: "T5",
+          scenario: {
+            id: "Selesaikan simulasi kirim SPT lewat OTP lalu temukan cara mengunduh bukti BPE PDF.",
+            en: "Complete simulated OTP submission and locate the BPE PDF download option.",
+          },
+          startPoint: { id: "Langkah 5 → BPE", en: "Step 5 → BPE" },
+          successCriteria: {
+            id: "Mencentang persetujuan, menyalin kode BPE, & membuka opsi unduh.",
+            en: "Checks consent, copies BPE code, and opens PDF download options.",
+          },
+          followUpQuestion: {
+            id: "Apakah Anda merasa tenang bukti sudah resmi tersimpan?",
+            en: "Did you feel confident your official receipt was saved?",
+          },
+        },
+      ],
+      analysisRows: [
+        {
+          task: "T2",
+          participant: { id: "[Contoh] Sampel A", en: "[Example] Sample A" },
+          worked: {
+            id: "[Contoh] Langsung melihat nominal Bukti Potong A1 otomatis.",
+            en: "[Example] Immediately spotted pre-populated A1 slip values.",
+          },
+          didntWork: {
+            id: "[Contoh] Mengira kode PTKP TK/0 harus diubah manual.",
+            en: "[Example] Thought PTKP TK/0 code had to be edited manually.",
+          },
+          insight: {
+            id: "[Contoh] Beri teks bantu 'Sudah sesuai status KTP/KK' tepat di bawah TK/0.",
+            en: "[Example] Add helper text 'Matches your KTP/KK status' under TK/0.",
+          },
+          priority: "P1",
+          isExample: true,
+        },
+        {
+          task: "T3",
+          participant: { id: "[Contoh] Sampel B", en: "[Example] Sample B" },
+          worked: {
+            id: "[Contoh] Memahami status akhir Nihil berarti Rp0 yang dibayar.",
+            en: "[Example] Understood final Nil status means Rp0 due.",
+          },
+          didntWork: {
+            id: "[Contoh] Ingin memastikan apakah tabungan lama perlu diketik ulang.",
+            en: "[Example] Wondered if older savings needed to be re-entered.",
+          },
+          insight: {
+            id: "[Contoh] Tambahkan label 'Dibawa dari SPT 2025' di daftar harta.",
+            en: "[Example] Label carried-over items with 'Carried from 2025 filing'.",
+          },
+          priority: "P2",
+          isExample: true,
+        },
+        {
+          task: "T1–T5",
+          participant: { id: "P1 (Siap Diuji)", en: "P1 (Ready)" },
+          worked: { id: "", en: "" },
+          didntWork: { id: "", en: "" },
+          insight: { id: "", en: "" },
+          priority: "—",
+        },
+        {
+          task: "T1–T5",
+          participant: { id: "P2 (Siap Diuji)", en: "P2 (Ready)" },
+          worked: { id: "", en: "" },
+          didntWork: { id: "", en: "" },
+          insight: { id: "", en: "" },
+          priority: "—",
+        },
+        {
+          task: "T1–T5",
+          participant: { id: "P3 (Siap Diuji)", en: "P3 (Ready)" },
+          worked: { id: "", en: "" },
+          didntWork: { id: "", en: "" },
+          insight: { id: "", en: "" },
+          priority: "—",
+        },
+      ],
+      iterations: [
+        {
+          id: "IT-01",
+          label: { id: "Iterasi Audit Heuristik", en: "Heuristic Audit Iteration" },
+          finding: {
+            id: "Istilah A1 & PTKP tanpa konteks memicu keraguan.",
+            en: "Raw A1 & PTKP terms triggered hesitation.",
+          },
+          change: {
+            id: "Tambahkan tooltip bahasa awam + Bottom Sheet glosarium.",
+            en: "Added plain-language tooltips + Bottom Sheet glossary.",
+          },
+          expectedImpact: {
+            id: "Wajib pajak memahami istilah inti tanpa membuka Google.",
+            en: "Taxpayers grasp core terms without searching externally.",
+          },
+          retestPlan: {
+            id: "Uji T2: cek apakah peserta paham tanpa bertanya.",
+            en: "Re-test T2: check comprehension without facilitator prompts.",
+          },
+        },
+        {
+          id: "IT-02",
+          label: { id: "Iterasi Audit Heuristik", en: "Heuristic Audit Iteration" },
+          finding: {
+            id: "Formulir panjang tanpa indikasi langkah & simpan otomatis.",
+            en: "Long form lacked step progress & auto-save reassurance.",
+          },
+          change: {
+            id: "Pecah menjadi Guided Wizard 5 langkah + indikator Draf Tersimpan.",
+            en: "Split into a 5-step Guided Wizard + Auto-Save Draft indicator.",
+          },
+          expectedImpact: {
+            id: "Menurunkan kecemasan kehilangan data saat sesi terputus.",
+            en: "Lowers fear of losing entries mid-filing.",
+          },
+          retestPlan: {
+            id: "Uji T1–T3: ukur keyakinan melanjutkan esok hari.",
+            en: "Re-test T1–T3: gauge confidence resuming later.",
+          },
+        },
+        {
+          id: "IT-03",
+          label: { id: "Iterasi Audit WCAG AA", en: "WCAG AA Audit Iteration" },
+          finding: {
+            id: "Status Nihil/Kurang Bayar kurang tegas bagi mata lelah.",
+            en: "Nil/Underpaid outcomes lacked strong visual & math clarity.",
+          },
+          change: {
+            id: "Perjelas banner berikon + rumus Bruto → PTKP → PPh 5% = Rp1.860.000 − A1 = Rp0.",
+            en: "Strengthened icon-paired banners + exact 5% tax breakdown to Rp0.",
+          },
+          expectedImpact: {
+            id: "Meningkatkan keterbacaan lintas usia dan kejelasan status.",
+            en: "Improves readability across ages and outcome confidence.",
+          },
+          retestPlan: {
+            id: "Uji T3–T4: cek perbedaan tindakan Nihil vs Kurang Bayar.",
+            en: "Re-test T3–T4: confirm Nil vs. Underpaid next-step clarity.",
+          },
+        },
+        {
+          id: "IT-04",
+          label: { id: "[Contoh Re-test]", en: "[Example Re-test]" },
+          finding: {
+            id: "Ketakutan kehilangan bukti lapor setelah klik kirim.",
+            en: "Fear of losing receipt proof after submitting.",
+          },
+          change: {
+            id: "Layar sukses tenang + kode BPE-2027-481029 siap salin & arsip PDF.",
+            en: "Calm success view + copyable BPE-2027-481029 & PDF archive.",
+          },
+          expectedImpact: {
+            id: "Pengguna yakin pelaporan sudah sah tercatat.",
+            en: "Reassures taxpayers their return is officially recorded.",
+          },
+          retestPlan: {
+            id: "Uji T5: pastikan peserta yakin bukti resmi tersimpan.",
+            en: "Re-test T5: verify receipt retrieval confidence.",
+          },
+        },
+      ],
+      challenges: [
+        {
+          title: {
+            id: "Menyederhanakan Istilah Hukum Tanpa Mengurangi Akurasi Pajak",
+            en: "Simplifying Tax Terms Without Losing Legal Accuracy",
+          },
+          detail: {
+            id: "Formulir pajak wajib akurat secara angka (PKP, tarif progresif 5%, PTKP), tetapi bahasanya sering mengintimidasi pemula. Memisahkan angka resmi dengan teks bantu bahasa awam dan Modal Rumus menjaga keduanya tetap selaras.",
+            en: "Tax filings require exact math (PKP, 5% bracket, PTKP) while official terms intimidate beginners. Pairing exact rows with plain tooltips and an optional Formula Modal preserved both rigor and warmth.",
+          },
+        },
+        {
+          title: {
+            id: "Ketersediaan Aset Foto Editorial Saat Layanan Gambar 503",
+            en: "Maintaining Calm Civic Craft Without Photo Clutter",
+          },
+          detail: {
+            id: "Saat layanan AI image sedang mengalami kapasitas penuh (HTTP 503 / kredit habis), pendekatan tipografi Swiss, ruang putih lega, dan warna civic navy justru membuat antarmuka wizard lebih fokus dan bebas distraksi.",
+            en: "When image generation hit temporary capacity/credit limits, leaning on Swiss typography, calm whitespace, and civic navy kept the tax wizard focused and clutter-free.",
+          },
+        },
+      ],
+      futureImprovements: {
+        id: [
+          "Menjalankan sesi Usability Testing moderasi bersama 3–5 wajib pajak nyata (pemula & senior) untuk mengisi baris P1–P3.",
+          "Menambahkan alur lengkap Formulir 1770 S & 1770 untuk pekerja dengan lebih dari satu pemberi kerja atau penghasilan bebas.",
+          "Menambahkan pratinjau Mode Gelap penuh pada seluruh layar interaktif Web & iOS.",
+        ],
+        en: [
+          "Run moderated Usability Testing with 3–5 real taxpayers (first-time & senior) to populate rows P1–P3.",
+          "Extend the guided wizard pattern to Form 1770 S / 1770 for multi-employer or freelance earners.",
+          "Add full Dark Mode interactive prototype frames across Web & iOS.",
+        ],
+      },
+      keyTakeaways: {
+        id: [
+          "Pada layanan publik, bahasa awam dan rasa aman jauh lebih penting dibanding elemen visual dekoratif.",
+          "Akurasi matematika pajak (Rp96jt → PKP Rp37,2jt → PPh Rp1,86jt − A1 = Rp0) adalah fondasi kepercayaan desain.",
+          "Menyediakan tombol salin kode BPE dan arsip multi-tahun langsung di alur akhir memutus kecemasan pasca-lapor.",
+        ],
+        en: [
+          "In public-service UX, plain language and reassurance matter far more than decorative flourish.",
+          "Accurate tax math (Rp96M → Rp37.2M taxable → Rp1.86M tax − A1 = Rp0) is foundational to user trust.",
+          "Surfacing a copyable BPE code and multi-year archive directly at completion eliminates post-filing anxiety.",
+        ],
+      },
+    },
+  },
+  {
     id: "access-by-kai-reschedule-refund",
     title: "Access by KAI — Ubah Jadwal & Refund",
     categoryLabel: {

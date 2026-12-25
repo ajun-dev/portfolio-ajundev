@@ -58,6 +58,8 @@ export const metadata: Metadata = {
     "Product Designer Indonesia",
     "Design System Figma",
     "Figma Variables",
+    "DJP Online",
+    "Coretax",
     "Access by KAI",
     "Toko Anjani",
   ],
