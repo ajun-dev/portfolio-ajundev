@@ -20,6 +20,7 @@ interface WorkShowcaseCardProps {
   image: string;
   imageAlt: string;
   links: readonly ResolvedWorkLink[];
+  onOpenCaseStudy?: () => void;
 }
 
 function isValidHref(url?: string): url is string {
@@ -35,6 +36,7 @@ export function WorkShowcaseCard({
   image,
   imageAlt,
   links,
+  onOpenCaseStudy,
 }: WorkShowcaseCardProps) {
   const { t } = useLanguage();
   const validLinks = links.filter((link) => isValidHref(link.url));
@@ -72,7 +74,16 @@ export function WorkShowcaseCard({
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border-subtle bg-surface shadow-[0_1px_2px_rgba(17,24,39,0.04)] transition-all duration-300 hover:border-brand-border hover:shadow-[0_12px_30px_-14px_rgba(17,24,39,0.12)] dark:shadow-none dark:hover:shadow-[0_12px_28px_-14px_rgba(0,0,0,0.65)]">
       {/* Dominant Full-Bleed Visual Preview */}
-      {primaryLink ? (
+      {onOpenCaseStudy ? (
+        <button
+          type="button"
+          onClick={onOpenCaseStudy}
+          aria-label={`${t.works.readCaseStudy} — ${title}`}
+          className="block w-full cursor-pointer text-left focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand-text"
+        >
+          {imageFrame}
+        </button>
+      ) : primaryLink ? (
         <a
           href={primaryLink.url}
           target="_blank"
@@ -90,9 +101,19 @@ export function WorkShowcaseCard({
       <div className="flex flex-1 flex-col justify-between gap-4 border-t border-border-subtle bg-surface px-5 py-5 sm:px-6">
         <div className="space-y-2.5">
           <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
-            <h3 className="text-base font-bold tracking-tight text-ink sm:text-lg">
-              {title}
-            </h3>
+            {onOpenCaseStudy ? (
+              <button
+                type="button"
+                onClick={onOpenCaseStudy}
+                className="cursor-pointer text-left text-base font-bold tracking-tight text-ink transition-colors hover:text-brand-text sm:text-lg"
+              >
+                {title}
+              </button>
+            ) : (
+              <h3 className="text-base font-bold tracking-tight text-ink sm:text-lg">
+                {title}
+              </h3>
+            )}
             <p className="font-mono text-xs text-ink-muted">{meta}</p>
           </div>
 

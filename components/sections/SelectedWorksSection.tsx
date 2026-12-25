@@ -4,7 +4,7 @@ import { useState, useMemo } from "react";
 import { ChevronDown, ChevronUp } from "lucide-react";
 import { motion } from "framer-motion";
 import { PROJECTS } from "@/data/projects";
-import type { ProjectCategory } from "@/types/portfolio";
+import type { ProjectCategory, UiUxProject } from "@/types/portfolio";
 import { useLanguage } from "@/lib/i18n/LanguageProvider";
 import type { Locale, TranslationDictionary } from "@/lib/i18n/types";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -12,11 +12,13 @@ import {
   WorkShowcaseCard,
   type ResolvedWorkLink,
 } from "@/components/sections/WorkShowcaseCard";
+import { CaseStudyModal } from "@/components/sections/CaseStudyModal";
 
 const INITIAL_VISIBLE_COUNT = 4;
 
 interface UnifiedWorkItem {
   readonly id: string;
+  readonly project: UiUxProject;
   readonly title: string;
   readonly meta: string;
   readonly disciplineBadge: string;
@@ -34,6 +36,7 @@ function mapUiUxToUnified(
 ): readonly UnifiedWorkItem[] {
   return projects.map((project) => ({
     id: `uiux-${project.id}`,
+    project,
     title: project.title,
     meta: `${project.year} · ${project.categoryLabel[locale]}`,
     disciplineBadge: dict.works.badgeUiUx,
@@ -54,6 +57,9 @@ export function SelectedWorksSection() {
   const [activeCategory, setActiveCategory] =
     useState<ProjectCategory>("semua");
   const [isExpanded, setIsExpanded] = useState(false);
+  const [activeCaseStudy, setActiveCaseStudy] = useState<UiUxProject | null>(
+    null,
+  );
 
   const filterOptions: readonly {
     readonly value: ProjectCategory;
@@ -172,6 +178,11 @@ export function SelectedWorksSection() {
                 image={work.image}
                 imageAlt={work.imageAlt}
                 links={work.links}
+                onOpenCaseStudy={
+                  work.project.caseStudy
+                    ? () => setActiveCaseStudy(work.project)
+                    : undefined
+                }
               />
             </motion.div>
           ))}
@@ -208,6 +219,12 @@ export function SelectedWorksSection() {
           </div>
         ) : null}
       </div>
+
+      {/* Integrated 6-Section Case Study Modal */}
+      <CaseStudyModal
+        project={activeCaseStudy}
+        onClose={() => setActiveCaseStudy(null)}
+      />
     </section>
   );
 }

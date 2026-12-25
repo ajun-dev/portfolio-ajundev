@@ -8,6 +8,74 @@ export interface WorkLink {
   readonly kind?: "prototype" | "figma" | "demo" | "github" | "external";
 }
 
+export interface CaseStudyProblem {
+  readonly id: string;
+  readonly rule: string;
+  readonly title: LocalizedText;
+  readonly description: LocalizedText;
+  readonly userImpact: LocalizedText;
+  readonly businessImpact: LocalizedText;
+}
+
+export interface CaseStudyBeforeAfter {
+  readonly id: string;
+  readonly title: LocalizedText;
+  readonly before: LocalizedText;
+  readonly after: LocalizedText;
+  readonly linkedProblem: string;
+}
+
+export interface CaseStudyUtTask {
+  readonly id: string;
+  readonly scenario: LocalizedText;
+  readonly startPoint: LocalizedText;
+  readonly successCriteria: LocalizedText;
+  readonly followUpQuestion: LocalizedText;
+}
+
+export interface CaseStudyAnalysisRow {
+  readonly task: string;
+  readonly participant: LocalizedText;
+  readonly worked: LocalizedText;
+  readonly didntWork: LocalizedText;
+  readonly insight: LocalizedText;
+  readonly priority: string;
+  readonly isExample?: boolean;
+}
+
+export interface CaseStudyIterationRow {
+  readonly id: string;
+  readonly label: LocalizedText;
+  readonly finding: LocalizedText;
+  readonly change: LocalizedText;
+  readonly expectedImpact: LocalizedText;
+  readonly retestPlan: LocalizedText;
+}
+
+export interface ProjectCaseStudy {
+  readonly disclaimer: LocalizedText;
+  readonly role: LocalizedText;
+  readonly scope: LocalizedText;
+  readonly standards: readonly string[];
+  readonly figjamUrl: string;
+  readonly figjamLabel: LocalizedText;
+  readonly overviewParagraphs: LocalizedStringList;
+  readonly deliverables: LocalizedStringList;
+  readonly problems: readonly CaseStudyProblem[];
+  readonly beforeAfter: readonly CaseStudyBeforeAfter[];
+  readonly testingStatus: LocalizedText;
+  readonly testingNote: LocalizedText;
+  readonly utTasks: readonly CaseStudyUtTask[];
+  readonly analysisRows: readonly CaseStudyAnalysisRow[];
+  readonly iterations: readonly CaseStudyIterationRow[];
+  readonly challenges: readonly {
+    readonly title: LocalizedText;
+    readonly detail: LocalizedText;
+  }[];
+  readonly futureImprovements: LocalizedStringList;
+  readonly keyTakeaways: LocalizedStringList;
+}
+
 export interface UiUxProject {
   readonly id: string;
   readonly title: string;
@@ -18,8 +86,10 @@ export interface UiUxProject {
   readonly highlights: LocalizedStringList;
   readonly image: string;
   readonly imageAlt: LocalizedText;
-  /** Direct links (first link is primary action when clicking cover image) */
+  /** Direct links (shown as action buttons on card; max 3 recommended) */
   readonly links: readonly WorkLink[];
+  /** Optional deep-dive 6-section case study opened via modal */
+  readonly caseStudy?: ProjectCaseStudy;
 }
 
 export interface PersonalPhoto {
