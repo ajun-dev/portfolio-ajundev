@@ -15,8 +15,8 @@ export const PROJECTS: readonly UiUxProject[] = [
     year: "2026",
     filterCategories: ["mobile", "web"],
     summary: {
-      id: "Studi kasus konsep independen (non-afiliasi DJP / Kemenkeu) untuk menyederhanakan pelaporan SPT Tahunan Orang Pribadi (Formulir 1770 SS / Sederhana) menjadi Guided Wizard 5 langkah berbahasa awam, lengkap dengan data pre-populated Bukti Potong A1, transparansi status Nihil / Kurang Bayar, dan arsip BPE.",
-      en: "Independent concept redesign (non-affiliated with DJP / Kemenkeu) simplifying annual individual tax filing (Form 1770 SS) into a plain-language 5-step Guided Wizard with pre-populated A1 slips, transparent Nil / Underpaid summaries, and printable BPE archives.",
+      id: "Studi kasus konsep independen (non-afiliasi DJP / Kemenkeu) untuk menyederhanakan pelaporan SPT Tahunan Orang Pribadi (Formulir 1770 S — Sederhana) menjadi Guided Wizard 5 langkah berbahasa awam, lengkap dengan data pre-populated Bukti Potong A1, transparansi status Nihil / Kurang Bayar, dan arsip BPE.",
+      en: "Independent concept redesign (non-affiliated with DJP / Kemenkeu) simplifying annual individual tax filing (Form 1770 S — Sederhana) into a plain-language 5-step Guided Wizard with pre-populated A1 slips, transparent Nil / Underpaid summaries, and printable BPE archives.",
     },
     highlights: {
       id: [
@@ -88,11 +88,11 @@ export const PROJECTS: readonly UiUxProject[] = [
       },
       overviewParagraphs: {
         id: [
-          "Studi kasus ini berfokus pada satu layanan publik tahunan berfriksi tinggi bagi pekerja di Indonesia: Pelaporan SPT Tahunan Orang Pribadi (Formulir 1770 SS / Sederhana). Tujuannya adalah menurunkan kecemasan salah isi dengan bahasa awam yang tenang, alur bertahap yang jelas, serta transparansi penuh terhadap hasil akhir Nihil, Kurang Bayar, maupun Lebih Bayar.",
+          "Studi kasus ini berfokus pada satu layanan publik tahunan berfriksi tinggi bagi pekerja di Indonesia: Pelaporan SPT Tahunan Orang Pribadi (Formulir 1770 S — Sederhana). Tujuannya adalah menurunkan kecemasan salah isi dengan bahasa awam yang tenang, alur bertahap yang jelas, serta transparansi penuh terhadap hasil akhir Nihil, Kurang Bayar, maupun Lebih Bayar.",
           "Seluruh proses dimulai dari FigJam board (5 masalah audit heuristik & WCAG 2.2 AA, 2 persona: Nadia 24 & Bambang 47, diagram User Flow end-to-end, Sitemap, 5 skenario UT siap diuji, dan Iteration Log), lalu diterjemahkan ke Design System Figma Variables Light/Dark, 36 ikon SVG single-stroke, papan Before vs After, 12 layar Mobile iOS + 2 sheets, serta 6 layar Desktop Web + 1 modal rumus pajak.",
         ],
         en: [
-          "This case study reimagines one high-friction public service flow in Indonesia: annual individual income tax filing (Form 1770 SS). The goal is lowering filing anxiety through calm plain-language guidance, clear step-by-step progress, and transparent Nil / Underpaid / Overpaid outcomes.",
+          "This case study reimagines one high-friction public service flow in Indonesia: annual individual income tax filing (Form 1770 S — Sederhana). The goal is lowering filing anxiety through calm plain-language guidance, clear step-by-step progress, and transparent Nil / Underpaid / Overpaid outcomes.",
           "Work progressed from a dedicated FigJam board (5 heuristic & WCAG 2.2 AA issues, 2 personas: Nadia 24 & Bambang 47, end-to-end User Flow diagram, Sitemap, 5 ready-to-run UT tasks, and Iteration Log) into a Figma Design System with Light/Dark variables, 36 single-stroke SVG icons, a Before vs After board, 12 iOS screens + 2 sheets, and 6 Desktop Web screens + 1 formula modal.",
         ],
       },
@@ -511,24 +511,24 @@ export const PROJECTS: readonly UiUxProject[] = [
         },
         {
           title: {
-            id: "Ketersediaan Aset Foto Editorial Saat Layanan Gambar 503",
-            en: "Maintaining Calm Civic Craft Without Photo Clutter",
+            id: "Menjaga Fokus Layanan Publik Tanpa Distraksi Foto",
+            en: "Keeping Public-Service Forms Calm and Distraction-Free",
           },
           detail: {
-            id: "Saat layanan AI image sedang mengalami kapasitas penuh (HTTP 503 / kredit habis), pendekatan tipografi Swiss, ruang putih lega, dan warna civic navy justru membuat antarmuka wizard lebih fokus dan bebas distraksi.",
-            en: "When image generation hit temporary capacity/credit limits, leaning on Swiss typography, calm whitespace, and civic navy kept the tax wizard focused and clutter-free.",
+            id: "Pelaporan pajak menuntut konsentrasi pada angka dan aturan resmi. Pendekatan tipografi Swiss, ruang putih lega, dan palet civic navy dipilih sengaja agar pengguna fokus pada setiap langkah dan terhindar dari beban kognitif berlebih.",
+            en: "Tax filing demands focus on exact numbers and official rules. Swiss typography, generous whitespace, and a calm civic navy palette were chosen intentionally to keep cognitive load low across every wizard step.",
           },
         },
       ],
       futureImprovements: {
         id: [
           "Menjalankan sesi Usability Testing moderasi bersama 3–5 wajib pajak nyata (pemula & senior) untuk mengisi baris P1–P3.",
-          "Menambahkan alur lengkap Formulir 1770 S & 1770 untuk pekerja dengan lebih dari satu pemberi kerja atau penghasilan bebas.",
+          "Menambahkan alur lengkap Formulir 1770 SS (bruto ≤ Rp60jt) & 1770 bagi pekerja dengan penghasilan rendah maupun lebih dari satu pemberi kerja.",
           "Menambahkan pratinjau Mode Gelap penuh pada seluruh layar interaktif Web & iOS.",
         ],
         en: [
           "Run moderated Usability Testing with 3–5 real taxpayers (first-time & senior) to populate rows P1–P3.",
-          "Extend the guided wizard pattern to Form 1770 S / 1770 for multi-employer or freelance earners.",
+          "Extend the guided wizard pattern to Form 1770 SS (gross ≤ Rp60M) and Form 1770 for multi-employer or freelance earners.",
           "Add full Dark Mode interactive prototype frames across Web & iOS.",
         ],
       },
