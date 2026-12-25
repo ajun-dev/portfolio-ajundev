@@ -19,6 +19,7 @@ interface WorkShowcaseCardProps {
   highlights?: readonly string[];
   image: string;
   imageAlt: string;
+  imageAspect?: "4/3" | "16/9";
   links: readonly ResolvedWorkLink[];
   onOpenCaseStudy?: () => void;
 }
@@ -35,6 +36,7 @@ export function WorkShowcaseCard({
   highlights = [],
   image,
   imageAlt,
+  imageAspect = "4/3",
   links,
   onOpenCaseStudy,
 }: WorkShowcaseCardProps) {
@@ -42,9 +44,10 @@ export function WorkShowcaseCard({
   const validLinks = links.filter((link) => isValidHref(link.url));
   const primaryLink = validLinks[0];
   const isSvg = image.toLowerCase().endsWith(".svg");
+  const aspectClass = imageAspect === "16/9" ? "aspect-video" : "aspect-[4/3]";
 
   const imageFrame = (
-    <div className="relative aspect-[4/3] w-full overflow-hidden bg-surface-subtle">
+    <div className={`relative ${aspectClass} w-full overflow-hidden bg-surface-subtle`}>
       <Image
         src={image}
         alt={imageAlt}

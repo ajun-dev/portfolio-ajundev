@@ -573,13 +573,22 @@ export const PROJECTS: readonly UiUxProject[] = [
       id: "Pratinjau antarmuka UI/UX Mobile Store dan Admin Web Dashboard Toko Anjani",
       en: "Preview of Toko Anjani customer mobile store and web admin dashboard UI/UX",
     },
+    imageAspect: "16/9",
     links: [
       {
         label: {
-          id: "Prototype",
-          en: "Interactive Prototype",
+          id: "Prototype Store",
+          en: "Store Prototype",
         },
-        url: "https://www.figma.com/proto/tF1hV1nuS6wgjw0eTctiyd/Project-Toko-Anjani?node-id=8-14&p=f&t=tDYbxWe0OeAPaAZP-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4%3A3",
+        url: "https://www.figma.com/proto/tF1hV1nuS6wgjw0eTctiyd/Project-Toko-Anjani?node-id=4-3&starting-point-node-id=4%3A3&page-id=0%3A1&scaling=scale-down&content-scaling=fixed",
+        kind: "prototype",
+      },
+      {
+        label: {
+          id: "Prototype Admin",
+          en: "Admin Prototype",
+        },
+        url: "https://www.figma.com/proto/tF1hV1nuS6wgjw0eTctiyd/Project-Toko-Anjani?node-id=4046-559&starting-point-node-id=4046%3A559&page-id=4046%3A515&scaling=min-zoom&content-scaling=fixed",
         kind: "prototype",
       },
       {
@@ -587,9 +596,451 @@ export const PROJECTS: readonly UiUxProject[] = [
           id: "File Figma",
           en: "Figma File",
         },
-        url: "https://www.figma.com/design/tF1hV1nuS6wgjw0eTctiyd/Project-Toko-Anjani?node-id=0-1&t=ZFyyRiKhKy9QjXtY-1",
+        url: "https://www.figma.com/design/tF1hV1nuS6wgjw0eTctiyd/Project-Toko-Anjani?node-id=0-1",
         kind: "figma",
       },
     ],
+    caseStudy: {
+      disclaimer: {
+        id: "Seluruh inventaris layar, alur pengguna, dan perbaikan aksesibilitas bersumber langsung dari file desain Project Toko Anjani (Store, Admin, dan Wireframe). Pengujian pengguna nyata berstatus Siap Diuji — tanpa data partisipan atau metrik rekaan.",
+        en: "All screen inventories, user flows, and accessibility remediations are sourced directly from the Project Toko Anjani Figma file (Store, Admin, and Wireframe). Moderated user testing is labeled Ready to Test — no fabricated participant data or metrics.",
+      },
+      role: {
+        id: "UI/UX Designer & Design-Ops QA",
+        en: "UI/UX Designer & Design-Ops QA",
+      },
+      scope: {
+        id: "Mobile Store (412×917) & Web Admin (1440×1024)",
+        en: "Mobile Store (412×917) & Web Admin (1440×1024)",
+      },
+      standards: [
+        "10 Usability Heuristics",
+        "WCAG 2.2 AA",
+        "Design System Tokens",
+      ],
+      figjamUrl: "https://www.figma.com/board/K2aMSfgJs3Z0mHoHRCzoHo",
+      figjamLabel: {
+        id: "Buka FigJam Board (Riset, Flow & UT Plan)",
+        en: "Open FigJam Board (Research, Flow & UT Plan)",
+      },
+      overviewParagraphs: {
+        id: [
+          "Toko Anjani dirancang sebagai ekosistem belanja toko kelontong dua sisi: aplikasi Mobile pelanggan (Store) untuk mencari sembako harian, memanfaatkan voucher, dan membayar via COD/transfer/QRIS, serta dashboard Web pengelola (Admin) untuk memantau ringkasan penjualan, mengelola stok produk, memperbarui status pesanan, mengelola pengguna, dan mengunduh laporan.",
+          "Melalui audit QA & aksesibilitas independen, proyek ini diperkuat dari sisi kontras WCAG 2.2 AA, keterbacaan ukuran teks mobile, konsistensi data & grafik linear pada dashboard admin, penambahan Flow Admin interaktif, serta dokumentasi riset dan skenario UT di FigJam.",
+        ],
+        en: [
+          "Toko Anjani is designed as a two-sided neighborhood grocery ecosystem: a customer Mobile Store app for daily essentials, vouchers, and COD/transfer/QRIS payments, plus an Admin Web dashboard to monitor sales KPIs, manage product inventory, update order statuses, manage users, and export reports.",
+          "Following an independent QA & accessibility audit, the project was strengthened with WCAG 2.2 AA contrast fixes, mobile text legibility upgrades, linear chart axes & math accuracy, an active Admin prototype flow, and a companion FigJam research and UT board.",
+        ],
+      },
+      deliverables: {
+        id: [
+          "Companion FigJam Board (7 bagian: Masalah nyata, Persona, 2 User Flow Diagram, Sitemap, UT Kit & Iteration Log)",
+          "Halaman Store Mobile (412×917) — Flow 1 interaktif (Splash, Login, HOME, Kategori, Detail, Keranjang, Metode Bayar, QRIS, Riwayat, Profil)",
+          "Halaman Admin Web (1440×1024) — Flow Admin interaktif (Login, Dashboard, Produk CRUD, Pesanan, Pengguna, Laporan, Bantuan & Pengaturan)",
+          "Halaman Wireframe — 27 layar lo-fi (19 Mobile + 8 Web)",
+          "24 Local Variables & 6 Text Styles Montserrat",
+        ],
+        en: [
+          "Companion FigJam Board (7 sections: Real audit findings, Personas, 2 User Flow Diagrams, Sitemap, UT Kit & Iteration Log)",
+          "Mobile Store (412×917) — Interactive Flow 1 (Splash, Login, HOME, Category, Detail, Cart, Payment Methods, QRIS, Order History, Profile)",
+          "Admin Web (1440×1024) — Interactive Flow Admin (Login, Dashboard, Product CRUD, Orders, Users, Reports, Help & Settings)",
+          "Wireframe page — 27 lo-fi screens (19 Mobile + 8 Web)",
+          "24 Local Variables & 6 Montserrat Text Styles",
+        ],
+      },
+      problems: [
+        {
+          id: "TA-01",
+          rule: "WCAG 2.2 AA 1.4.3 Contrast",
+          title: {
+            id: "Kontras Accent Color #F2B50B Terlalu Rendah",
+            en: "Low Contrast on #F2B50B Accent Elements",
+          },
+          description: {
+            id: "Teks putih di atas tombol kuning #F2B50B dan angka kuning di atas putih hanya memiliki kontras ~1.84:1.",
+            en: "White text on #F2B50B yellow buttons and yellow text on white surfaces measured ~1.84:1 contrast.",
+          },
+          userImpact: {
+            id: "Teks tombol dan KPI sulit dibaca terutama di luar ruangan.",
+            en: "Button labels and KPI figures are hard to read, especially outdoors.",
+          },
+          businessImpact: {
+            id: "Risiko salah ketuk tombol aksi utama dan kesan kurang profesional.",
+            en: "Risk of hesitation on primary CTAs and lower perceived craft.",
+          },
+        },
+        {
+          id: "TA-02",
+          rule: "WCAG 2.2 AA 1.4.1 & 1.4.3",
+          title: {
+            id: "Kontras Status Badge Admin & Placeholder Dropdown",
+            en: "Low-Contrast Admin Badges & Placeholder Copy",
+          },
+          description: {
+            id: "Keempat status pesanan/akun belum memenuhi rasio ≥ 4.5:1 dan Profile Dropdown masih memuat teks placeholder 'List item'.",
+            en: "All four order/account status badges fell under 4.5:1 contrast and Profile Dropdown still displayed 'List item'.",
+          },
+          userImpact: {
+            id: "Admin sulit membedakan status pesanan secara cepat dan bingung pada menu akun.",
+            en: "Admins struggle to scan order states quickly and encounter unfinished menu labels.",
+          },
+          businessImpact: {
+            id: "Potensi keterlambatan pemrosesan pesanan pelanggan.",
+            en: "Potential slowdowns in fulfilling customer orders.",
+          },
+        },
+        {
+          id: "TA-03",
+          rule: "Testability & H5 Error Prevention",
+          title: {
+            id: "Dead Links & Tidak Ada Flow Starting Point Admin",
+            en: "Dead Prototype Links & Missing Admin Flow",
+          },
+          description: {
+            id: "Ditemukan 19+ reaksi tanpa tujuan valid (moodboard & tombol Edit Produk belum terhubung) dan halaman Admin belum punya flow starting point.",
+            en: "19+ reactions lacked valid destinations (moodboards and Edit Product buttons unlinked) and Admin had no flow start.",
+          },
+          userImpact: {
+            id: "Alur admin tidak dapat diuji end-to-end dalam mode prototipe.",
+            en: "Admin workflows could not be walked through end-to-end in prototype mode.",
+          },
+          businessImpact: {
+            id: "Menghambat validasi fitur sebelum masuk tahap pengembangan.",
+            en: "Blocks realistic validation prior to engineering handoff.",
+          },
+        },
+        {
+          id: "TA-04",
+          rule: "Mobile Legibility & WCAG 2.5.8",
+          title: {
+            id: "Teks < 11px & Target Sentuh Kecil di Store",
+            en: "Sub-11px Text & Small Touch Targets in Store",
+          },
+          description: {
+            id: "Terdapat 520+ node teks < 11px di Store (termasuk judul produk 7px di HOME) serta tombol aksi Salin setinggi 31px.",
+            en: "520+ text nodes in Store were under 11px (including 7px product titles) and the Copy button measured 31px tall.",
+          },
+          userImpact: {
+            id: "Sulit membaca nama produk dan rawan salah tekan dengan satu tangan.",
+            en: "Hard to read product names and prone to mis-taps during one-handed use.",
+          },
+          businessImpact: {
+            id: "Friksi pada alur penemuan produk dan pembayaran QRIS.",
+            en: "Friction during product discovery and QRIS checkout.",
+          },
+        },
+      ],
+      beforeAfter: [
+        {
+          id: "TBA1",
+          linkedProblem: "TA-01 & TA-02",
+          title: {
+            id: "Kontras #F2B50B, Badge Admin & Placeholder",
+            en: "#F2B50B Contrast, Admin Badges & Menu Copy",
+          },
+          before: {
+            id: "Teks putih di #F2B50B (1.84:1), 4 status badge pucat, dan 'List item' di Profile Dropdown.",
+            en: "White text on #F2B50B (1.84:1), pale status badges, and 'List item' placeholder copy.",
+          },
+          after: {
+            id: "Teks #2F2F2C di #F2B50B (7.28:1 AAA), amber gelap #9A5B00 di putih (5.43:1 AA), 4 badge AA + dot indikator, dan 'Keluar' nyata.",
+            en: "#2F2F2C ink on #F2B50B (7.28:1 AAA), #9A5B00 on white (5.43:1 AA), 4 AA badges with status dots, and clean 'Keluar' label.",
+          },
+        },
+        {
+          id: "TBA2",
+          linkedProblem: "TA-03 & TA-06",
+          title: {
+            id: "Akurasi Data, Sumbu-Y Grafik & Flow Admin",
+            en: "Data Accuracy, Linear Chart Axes & Flow Admin",
+          },
+          before: {
+            id: "'RpRp42.500', matematika Indomie Rp1.001.000, sumbu grafik tidak linear, dan 0 flow starting point Admin.",
+            en: "'RpRp42.500' typo, Indomie math Rp1,001,000, non-linear chart axis, and 0 Admin flow starts.",
+          },
+          after: {
+            id: "Rp42.500, Indomie 324 × Rp3.500 = Rp1.134.000, KPI Produk Terjual 1.284, sumbu linear 0–12jt, dan Flow Admin aktif + 5 tombol Edit Produk terhubung.",
+            en: "Rp42,500, Indomie 324 × Rp3,500 = Rp1,134,000, 1,284 total sold KPI, linear 0–12M axis, active Flow Admin + 5 Edit Product links.",
+          },
+        },
+        {
+          id: "TBA3",
+          linkedProblem: "TA-04 & TA-05",
+          title: {
+            id: "Keterbacaan Mobile & Perbaikan Clipping",
+            en: "Mobile Legibility & Address Form Clipping",
+          },
+          before: {
+            id: "524 teks < 11px di Store, tombol Salin 31px, dan 'Simpan Sebagai *' terpotong di Ubah/Tambah Alamat.",
+            en: "524 sub-11px texts in Store, 31px Copy button, and clipped 'Simpan Sebagai *' field in Address forms.",
+          },
+          after: {
+            id: "0 teks < 11px di Store, judul kartu produk rapi tanpa tumpang tindih, Salin 44px, dan scroll vertikal aktif pada form Alamat.",
+            en: "0 sub-11px texts in Store, clean concise product card titles, 44px Copy target, and vertical scrolling enabled on Address forms.",
+          },
+        },
+      ],
+      testingStatus: {
+        id: "Siap Diuji",
+        en: "Ready to Test",
+      },
+      testingNote: {
+        id: "5 skenario tugas UT (T1–T3 Store, T4–T5 Admin) telah disiapkan di FigJam bersama tabel analisis template kosong (P1–P3) dan 2 baris [Contoh]. Belum ada klaim skor partisipan nyata.",
+        en: "5 UT task scenarios (T1–T3 Store, T4–T5 Admin) are prepared in FigJam with blank P1–P3 analysis rows and 2 [Example] rows. No fabricated participant scores are reported.",
+      },
+      utTasks: [
+        {
+          id: "T1",
+          scenario: {
+            id: "[Store] Cari sembako harian di kategori lalu tambahkan ke keranjang belanja.",
+            en: "[Store] Browse daily groceries by category and add an item to the cart.",
+          },
+          startPoint: { id: "HOME (13:42)", en: "HOME (13:42)" },
+          successCriteria: {
+            id: "Menemukan produk, membuka detail, lalu berhasil menambahkan ke keranjang.",
+            en: "Finds product, opens detail, and adds it to the cart.",
+          },
+          followUpQuestion: {
+            id: "Seberapa cepat produk harian ditemukan?",
+            en: "How quickly did you find daily essentials?",
+          },
+        },
+        {
+          id: "T2",
+          scenario: {
+            id: "[Store] Terapkan voucher, isi catatan pengiriman, dan selesaikan bayar QRIS.",
+            en: "[Store] Apply a voucher, add delivery notes, and complete QRIS payment.",
+          },
+          startPoint: { id: "KERANJANG (79:14424)", en: "Cart (79:14424)" },
+          successCriteria: {
+            id: "Memilih QRIS, menyalin kode bila perlu, hingga pop-up order berhasil.",
+            en: "Selects QRIS, copies code if needed, and reaches order confirmation.",
+          },
+          followUpQuestion: {
+            id: "Apakah tombol aksi (termasuk Salin) mudah ditekan?",
+            en: "Were action buttons (including Copy) easy to tap?",
+          },
+        },
+        {
+          id: "T3",
+          scenario: {
+            id: "[Store] Cek status pesanan terbaru dan temukan Daftar Alamat di Profil.",
+            en: "[Store] Check recent order status and locate Saved Addresses under Profile.",
+          },
+          startPoint: { id: "RIWAYAT PESANAN (85:642)", en: "Order History (85:642)" },
+          successCriteria: {
+            id: "Memahami tab Dikemas/Dikirim/Selesai & menemukan menu Daftar Alamat.",
+            en: "Understands status tabs and locates Saved Addresses.",
+          },
+          followUpQuestion: {
+            id: "Informasi status apa yang paling Anda cari?",
+            en: "What status detail matters most to you?",
+          },
+        },
+        {
+          id: "T4",
+          scenario: {
+            id: "[Admin] Tambahkan produk baru lengkap dengan stok, harga beli/jual, dan simpan.",
+            en: "[Admin] Add a new product with stock and buy/sell prices, then save.",
+          },
+          startPoint: { id: "Dashboard (4046:595)", en: "Dashboard (4046:595)" },
+          successCriteria: {
+            id: "Membuka Produk → Tambah Produk, mengisi field wajib, dan melihat konfirmasi.",
+            en: "Opens Product → Add Product, fills required fields, sees confirmation.",
+          },
+          followUpQuestion: {
+            id: "Apakah alur tambah & simpan produk terasa jelas?",
+            en: "Was the add-and-save product flow clear?",
+          },
+        },
+        {
+          id: "T5",
+          scenario: {
+            id: "[Admin] Periksa rincian pesanan, ubah status, lalu unduh Laporan Penjualan.",
+            en: "[Admin] Review an order detail, update its status, and export the Sales Report.",
+          },
+          startPoint: { id: "Pesanan (4046:1238)", en: "Orders (4046:1238)" },
+          successCriteria: {
+            id: "Membuka Rincian Pesanan, memperbarui status, lalu mengunduh laporan.",
+            en: "Opens order detail, updates status, and triggers report export.",
+          },
+          followUpQuestion: {
+            id: "Ada label header atau menu yang membingungkan?",
+            en: "Were any header actions or labels confusing?",
+          },
+        },
+      ],
+      analysisRows: [
+        {
+          task: "T2",
+          participant: { id: "[Contoh] Sampel A", en: "[Example] Sample A" },
+          worked: {
+            id: "[Contoh] Lancar memilih metode bayar QRIS.",
+            en: "[Example] Easily selected QRIS payment method.",
+          },
+          didntWork: {
+            id: "[Contoh] Kesulitan mengetuk tombol Salin (sebelumnya 31px) dengan satu tangan.",
+            en: "[Example] Struggled tapping the Copy button (previously 31px) one-handed.",
+          },
+          insight: {
+            id: "[Contoh] Naikkan area sentuh tombol Salin minimal 44pt & beri toast feedback.",
+            en: "[Example] Expand Copy button target to 44pt+ with toast feedback.",
+          },
+          priority: "P1",
+          isExample: true,
+        },
+        {
+          task: "T5",
+          participant: { id: "[Contoh] Sampel B", en: "[Example] Sample B" },
+          worked: {
+            id: "[Contoh] Cepat menemukan menu Laporan Penjualan & tombol ekspor.",
+            en: "[Example] Quickly located Sales Report and export controls.",
+          },
+          didntWork: {
+            id: "[Contoh] Heran melihat tombol Tambah Produk & 'List item' di dropdown.",
+            en: "[Example] Puzzled by Add Product CTA and 'List item' in profile menu.",
+          },
+          insight: {
+            id: "[Contoh] Bersihkan label menu & jadikan tombol Tambah Produk kontekstual.",
+            en: "[Example] Clean menu labels and keep Add Product contextual.",
+          },
+          priority: "P0",
+          isExample: true,
+        },
+        {
+          task: "T1–T3",
+          participant: { id: "P1 (Siap Diuji)", en: "P1 (Ready)" },
+          worked: { id: "", en: "" },
+          didntWork: { id: "", en: "" },
+          insight: { id: "", en: "" },
+          priority: "—",
+        },
+        {
+          task: "T1–T3",
+          participant: { id: "P2 (Siap Diuji)", en: "P2 (Ready)" },
+          worked: { id: "", en: "" },
+          didntWork: { id: "", en: "" },
+          insight: { id: "", en: "" },
+          priority: "—",
+        },
+        {
+          task: "T4–T5",
+          participant: { id: "P3 (Siap Diuji)", en: "P3 (Ready)" },
+          worked: { id: "", en: "" },
+          didntWork: { id: "", en: "" },
+          insight: { id: "", en: "" },
+          priority: "—",
+        },
+      ],
+      iterations: [
+        {
+          id: "TA-01",
+          label: { id: "Selesai · Audit WCAG AA", en: "Done · WCAG AA Audit" },
+          finding: {
+            id: "Teks putih di tombol #F2B50B (1.84:1) dan 4/4 badge Admin di bawah kontras AA.",
+            en: "White text on #F2B50B (1.84:1) and 4/4 Admin badges below AA contrast.",
+          },
+          change: {
+            id: "Ubah teks di #F2B50B ke #2F2F2C (7.28:1), amber di putih ke #9A5B00 (5.43:1), dan terapkan 4 badge AA + dot.",
+            en: "Switched text on #F2B50B to #2F2F2C (7.28:1), amber on white to #9A5B00 (5.43:1), and updated 4 AA badges with dots.",
+          },
+          expectedImpact: {
+            id: "Kontras tombol, KPI, dan status jauh lebih nyaman dibaca.",
+            en: "Significantly more legible CTAs, KPIs, and order states.",
+          },
+          retestPlan: {
+            id: "Verifikasi lewat audit kontras & uji keterbacaan T2/T5.",
+            en: "Verify via contrast audit and T2/T5 readability checks.",
+          },
+        },
+        {
+          id: "TA-02",
+          label: { id: "Selesai · Data & Prototype", en: "Done · Data & Prototype" },
+          finding: {
+            id: "Typo RpRp42.500, matematika Indomie Rp1.001.000, sumbu grafik tidak linear, dan 0 flow Admin.",
+            en: "RpRp42.500 typo, Indomie Rp1,001,000 math, non-linear axis, and 0 Admin flow starts.",
+          },
+          change: {
+            id: "Koreksi ke Rp42.500, Rp1.134.000, KPI 1.284, sumbu linear 0–12jt, serta aktifkan Flow Admin (4046:559) & 5 link Edit Produk.",
+            en: "Corrected to Rp42,500, Rp1,134,000, 1,284 KPI, linear 0–12M axis, active Flow Admin (4046:559), and 5 Edit Product links.",
+          },
+          expectedImpact: {
+            id: "Seluruh alur pelanggan & admin siap diuji langsung di Figma.",
+            en: "Both Store and Admin flows are ready for end-to-end prototype testing.",
+          },
+          retestPlan: {
+            id: "Jalankan T4 & T5 di mode Present Figma.",
+            en: "Run T4 & T5 directly inside Figma Present mode.",
+          },
+        },
+        {
+          id: "TA-03",
+          label: { id: "Selesai · Mobile Polish", en: "Done · Mobile Polish" },
+          finding: {
+            id: "524 teks Store < 11px, tombol Salin 31px, dan label 'Simpan Sebagai *' terpotong.",
+            en: "524 Store texts < 11px, 31px Copy button, and clipped 'Simpan Sebagai *' field.",
+          },
+          change: {
+            id: "Naikkan seluruh teks Store ke ≥ 11px, rapikan judul kartu HOME, perbesar Salin ke 44px, dan aktifkan scroll vertikal.",
+            en: "Raised all Store text to ≥ 11px, shortened HOME card titles, expanded Copy to 44px, and enabled vertical scrolling.",
+          },
+          expectedImpact: {
+            id: "Pengalaman satu tangan lebih nyaman dan bebas clipping.",
+            en: "Better one-handed comfort and zero clipped form fields.",
+          },
+          retestPlan: {
+            id: "Uji T1–T3 di layar ponsel nyata.",
+            en: "Test T1–T3 on a physical mobile screen.",
+          },
+        },
+      ],
+      challenges: [
+        {
+          title: {
+            id: "Meningkatkan Ukuran Teks Tanpa Merusak Grid Kartu Produk",
+            en: "Raising Mobile Text Size Without Breaking Product Cards",
+          },
+          detail: {
+            id: "Menaikkan 520+ teks Store ke minimal 11–12px sempat menyebabkan judul panjang bertabrakan dengan harga. Merapikan judul produk ringkas dan mengatur ulang posisi vertikal menjaga grid tetap rapi dan terbaca.",
+            en: "Raising 520+ Store texts to 11–12px initially pushed long titles onto prices. Tightening titles and adjusting vertical spacing restored clean scannability.",
+          },
+        },
+        {
+          title: {
+            id: "Mempertahankan Identitas Kuning Cerah Tetap WCAG AA",
+            en: "Keeping Bright Yellow Brand Identity WCAG AA Compliant",
+          },
+          detail: {
+            id: "Kuning #F2B50B adalah warna aksen khas Toko Anjani tetapi gagal saat dipasangkan teks putih. Memakai teks charcoal #2F2F2C di atas kuning dan amber gelap #9A5B00 di atas putih menjaga identitas sekaligus lulus AA/AAA.",
+            en: "Yellow #F2B50B defines Toko Anjani's warmth but fails with white text. Pairing #2F2F2C ink on yellow and dark amber #9A5B00 on white kept brand recognition while passing AA/AAA.",
+          },
+        },
+      ],
+      futureImprovements: {
+        id: [
+          "Menjalankan UT moderasi nyata (T1–T5) bersama pelanggan toko dan admin untuk mengisi baris P1–P3.",
+          "Menambahkan dialog konfirmasi pencegahan sebelum hapus produk/pengguna di Admin.",
+          "Menghubungkan seluruh komponen lama ke koleksi Local Variables baru untuk dukungan Dark Mode.",
+        ],
+        en: [
+          "Run moderated UT sessions (T1–T5) with real shoppers and store admins to populate P1–P3.",
+          "Add explicit confirmation dialogs before deleting products/users in Admin.",
+          "Bind remaining legacy components to the new Local Variables collection for Dark Mode support.",
+        ],
+      },
+      keyTakeaways: {
+        id: [
+          "Audit kontras & ukuran teks nyata di tahap akhir langsung mengangkat kualitas UX tanpa mengubah struktur fitur inti.",
+          "Memisahkan prototipe Flow Store dan Flow Admin memudahkan pengujian moderasi sesuai peran pengguna.",
+          "Integritas data tabel & grafik admin (Rp, perkalian, sumbu linear) krusial bagi kepercayaan pemilik bisnis.",
+        ],
+        en: [
+          "Late-stage contrast and legibility audits dramatically lift UX quality without altering core features.",
+          "Splitting Store and Admin prototype flows makes role-based moderated testing effortless.",
+          "Accurate numbers and linear chart axes directly protect business-owner trust.",
+        ],
+      },
+    },
   },
 ];

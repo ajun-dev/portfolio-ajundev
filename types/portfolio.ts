@@ -86,6 +86,7 @@ export interface UiUxProject {
   readonly highlights: LocalizedStringList;
   readonly image: string;
   readonly imageAlt: LocalizedText;
+  readonly imageAspect?: "4/3" | "16/9";
   /** Direct links (shown as action buttons on card; max 3 recommended) */
   readonly links: readonly WorkLink[];
   /** Optional deep-dive 6-section case study opened via modal */

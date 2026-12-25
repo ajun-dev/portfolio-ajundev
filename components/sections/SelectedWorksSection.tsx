@@ -177,6 +177,7 @@ export function SelectedWorksSection() {
                 highlights={work.highlights}
                 image={work.image}
                 imageAlt={work.imageAlt}
+                imageAspect={work.project.imageAspect}
                 links={work.links}
                 onOpenCaseStudy={
                   work.project.caseStudy
