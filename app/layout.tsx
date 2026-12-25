@@ -58,6 +58,7 @@ export const metadata: Metadata = {
     "Product Designer Indonesia",
     "Design System Figma",
     "Figma Variables",
+    "Access by KAI",
     "Toko Anjani",
   ],
   robots: {

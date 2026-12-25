@@ -44,7 +44,7 @@ export function WorkShowcaseCard({
   const isSvg = image.toLowerCase().endsWith(".svg");
 
   const imageFrame = (
-    <div className="relative aspect-video w-full overflow-hidden bg-surface-subtle">
+    <div className="relative aspect-[4/3] w-full overflow-hidden bg-surface-subtle">
       <Image
         src={image}
         alt={imageAlt}

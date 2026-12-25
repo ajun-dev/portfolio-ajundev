@@ -2,7 +2,7 @@
   "name": "portofolio-arjuna",
   "version": "1.0.0",
   "private": true,
-  "description": "Website portofolio UI/UX Designer & Frontend Developer — Arjuna Dwi Wijaksono (AjunDev)",
+  "description": "Website portofolio UI/UX Designer - Arjuna Dwi Wijaksono (AjunDev)",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

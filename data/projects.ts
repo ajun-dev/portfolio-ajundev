@@ -426,60 +426,80 @@ export const PROJECTS: readonly UiUxProject[] = [
           id: "IT-01",
           label: { id: "Iterasi Audit Heuristik", en: "Heuristic Audit Iteration" },
           finding: {
-            id: "Aturan ubah jadwal 25% & batas waktu tidak tampak di layar awal detail tiket.",
-            en: "25% reschedule fee & cut-off deadline were missing from initial ticket detail view.",
+            id: "Aturan ubah jadwal 25% & cut-off tidak tampak di layar awal tiket.",
+            en: "25% reschedule fee & cut-off rule were not visible on the initial ticket screen.",
           },
           change: {
             id: "Menambahkan DeadlineNoticeBanner kontras tinggi tepat di atas CTA Ubah Jadwal & Batalkan.",
             en: "Added high-contrast DeadlineNoticeBanner directly above Reschedule & Cancel CTAs.",
           },
           expectedImpact: {
-            id: "Penumpang paham kelayakan tiket sebelum masuk form.",
-            en: "Travelers know eligibility before entering the flow.",
+            id: "Pengguna tahu kelayakan tiket sebelum masuk form.",
+            en: "Users know ticket eligibility before entering the form.",
           },
           retestPlan: {
-            id: "Uji T1: amati waktu menemukan aturan tanpa bantuan.",
-            en: "Re-test T1: observe time to locate rules unassisted.",
+            id: "Uji T1: ukur waktu menemukan aturan tanpa bantuan.",
+            en: "Re-test T1: measure time to locate rules unassisted.",
           },
         },
         {
           id: "IT-02",
           label: { id: "Iterasi Audit Heuristik", en: "Heuristic Audit Iteration" },
           finding: {
-            id: "Rumus selisih harga reschedule rawan disalahartikan sebagai harga penuh tiket baru.",
-            en: "Reschedule fee difference math risks being misread as the full new fare.",
+            id: "Rumus selisih harga reschedule kurang terbaca cepat.",
+            en: "Reschedule price-difference math was hard to scan quickly.",
           },
           change: {
-            id: "Menyusun tabel berbaris (Awal, Nilai Saldo, Biaya 25%, Harga Baru, Total Selisih Bayar).",
-            en: "Built itemized row breakdown (Original, Credit, 25% Fee, New Fare, Total Due Now).",
+            id: "Mengubah ringkasan biaya menjadi tabel perbandingan berbaris (Tiket Awal, Biaya 25%, Jadwal Baru, Total Selisih).",
+            en: "Changed the fee summary into an itemized row table (Original Fare, 25% Fee, New Fare, Total Difference).",
           },
           expectedImpact: {
-            id: "Menurunkan keraguan & kesalahan membaca nominal bayar.",
-            en: "Lower checkout hesitation and fare misreading.",
+            id: "Menurunkan keraguan & salah paham nominal bayar.",
+            en: "Lowers hesitation and misunderstanding of amount due.",
           },
           retestPlan: {
-            id: "Uji T4: minta responden menyebutkan jumlah akhir yang dibayar.",
-            en: "Re-test T4: ask participants to state final amount due.",
+            id: "Uji T4: minta partisipan menyebutkan jumlah akhir yang dibayar.",
+            en: "Re-test T4: ask participants to state the final amount due.",
           },
         },
         {
           id: "IT-03",
-          label: { id: "[Contoh Re-test] WCAG 2.2 AA", en: "[Example Re-test] WCAG 2.2 AA" },
+          label: { id: "Iterasi Audit WCAG 2.2 AA", en: "WCAG 2.2 AA Audit Iteration" },
           finding: {
-            id: "Status kursi hanya mengandalkan warna dan area sentuh terlalu rapat.",
+            id: "Status kursi hanya berbeda warna & ukuran tap sempit.",
             en: "Seat status relied solely on color with cramped tap targets.",
           },
           change: {
-            id: "Menaikkan ukuran kursi ke 44×44pt dengan kombinasi warna + ketebalan border + kode/ikon (× / A).",
-            en: "Raised seat cells to 44×44pt combining color + border weight + code/symbol (× / A).",
+            id: "Menaikkan ukuran kursi ke 44×44pt dengan kombinasi warna + label kode + ikon status (X / Check).",
+            en: "Raised seat cells to 44×44pt combining color + code label + status symbol (X / A).",
           },
           expectedImpact: {
             id: "Lebih ramah pengguna low-vision & navigasi satu tangan.",
-            en: "More accessible for low-vision and one-handed mobile use.",
+            en: "More friendly for low-vision and one-handed mobile navigation.",
           },
           retestPlan: {
-            id: "Uji T3: amati akurasi ketuk di layar ponsel nyata.",
-            en: "Re-test T3: observe tap accuracy on physical phones.",
+            id: "Uji T3: amati kesalahan ketuk di ponsel nyata.",
+            en: "Re-test T3: observe tap errors on physical phones.",
+          },
+        },
+        {
+          id: "IT-04",
+          label: { id: "[Contoh Re-test]", en: "[Example Re-test]" },
+          finding: {
+            id: "Risiko salah klik pembatalan tiket tanpa memahami ETA refund.",
+            en: "Risk of accidental ticket cancellation without understanding the refund ETA.",
+          },
+          change: {
+            id: "Menyediakan checkbox kesadaran eksplisit, modal konfirmasi akhir, dan timeline 4 tahap + salin kode referensi.",
+            en: "Added an explicit awareness checkbox, final confirmation step, and 4-stage timeline with copyable reference code.",
+          },
+          expectedImpact: {
+            id: "Mengurangi kepanikan & kebutuhan menghubungi CS.",
+            en: "Reduces panic and need to contact customer support.",
+          },
+          retestPlan: {
+            id: "Uji T5: validasi kejelasan ETA 30–45 hari kerja.",
+            en: "Re-test T5: validate clarity of the 30–45 working-day ETA.",
           },
         },
       ],

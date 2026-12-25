@@ -37,7 +37,7 @@ function CaseStudyContent({
         </div>
 
         <div className="rounded-xl border border-border-subtle bg-editorial p-4 text-xs leading-relaxed text-ink-secondary">
-          <span className="font-semibold text-ink">Disclaimer: </span>
+          <span className="font-semibold text-ink">{cs.disclaimerLabel} </span>
           {study.disclaimer[locale]}
         </div>
 

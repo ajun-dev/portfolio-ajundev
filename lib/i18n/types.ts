@@ -75,6 +75,7 @@ export interface TranslationDictionary {
   };
   readonly caseStudy: {
     readonly closeLabel: string;
+    readonly disclaimerLabel: string;
     readonly sectionOverview: string;
     readonly sectionProblems: string;
     readonly sectionRedesign: string;

@@ -65,6 +65,7 @@ export const DICTIONARIES: Record<Locale, TranslationDictionary> = {
     },
     caseStudy: {
       closeLabel: "Tutup studi kasus",
+      disclaimerLabel: "Catatan:",
       sectionOverview: "01 · Ringkasan & Peran",
       sectionProblems: "02 · Masalah Inti & Mengapa Penting",
       sectionRedesign: "03 · Solusi Redesign (Before / After)",
@@ -216,6 +217,7 @@ export const DICTIONARIES: Record<Locale, TranslationDictionary> = {
     },
     caseStudy: {
       closeLabel: "Close case study",
+      disclaimerLabel: "Disclaimer:",
       sectionOverview: "01 · Overview & Role",
       sectionProblems: "02 · Problem Statement & Why It Matters",
       sectionRedesign: "03 · Redesign Solution (Before / After)",
