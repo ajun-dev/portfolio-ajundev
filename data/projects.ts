@@ -580,7 +580,7 @@ export const PROJECTS: readonly UiUxProject[] = [
           id: "Prototype Store",
           en: "Store Prototype",
         },
-        url: "https://www.figma.com/proto/tF1hV1nuS6wgjw0eTctiyd/Project-Toko-Anjani?node-id=4-3&starting-point-node-id=4%3A3&page-id=0%3A1&scaling=scale-down&content-scaling=fixed",
+        url: "https://www.figma.com/proto/17frt55d3dt0YxT0eMAu6O/Toko-Anjani?node-id=4-3&starting-point-node-id=4%3A3&page-id=0%3A1&scaling=scale-down&content-scaling=fixed",
         kind: "prototype",
       },
       {
@@ -588,7 +588,7 @@ export const PROJECTS: readonly UiUxProject[] = [
           id: "Prototype Admin",
           en: "Admin Prototype",
         },
-        url: "https://www.figma.com/proto/tF1hV1nuS6wgjw0eTctiyd/Project-Toko-Anjani?node-id=4046-559&starting-point-node-id=4046%3A559&page-id=4046%3A515&scaling=min-zoom&content-scaling=fixed",
+        url: "https://www.figma.com/proto/17frt55d3dt0YxT0eMAu6O/Toko-Anjani?node-id=4046-559&page-id=4046%3A515&scaling=min-zoom&content-scaling=fixed",
         kind: "prototype",
       },
       {
@@ -596,18 +596,18 @@ export const PROJECTS: readonly UiUxProject[] = [
           id: "File Figma",
           en: "Figma File",
         },
-        url: "https://www.figma.com/design/tF1hV1nuS6wgjw0eTctiyd/Project-Toko-Anjani?node-id=0-1",
+        url: "https://www.figma.com/design/17frt55d3dt0YxT0eMAu6O/Toko-Anjani?t=MVZqFMXwem2Uoy8n-1",
         kind: "figma",
       },
     ],
     caseStudy: {
       disclaimer: {
-        id: "Seluruh inventaris layar, alur pengguna, dan perbaikan aksesibilitas bersumber langsung dari file desain Project Toko Anjani (Store, Admin, dan Wireframe). Pengujian pengguna nyata berstatus Siap Diuji — tanpa data partisipan atau metrik rekaan.",
-        en: "All screen inventories, user flows, and accessibility remediations are sourced directly from the Project Toko Anjani Figma file (Store, Admin, and Wireframe). Moderated user testing is labeled Ready to Test — no fabricated participant data or metrics.",
+        id: "Seluruh inventaris layar, alur pengguna, dan temuan audit bersumber langsung dari pembacaan read-only file desain Toko Anjani (17frt55d3dt0YxT0eMAu6O — Store, Admin, dan Wireframe). Pengujian pengguna nyata berstatus Siap Diuji — tanpa data partisipan atau metrik rekaan.",
+        en: "All screen inventories, user flows, and audit findings are sourced directly from a read-only inspection of the Toko Anjani Figma file (17frt55d3dt0YxT0eMAu6O — Store, Admin, and Wireframe). Moderated user testing is labeled Ready to Test — no fabricated participant data or metrics.",
       },
       role: {
-        id: "UI/UX Designer & Design-Ops QA",
-        en: "UI/UX Designer & Design-Ops QA",
+        id: "UI/UX Designer & UX Researcher",
+        en: "UI/UX Designer & UX Researcher",
       },
       scope: {
         id: "Mobile Store (412×917) & Web Admin (1440×1024)",
@@ -616,9 +616,9 @@ export const PROJECTS: readonly UiUxProject[] = [
       standards: [
         "10 Usability Heuristics",
         "WCAG 2.2 AA",
-        "Design System Tokens",
+        "Design Thinking",
       ],
-      figjamUrl: "https://www.figma.com/board/K2aMSfgJs3Z0mHoHRCzoHo",
+      figjamUrl: "https://www.figma.com/board/nPq6tzIM5NP5ryKqM5qz1q",
       figjamLabel: {
         id: "Buka FigJam Board (Riset, Flow & UT Plan)",
         en: "Open FigJam Board (Research, Flow & UT Plan)",
@@ -626,27 +626,27 @@ export const PROJECTS: readonly UiUxProject[] = [
       overviewParagraphs: {
         id: [
           "Toko Anjani dirancang sebagai ekosistem belanja toko kelontong dua sisi: aplikasi Mobile pelanggan (Store) untuk mencari sembako harian, memanfaatkan voucher, dan membayar via COD/transfer/QRIS, serta dashboard Web pengelola (Admin) untuk memantau ringkasan penjualan, mengelola stok produk, memperbarui status pesanan, mengelola pengguna, dan mengunduh laporan.",
-          "Melalui audit QA & aksesibilitas independen, proyek ini diperkuat dari sisi kontras WCAG 2.2 AA, keterbacaan ukuran teks mobile, konsistensi data & grafik linear pada dashboard admin, penambahan Flow Admin interaktif, serta dokumentasi riset dan skenario UT di FigJam.",
+          "File desain terbaru dilengkapi papan pendamping FigJam yang memetakan 6 temuan audit heuristik & WCAG 2.2 AA nyata, 2 persona (Kinara & Ilham), 2 diagram alur pengguna (Store & Admin), Information Architecture (Sitemap), 5 skenario Usability Testing siap diuji, dan Iteration Log terstruktur (v1 → v2).",
         ],
         en: [
           "Toko Anjani is designed as a two-sided neighborhood grocery ecosystem: a customer Mobile Store app for daily essentials, vouchers, and COD/transfer/QRIS payments, plus an Admin Web dashboard to monitor sales KPIs, manage product inventory, update order statuses, manage users, and export reports.",
-          "Following an independent QA & accessibility audit, the project was strengthened with WCAG 2.2 AA contrast fixes, mobile text legibility upgrades, linear chart axes & math accuracy, an active Admin prototype flow, and a companion FigJam research and UT board.",
+          "The latest design file is paired with a dedicated FigJam companion board documenting 6 real heuristic & WCAG 2.2 AA findings, 2 grounded personas (Kinara & Ilham), 2 user flow diagrams (Store & Admin), an Information Architecture sitemap, 5 ready-to-run Usability Testing scenarios, and a structured v1 → v2 iteration log.",
         ],
       },
       deliverables: {
         id: [
-          "Companion FigJam Board (7 bagian: Masalah nyata, Persona, 2 User Flow Diagram, Sitemap, UT Kit & Iteration Log)",
-          "Halaman Store Mobile (412×917) — Flow 1 interaktif (Splash, Login, HOME, Kategori, Detail, Keranjang, Metode Bayar, QRIS, Riwayat, Profil)",
-          "Halaman Admin Web (1440×1024) — Flow Admin interaktif (Login, Dashboard, Produk CRUD, Pesanan, Pengguna, Laporan, Bantuan & Pengaturan)",
+          "Companion FigJam Board (7 bagian: 6 Masalah nyata, 2 Persona, 2 User Flow Diagram, Sitemap, UT Kit & Iteration Log)",
+          "Halaman Store Mobile (412×917) — 34 frame, 106 komponen/set, Flow 1 interaktif mulai Splash Screen 0 (4:3)",
+          "Halaman Admin Web (1440×1024) — 21 frame, 88 komponen/set (Login Admin 4046:559, Dashboard, Produk CRUD, Pesanan, Pengguna, Laporan, Bantuan & Pengaturan)",
           "Halaman Wireframe — 27 layar lo-fi (19 Mobile + 8 Web)",
-          "24 Local Variables & 6 Text Styles Montserrat",
+          "7 Paint Styles inti (#25671E, #F2B50B, #2F2F2C, #4A4A4A, #ACACAC, #7E7E7E, #FFFFFF) & 1 Figma Variable",
         ],
         en: [
-          "Companion FigJam Board (7 sections: Real audit findings, Personas, 2 User Flow Diagrams, Sitemap, UT Kit & Iteration Log)",
-          "Mobile Store (412×917) — Interactive Flow 1 (Splash, Login, HOME, Category, Detail, Cart, Payment Methods, QRIS, Order History, Profile)",
-          "Admin Web (1440×1024) — Interactive Flow Admin (Login, Dashboard, Product CRUD, Orders, Users, Reports, Help & Settings)",
+          "Companion FigJam Board (7 sections: 6 real audit findings, 2 Personas, 2 User Flow Diagrams, Sitemap, UT Kit & Iteration Log)",
+          "Mobile Store (412×917) — 34 frames, 106 components/sets, interactive Flow 1 starting at Splash Screen 0 (4:3)",
+          "Admin Web (1440×1024) — 21 frames, 88 components/sets (Login Admin 4046:559, Dashboard, Product CRUD, Orders, Users, Reports, Help & Settings)",
           "Wireframe page — 27 lo-fi screens (19 Mobile + 8 Web)",
-          "24 Local Variables & 6 Montserrat Text Styles",
+          "7 core Paint Styles (#25671E, #F2B50B, #2F2F2C, #4A4A4A, #ACACAC, #7E7E7E, #FFFFFF) & 1 Figma Variable",
         ],
       },
       problems: [
@@ -654,130 +654,130 @@ export const PROJECTS: readonly UiUxProject[] = [
           id: "TA-01",
           rule: "WCAG 2.2 AA 1.4.3 Contrast",
           title: {
-            id: "Kontras Accent Color #F2B50B Terlalu Rendah",
-            en: "Low Contrast on #F2B50B Accent Elements",
+            id: "Kontras Accent Color #F2B50B & Paint Styles Pucat",
+            en: "Low Contrast on #F2B50B Accent & Pale Paint Styles",
           },
           description: {
-            id: "Teks putih di atas tombol kuning #F2B50B dan angka kuning di atas putih hanya memiliki kontras ~1.84:1.",
-            en: "White text on #F2B50B yellow buttons and yellow text on white surfaces measured ~1.84:1 contrast.",
+            id: "Teks putih di atas tombol kuning #F2B50B hanya ~1.84:1, disertai Paint Styles Placeholder (#7E7E7E) & Inactive (#ACACAC) yang pucat.",
+            en: "White text on #F2B50B buttons measures ~1.84:1 contrast, alongside pale Placeholder (#7E7E7E) & Inactive (#ACACAC) styles.",
           },
           userImpact: {
             id: "Teks tombol dan KPI sulit dibaca terutama di luar ruangan.",
             en: "Button labels and KPI figures are hard to read, especially outdoors.",
           },
           businessImpact: {
-            id: "Risiko salah ketuk tombol aksi utama dan kesan kurang profesional.",
-            en: "Risk of hesitation on primary CTAs and lower perceived craft.",
+            id: "Keraguan menekan CTA utama dan menurunkan persepsi kerapian produk.",
+            en: "Hesitation on primary CTAs and lower perceived visual polish.",
           },
         },
         {
           id: "TA-02",
-          rule: "WCAG 2.2 AA 1.4.1 & 1.4.3",
+          rule: "Testability & Design-Ops",
           title: {
-            id: "Kontras Status Badge Admin & Placeholder Dropdown",
-            en: "Low-Contrast Admin Badges & Placeholder Copy",
+            id: "Belum Ada Flow Starting Point Khusus di Halaman Admin",
+            en: "No Dedicated Flow Starting Point on Admin Page",
           },
           description: {
-            id: "Keempat status pesanan/akun belum memenuhi rasio ≥ 4.5:1 dan Profile Dropdown masih memuat teks placeholder 'List item'.",
-            en: "All four order/account status badges fell under 4.5:1 contrast and Profile Dropdown still displayed 'List item'.",
+            id: "Store sudah memiliki Flow 1 (4:3), namun halaman Admin (4046:515) belum menetapkan Login Admin (4046:559) sebagai flow starting point prototipe.",
+            en: "Store defines Flow 1 (4:3), while the Admin page (4046:515) does not yet declare Login Admin (4046:559) as a prototype starting point.",
           },
           userImpact: {
-            id: "Admin sulit membedakan status pesanan secara cepat dan bingung pada menu akun.",
-            en: "Admins struggle to scan order states quickly and encounter unfinished menu labels.",
+            id: "Alur admin lebih sulit dijalankan langsung saat pengujian moderasi.",
+            en: "Admin flows are harder to launch directly during moderated testing.",
           },
           businessImpact: {
-            id: "Potensi keterlambatan pemrosesan pesanan pelanggan.",
-            en: "Potential slowdowns in fulfilling customer orders.",
+            id: "Validasi operasional pengelola toko berpotensi tertunda.",
+            en: "Operational validation for store admins may be delayed.",
           },
         },
         {
           id: "TA-03",
-          rule: "Testability & H5 Error Prevention",
+          rule: "H5 Error Prevention & H9 Recovery",
           title: {
-            id: "Dead Links & Tidak Ada Flow Starting Point Admin",
-            en: "Dead Prototype Links & Missing Admin Flow",
+            id: "Perlu Dialog Konfirmasi Sebelum Hapus Produk/Pengguna",
+            en: "Missing Pre-Delete Confirmation Dialogs in Admin",
           },
           description: {
-            id: "Ditemukan 19+ reaksi tanpa tujuan valid (moodboard & tombol Edit Produk belum terhubung) dan halaman Admin belum punya flow starting point.",
-            en: "19+ reactions lacked valid destinations (moodboards and Edit Product buttons unlinked) and Admin had no flow start.",
+            id: "Pop-up berhasil hapus sudah tersedia, namun dialog konfirmasi pencegahan sebelum eksekusi hapus belum tampak pada alur.",
+            en: "Post-delete success pop-ups exist, yet explicit preventive confirmation dialogs before deleting records are not visible.",
           },
           userImpact: {
-            id: "Alur admin tidak dapat diuji end-to-end dalam mode prototipe.",
-            en: "Admin workflows could not be walked through end-to-end in prototype mode.",
+            id: "Risiko salah menghapus data produk atau akun pengguna.",
+            en: "Risk of accidentally deleting product records or user accounts.",
           },
           businessImpact: {
-            id: "Menghambat validasi fitur sebelum masuk tahap pengembangan.",
-            en: "Blocks realistic validation prior to engineering handoff.",
+            id: "Potensi gangguan pencatatan stok dan riwayat order.",
+            en: "Potential disruption to inventory records and order history.",
           },
         },
         {
           id: "TA-04",
-          rule: "Mobile Legibility & WCAG 2.5.8",
+          rule: "WCAG 2.2 AA 2.5.8 Target Size",
           title: {
-            id: "Teks < 11px & Target Sentuh Kecil di Store",
-            en: "Sub-11px Text & Small Touch Targets in Store",
+            id: "Ukuran Target Sentuh Kontrol Mobile < 44pt",
+            en: "Small Mobile Touch Targets Under 44pt",
           },
           description: {
-            id: "Terdapat 520+ node teks < 11px di Store (termasuk judul produk 7px di HOME) serta tombol aksi Salin setinggi 31px.",
-            en: "520+ text nodes in Store were under 11px (including 7px product titles) and the Copy button measured 31px tall.",
+            id: "Beberapa aksi mobile seperti tombol Salin (96:972) serta kontrol kecil keranjang/carousel memiliki tinggi di bawah rekomendasi 44pt.",
+            en: "Several mobile actions such as Copy (96:972) and small cart/carousel controls sit below the 44pt touch-target guideline.",
           },
           userImpact: {
-            id: "Sulit membaca nama produk dan rawan salah tekan dengan satu tangan.",
-            en: "Hard to read product names and prone to mis-taps during one-handed use.",
+            id: "Rawan salah ketuk saat digunakan dengan satu tangan.",
+            en: "Prone to accidental mis-taps during one-handed use.",
           },
           businessImpact: {
-            id: "Friksi pada alur penemuan produk dan pembayaran QRIS.",
-            en: "Friction during product discovery and QRIS checkout.",
+            id: "Menambah friksi pada momen krusial pembayaran QRIS.",
+            en: "Adds friction during critical QRIS checkout steps.",
           },
         },
       ],
       beforeAfter: [
         {
           id: "TBA1",
-          linkedProblem: "TA-01 & TA-02",
+          linkedProblem: "TA-01",
           title: {
-            id: "Kontras #F2B50B, Badge Admin & Placeholder",
-            en: "#F2B50B Contrast, Admin Badges & Menu Copy",
+            id: "Rencana Peningkatan Kontras #F2B50B & Paint Styles",
+            en: "Planned Contrast Upgrade for #F2B50B & Pale Styles",
           },
           before: {
-            id: "Teks putih di #F2B50B (1.84:1), 4 status badge pucat, dan 'List item' di Profile Dropdown.",
-            en: "White text on #F2B50B (1.84:1), pale status badges, and 'List item' placeholder copy.",
+            id: "Kondisi saat ini (v1): teks putih di #F2B50B (~1.84:1), Placeholder #7E7E7E, dan Inactive #ACACAC.",
+            en: "Current file (v1): white text on #F2B50B (~1.84:1), Placeholder #7E7E7E, and Inactive #ACACAC.",
           },
           after: {
-            id: "Teks #2F2F2C di #F2B50B (7.28:1 AAA), amber gelap #9A5B00 di putih (5.43:1 AA), 4 badge AA + dot indikator, dan 'Keluar' nyata.",
-            en: "#2F2F2C ink on #F2B50B (7.28:1 AAA), #9A5B00 on white (5.43:1 AA), 4 AA badges with status dots, and clean 'Keluar' label.",
+            id: "Usulan iterasi (v2 di FigJam): teks #2F2F2C di #F2B50B (7.28:1 AAA) & amber gelap #9A5B00 di putih (5.43:1 AA).",
+            en: "Proposed v2 (documented in FigJam): #2F2F2C ink on #F2B50B (7.28:1 AAA) & dark amber #9A5B00 on white (5.43:1 AA).",
           },
         },
         {
           id: "TBA2",
-          linkedProblem: "TA-03 & TA-06",
+          linkedProblem: "TA-02 & TA-03",
           title: {
-            id: "Akurasi Data, Sumbu-Y Grafik & Flow Admin",
-            en: "Data Accuracy, Linear Chart Axes & Flow Admin",
+            id: "Flow Admin & Pencegahan Hapus Data",
+            en: "Admin Flow Entry & Preventive Delete Confirmation",
           },
           before: {
-            id: "'RpRp42.500', matematika Indomie Rp1.001.000, sumbu grafik tidak linear, dan 0 flow starting point Admin.",
-            en: "'RpRp42.500' typo, Indomie math Rp1,001,000, non-linear chart axis, and 0 Admin flow starts.",
+            id: "Kondisi saat ini (v1): 0 flow starting point di Admin & langsung pop-up sukses hapus tanpa konfirmasi.",
+            en: "Current file (v1): 0 Admin flow starts & success pop-up without a visible pre-delete confirmation step.",
           },
           after: {
-            id: "Rp42.500, Indomie 324 × Rp3.500 = Rp1.134.000, KPI Produk Terjual 1.284, sumbu linear 0–12jt, dan Flow Admin aktif + 5 tombol Edit Produk terhubung.",
-            en: "Rp42,500, Indomie 324 × Rp3,500 = Rp1,134,000, 1,284 total sold KPI, linear 0–12M axis, active Flow Admin + 5 Edit Product links.",
+            id: "Usulan iterasi (v2 di FigJam): tetapkan Flow Admin di Login Admin (4046:559) & tambah modal konfirmasi sebelum hapus.",
+            en: "Proposed v2 (documented in FigJam): assign Flow Admin at Login Admin (4046:559) & add explicit delete confirmation modals.",
           },
         },
         {
           id: "TBA3",
-          linkedProblem: "TA-04 & TA-05",
+          linkedProblem: "TA-04",
           title: {
-            id: "Keterbacaan Mobile & Perbaikan Clipping",
-            en: "Mobile Legibility & Address Form Clipping",
+            id: "Target Sentuh Mobile & Skalabilitas Design System",
+            en: "Mobile Touch Targets & Design System Scaling",
           },
           before: {
-            id: "524 teks < 11px di Store, tombol Salin 31px, dan 'Simpan Sebagai *' terpotong di Ubah/Tambah Alamat.",
-            en: "524 sub-11px texts in Store, 31px Copy button, and clipped 'Simpan Sebagai *' field in Address forms.",
+            id: "Kondisi saat ini (v1): aksi Salin & kontrol kecil < 44pt, hanya 1 Figma Variable lintas 194 komponen/set.",
+            en: "Current file (v1): Copy & small controls < 44pt, and only 1 Figma Variable across 194 components/sets.",
           },
           after: {
-            id: "0 teks < 11px di Store, judul kartu produk rapi tanpa tumpang tindih, Salin 44px, dan scroll vertikal aktif pada form Alamat.",
-            en: "0 sub-11px texts in Store, clean concise product card titles, 44px Copy target, and vertical scrolling enabled on Address forms.",
+            id: "Usulan iterasi (v2 di FigJam): perluas hit-area ≥ 44×44pt + toast tersalin & bangun token warna/spacing inti.",
+            en: "Proposed v2 (documented in FigJam): expand hit-areas to ≥ 44×44pt + copy toast & build core color/spacing tokens.",
           },
         },
       ],
@@ -786,8 +786,8 @@ export const PROJECTS: readonly UiUxProject[] = [
         en: "Ready to Test",
       },
       testingNote: {
-        id: "5 skenario tugas UT (T1–T3 Store, T4–T5 Admin) telah disiapkan di FigJam bersama tabel analisis template kosong (P1–P3) dan 2 baris [Contoh]. Belum ada klaim skor partisipan nyata.",
-        en: "5 UT task scenarios (T1–T3 Store, T4–T5 Admin) are prepared in FigJam with blank P1–P3 analysis rows and 2 [Example] rows. No fabricated participant scores are reported.",
+        id: "5 skenario tugas UT (T1–T3 Store, T4–T5 Admin) telah disiapkan di FigJam baru bersama tabel analisis template kosong (P1–P3) dan 2 baris [Contoh]. Belum ada klaim skor partisipan nyata.",
+        en: "5 UT task scenarios (T1–T3 Store, T4–T5 Admin) are prepared in the new FigJam board with blank P1–P3 analysis rows and 2 [Example] rows. No fabricated participant scores are reported.",
       },
       utTasks: [
         {
@@ -798,7 +798,7 @@ export const PROJECTS: readonly UiUxProject[] = [
           },
           startPoint: { id: "HOME (13:42)", en: "HOME (13:42)" },
           successCriteria: {
-            id: "Menemukan produk, membuka detail, lalu berhasil menambahkan ke keranjang.",
+            id: "Menemukan produk, membuka detail, lalu berhasil tambah ke keranjang.",
             en: "Finds product, opens detail, and adds it to the cart.",
           },
           followUpQuestion: {
@@ -809,12 +809,12 @@ export const PROJECTS: readonly UiUxProject[] = [
         {
           id: "T2",
           scenario: {
-            id: "[Store] Terapkan voucher, isi catatan pengiriman, dan selesaikan bayar QRIS.",
-            en: "[Store] Apply a voucher, add delivery notes, and complete QRIS payment.",
+            id: "[Store] Terapkan voucher, isi catatan pengiriman, lalu selesaikan checkout via QRIS.",
+            en: "[Store] Apply a voucher, add delivery notes, and complete QRIS checkout.",
           },
           startPoint: { id: "KERANJANG (79:14424)", en: "Cart (79:14424)" },
           successCriteria: {
-            id: "Memilih QRIS, menyalin kode bila perlu, hingga pop-up order berhasil.",
+            id: "Memilih QRIS, menyalin kode bila perlu, hingga pop-up berhasil.",
             en: "Selects QRIS, copies code if needed, and reaches order confirmation.",
           },
           followUpQuestion: {
@@ -857,7 +857,7 @@ export const PROJECTS: readonly UiUxProject[] = [
         {
           id: "T5",
           scenario: {
-            id: "[Admin] Periksa rincian pesanan, ubah status, lalu unduh Laporan Penjualan.",
+            id: "[Admin] Periksa rincian pesanan, ubah status pesanan, lalu unduh Laporan Penjualan.",
             en: "[Admin] Review an order detail, update its status, and export the Sales Report.",
           },
           startPoint: { id: "Pesanan (4046:1238)", en: "Orders (4046:1238)" },
@@ -880,8 +880,8 @@ export const PROJECTS: readonly UiUxProject[] = [
             en: "[Example] Easily selected QRIS payment method.",
           },
           didntWork: {
-            id: "[Contoh] Kesulitan mengetuk tombol Salin (sebelumnya 31px) dengan satu tangan.",
-            en: "[Example] Struggled tapping the Copy button (previously 31px) one-handed.",
+            id: "[Contoh] Kesulitan mengetuk tombol Salin dengan satu tangan.",
+            en: "[Example] Struggled tapping the Copy button one-handed.",
           },
           insight: {
             id: "[Contoh] Naikkan area sentuh tombol Salin minimal 44pt & beri toast feedback.",
@@ -894,16 +894,16 @@ export const PROJECTS: readonly UiUxProject[] = [
           task: "T5",
           participant: { id: "[Contoh] Sampel B", en: "[Example] Sample B" },
           worked: {
-            id: "[Contoh] Cepat menemukan menu Laporan Penjualan & tombol ekspor.",
-            en: "[Example] Quickly located Sales Report and export controls.",
+            id: "[Contoh] Cepat menemukan tabel Laporan Penjualan & unduh.",
+            en: "[Example] Quickly located Sales Report table and export.",
           },
           didntWork: {
-            id: "[Contoh] Heran melihat tombol Tambah Produk & 'List item' di dropdown.",
-            en: "[Example] Puzzled by Add Product CTA and 'List item' in profile menu.",
+            id: "[Contoh] Bingung melihat label placeholder menu di dropdown.",
+            en: "[Example] Puzzled by placeholder menu labels in dropdown.",
           },
           insight: {
-            id: "[Contoh] Bersihkan label menu & jadikan tombol Tambah Produk kontekstual.",
-            en: "[Example] Clean menu labels and keep Add Product contextual.",
+            id: "[Contoh] Ganti label menjadi nyata & buat tombol Tambah Produk kontekstual.",
+            en: "[Example] Replace with real labels and keep Add Product contextual.",
           },
           priority: "P0",
           isExample: true,
@@ -936,109 +936,149 @@ export const PROJECTS: readonly UiUxProject[] = [
       iterations: [
         {
           id: "TA-01",
-          label: { id: "Selesai · Audit WCAG AA", en: "Done · WCAG AA Audit" },
+          label: { id: "P0 · Usulan v2 (FigJam)", en: "P0 · Proposed v2 (FigJam)" },
           finding: {
-            id: "Teks putih di tombol #F2B50B (1.84:1) dan 4/4 badge Admin di bawah kontras AA.",
-            en: "White text on #F2B50B (1.84:1) and 4/4 Admin badges below AA contrast.",
+            id: "Kontras teks putih di #F2B50B (~1.84:1) & Paint Styles pucat (#7E7E7E / #ACACAC).",
+            en: "White text on #F2B50B (~1.84:1) & pale Paint Styles (#7E7E7E / #ACACAC).",
           },
           change: {
-            id: "Ubah teks di #F2B50B ke #2F2F2C (7.28:1), amber di putih ke #9A5B00 (5.43:1), dan terapkan 4 badge AA + dot.",
-            en: "Switched text on #F2B50B to #2F2F2C (7.28:1), amber on white to #9A5B00 (5.43:1), and updated 4 AA badges with dots.",
+            id: "Gunakan teks #2F2F2C di #F2B50B (7.28:1), amber #9A5B00 di putih (5.43:1), gelapkan style pucat.",
+            en: "Use #2F2F2C ink on #F2B50B (7.28:1), amber #9A5B00 on white (5.43:1), darken pale styles.",
           },
           expectedImpact: {
-            id: "Kontras tombol, KPI, dan status jauh lebih nyaman dibaca.",
-            en: "Significantly more legible CTAs, KPIs, and order states.",
+            id: "Kontras tombol, KPI, dan status memenuhi WCAG 2.2 AA.",
+            en: "CTAs, KPIs, and statuses meet WCAG 2.2 AA contrast.",
           },
           retestPlan: {
-            id: "Verifikasi lewat audit kontras & uji keterbacaan T2/T5.",
-            en: "Verify via contrast audit and T2/T5 readability checks.",
+            id: "Cek kontras ulang seluruh tombol & KPI Dashboard/Laporan.",
+            en: "Re-audit contrast across buttons & Dashboard/Report KPIs.",
           },
         },
         {
           id: "TA-02",
-          label: { id: "Selesai · Data & Prototype", en: "Done · Data & Prototype" },
+          label: { id: "P0 · Usulan v2 (FigJam)", en: "P0 · Proposed v2 (FigJam)" },
           finding: {
-            id: "Typo RpRp42.500, matematika Indomie Rp1.001.000, sumbu grafik tidak linear, dan 0 flow Admin.",
-            en: "RpRp42.500 typo, Indomie Rp1,001,000 math, non-linear axis, and 0 Admin flow starts.",
+            id: "Halaman Admin (4046:515) belum memiliki Flow Starting Point prototipe.",
+            en: "Admin page (4046:515) lacks a prototype Flow Starting Point.",
           },
           change: {
-            id: "Koreksi ke Rp42.500, Rp1.134.000, KPI 1.284, sumbu linear 0–12jt, serta aktifkan Flow Admin (4046:559) & 5 link Edit Produk.",
-            en: "Corrected to Rp42,500, Rp1,134,000, 1,284 KPI, linear 0–12M axis, active Flow Admin (4046:559), and 5 Edit Product links.",
+            id: "Tambahkan Flow Admin di Login Admin (4046:559) dan hubungkan tombol Edit Produk ke modal.",
+            en: "Add Flow Admin at Login Admin (4046:559) and wire Edit Product buttons to the modal.",
           },
           expectedImpact: {
-            id: "Seluruh alur pelanggan & admin siap diuji langsung di Figma.",
-            en: "Both Store and Admin flows are ready for end-to-end prototype testing.",
+            id: "Alur admin dapat langsung diuji end-to-end.",
+            en: "Admin flows can be launched and tested end-to-end.",
           },
           retestPlan: {
-            id: "Jalankan T4 & T5 di mode Present Figma.",
-            en: "Run T4 & T5 directly inside Figma Present mode.",
+            id: "Uji alur T4 & T5 langsung di mode Present Figma.",
+            en: "Test T4 & T5 directly inside Figma Present mode.",
           },
         },
         {
           id: "TA-03",
-          label: { id: "Selesai · Mobile Polish", en: "Done · Mobile Polish" },
+          label: { id: "P1 · Usulan v2 (FigJam)", en: "P1 · Proposed v2 (FigJam)" },
           finding: {
-            id: "524 teks Store < 11px, tombol Salin 31px, dan label 'Simpan Sebagai *' terpotong.",
-            en: "524 Store texts < 11px, 31px Copy button, and clipped 'Simpan Sebagai *' field.",
+            id: "Belum tampak dialog konfirmasi pencegahan sebelum hapus produk/pengguna.",
+            en: "No visible preventive confirmation dialog before deleting products/users.",
           },
           change: {
-            id: "Naikkan seluruh teks Store ke ≥ 11px, rapikan judul kartu HOME, perbesar Salin ke 44px, dan aktifkan scroll vertikal.",
-            en: "Raised all Store text to ≥ 11px, shortened HOME card titles, expanded Copy to 44px, and enabled vertical scrolling.",
+            id: "Tambahkan modal konfirmasi eksplisit sebelum pop-up berhasil hapus.",
+            en: "Add an explicit confirmation modal before the delete-success pop-up.",
           },
           expectedImpact: {
-            id: "Pengalaman satu tangan lebih nyaman dan bebas clipping.",
-            en: "Better one-handed comfort and zero clipped form fields.",
+            id: "Mengurangi risiko salah hapus data penting toko.",
+            en: "Reduces risk of accidental deletion of key store data.",
           },
           retestPlan: {
-            id: "Uji T1–T3 di layar ponsel nyata.",
-            en: "Test T1–T3 on a physical mobile screen.",
+            id: "Uji skenario hapus dengan admin simulasi.",
+            en: "Test delete scenario with a simulated store admin.",
+          },
+        },
+        {
+          id: "TA-04",
+          label: { id: "P1 · Usulan v2 (FigJam)", en: "P1 · Proposed v2 (FigJam)" },
+          finding: {
+            id: "Ukuran target sentuh aksi Salin & tombol kecil mobile < 44pt.",
+            en: "Touch target size for Copy & small mobile buttons < 44pt.",
+          },
+          change: {
+            id: "Perbesar hit-area minimal 44×44pt & tambahkan toast feedback tersalin.",
+            en: "Expand hit-areas to at least 44×44pt & add copied toast feedback.",
+          },
+          expectedImpact: {
+            id: "Lebih nyaman ditekan dengan satu tangan saat bayar QRIS.",
+            en: "More comfortable one-handed tapping during QRIS payment.",
+          },
+          retestPlan: {
+            id: "Uji T2 pada perangkat mobile nyata satu tangan.",
+            en: "Test T2 one-handed on a physical mobile device.",
+          },
+        },
+        {
+          id: "TA-05",
+          label: { id: "P2 · Usulan v2 (FigJam)", en: "P2 · Proposed v2 (FigJam)" },
+          finding: {
+            id: "Hanya 1 Figma Variable lintas 194 komponen/set + duplikasi nama & typo.",
+            en: "Only 1 Figma Variable across 194 components/sets plus duplicate names & typos.",
+          },
+          change: {
+            id: "Bangun token warna/spacing inti & rapikan nama komponen.",
+            en: "Build core color/spacing tokens and clean up component names.",
+          },
+          expectedImpact: {
+            id: "Handoff dan perawatan desain lintas Store & Admin lebih cepat.",
+            en: "Faster design handoff and maintenance across Store & Admin.",
+          },
+          retestPlan: {
+            id: "Audit konsistensi Design-Ops lintas Store & Admin.",
+            en: "Run a Design-Ops consistency audit across Store & Admin.",
           },
         },
       ],
       challenges: [
         {
           title: {
-            id: "Meningkatkan Ukuran Teks Tanpa Merusak Grid Kartu Produk",
-            en: "Raising Mobile Text Size Without Breaking Product Cards",
+            id: "Menjaga Keselarasan Dua Sisi Ekosistem (Pelanggan & Admin)",
+            en: "Aligning Two Distinct Surfaces (Customer & Admin)",
           },
           detail: {
-            id: "Menaikkan 520+ teks Store ke minimal 11–12px sempat menyebabkan judul panjang bertabrakan dengan harga. Merapikan judul produk ringkas dan mengatur ulang posisi vertikal menjaga grid tetap rapi dan terbaca.",
-            en: "Raising 520+ Store texts to 11–12px initially pushed long titles onto prices. Tightening titles and adjusting vertical spacing restored clean scannability.",
+            id: "Store berfokus pada belanja cepat satu tangan di layar 412×917, sementara Admin menampilkan kepadatan tabel & KPI di layar 1440×1024. Memetakan keduanya di satu FigJam board membantu menjaga konsistensi status pesanan dan bahasa produk.",
+            en: "Store focuses on fast one-handed shopping at 412×917, while Admin handles dense tables & KPIs at 1440×1024. Mapping both in one FigJam board keeps order states and terminology aligned.",
           },
         },
         {
           title: {
-            id: "Mempertahankan Identitas Kuning Cerah Tetap WCAG AA",
-            en: "Keeping Bright Yellow Brand Identity WCAG AA Compliant",
+            id: "Mempertahankan Identitas Kuning Cerah Tetap Ramah Kontras",
+            en: "Preserving Bright Yellow Brand Identity With AA Contrast",
           },
           detail: {
-            id: "Kuning #F2B50B adalah warna aksen khas Toko Anjani tetapi gagal saat dipasangkan teks putih. Memakai teks charcoal #2F2F2C di atas kuning dan amber gelap #9A5B00 di atas putih menjaga identitas sekaligus lulus AA/AAA.",
-            en: "Yellow #F2B50B defines Toko Anjani's warmth but fails with white text. Pairing #2F2F2C ink on yellow and dark amber #9A5B00 on white kept brand recognition while passing AA/AAA.",
+            id: "Kuning #F2B50B adalah warna aksen hangat khas Toko Anjani tetapi gagal saat dipasangkan teks putih. Audit di FigJam mengusulkan pasangan #2F2F2C di atas kuning dan amber gelap #9A5B00 di atas putih agar identitas tetap utuh.",
+            en: "Yellow #F2B50B defines Toko Anjani's warmth but fails with white text. The FigJam audit recommends #2F2F2C ink on yellow and dark amber #9A5B00 on white to preserve brand recognition.",
           },
         },
       ],
       futureImprovements: {
         id: [
           "Menjalankan UT moderasi nyata (T1–T5) bersama pelanggan toko dan admin untuk mengisi baris P1–P3.",
-          "Menambahkan dialog konfirmasi pencegahan sebelum hapus produk/pengguna di Admin.",
-          "Menghubungkan seluruh komponen lama ke koleksi Local Variables baru untuk dukungan Dark Mode.",
+          "Menerapkan seluruh usulan TA-01 hingga TA-05 langsung ke versi berikutnya dari file Toko Anjani.",
+          "Menambahkan detail kurir/estimasi tiba dan empty state yang lebih jelas di Riwayat Pesanan & Kategori.",
         ],
         en: [
           "Run moderated UT sessions (T1–T5) with real shoppers and store admins to populate P1–P3.",
-          "Add explicit confirmation dialogs before deleting products/users in Admin.",
-          "Bind remaining legacy components to the new Local Variables collection for Dark Mode support.",
+          "Apply proposals TA-01 through TA-05 in the next revision of the Toko Anjani design file.",
+          "Add courier details, delivery ETA, and clearer empty states in Order History & Categories.",
         ],
       },
       keyTakeaways: {
         id: [
-          "Audit kontras & ukuran teks nyata di tahap akhir langsung mengangkat kualitas UX tanpa mengubah struktur fitur inti.",
-          "Memisahkan prototipe Flow Store dan Flow Admin memudahkan pengujian moderasi sesuai peran pengguna.",
-          "Integritas data tabel & grafik admin (Rp, perkalian, sumbu linear) krusial bagi kepercayaan pemilik bisnis.",
+          "Memetakan audit read-only ke FigJam sebelum mengubah UI menjaga akurasi temuan dan prioritas P0–P2.",
+          "Memisahkan alur Store dan Admin secara jelas memudahkan pengujian moderasi sesuai peran pengguna.",
+          "Kejujuran riset (memisahkan observasi struktural dari data UT partisipan) memperkuat kredibilitas studi kasus.",
         ],
         en: [
-          "Late-stage contrast and legibility audits dramatically lift UX quality without altering core features.",
-          "Splitting Store and Admin prototype flows makes role-based moderated testing effortless.",
-          "Accurate numbers and linear chart axes directly protect business-owner trust.",
+          "Mapping a read-only audit into FigJam before modifying UI keeps findings accurate and clearly prioritized.",
+          "Separating Store and Admin journeys makes role-based moderated testing far clearer.",
+          "Research honesty (distinguishing structural audits from live UT data) strengthens case-study credibility.",
         ],
       },
     },
