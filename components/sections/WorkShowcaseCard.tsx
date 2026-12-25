@@ -21,6 +21,7 @@ interface WorkShowcaseCardProps {
   imageAlt: string;
   imageAspect?: "4/3" | "16/9";
   links: readonly ResolvedWorkLink[];
+  figjamUrl?: string;
   onOpenCaseStudy?: () => void;
 }
 
@@ -38,6 +39,7 @@ export function WorkShowcaseCard({
   imageAlt,
   imageAspect = "4/3",
   links,
+  figjamUrl,
   onOpenCaseStudy,
 }: WorkShowcaseCardProps) {
   const { t } = useLanguage();
@@ -143,43 +145,60 @@ export function WorkShowcaseCard({
           ) : null}
         </div>
 
-        <div className="flex flex-wrap items-center gap-2 pt-1">
-          {validLinks.length > 0 ? (
-            validLinks.map((link) => {
-              const isPrimary =
-                link.kind === "demo" || link.kind === "prototype";
-              return (
-                <a
-                  key={`${link.label}-${link.url}`}
-                  href={link.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={`${t.works.openLinkPrefix} ${link.label} ${title} (${t.common.openInNewTab})`}
-                  className={
-                    isPrimary
-                      ? "inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-lg bg-brand px-3.5 text-xs font-semibold text-on-brand transition-colors hover:bg-brand-hover active:bg-brand-active"
-                      : "inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-lg border border-border-subtle bg-page px-3.5 text-xs font-semibold text-ink-secondary transition-colors hover:border-brand-border hover:bg-brand-subtle hover:text-brand-text"
-                  }
-                >
-                  {link.kind === "prototype" ? (
-                    <Play
-                      className="h-3 w-3 fill-current"
-                      aria-hidden="true"
-                    />
-                  ) : link.kind === "github" ? (
-                    <GitHubIcon className="h-3.5 w-3.5" aria-hidden="true" />
-                  ) : null}
-                  <span>{link.label}</span>
-                  <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                </a>
-              );
-            })
-          ) : (
-            <span className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg border border-border-subtle bg-editorial px-3.5 font-mono text-xs text-ink-muted">
-              <Clock className="h-3.5 w-3.5 text-ink-muted" aria-hidden="true" />
-              <span>{t.works.comingSoon}</span>
-            </span>
-          )}
+        <div className="space-y-2.5 pt-1">
+          <div className="flex flex-wrap items-center gap-2">
+            {validLinks.length > 0 ? (
+              validLinks.map((link) => {
+                const isPrimary =
+                  link.kind === "demo" || link.kind === "prototype";
+                return (
+                  <a
+                    key={`${link.label}-${link.url}`}
+                    href={link.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${t.works.openLinkPrefix} ${link.label} ${title} (${t.common.openInNewTab})`}
+                    className={
+                      isPrimary
+                        ? "inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-lg bg-brand px-3.5 text-xs font-semibold text-on-brand transition-colors hover:bg-brand-hover active:bg-brand-active"
+                        : "inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-lg border border-border-subtle bg-page px-3.5 text-xs font-semibold text-ink-secondary transition-colors hover:border-brand-border hover:bg-brand-subtle hover:text-brand-text"
+                    }
+                  >
+                    {link.kind === "prototype" ? (
+                      <Play
+                        className="h-3 w-3 fill-current"
+                        aria-hidden="true"
+                      />
+                    ) : link.kind === "github" ? (
+                      <GitHubIcon className="h-3.5 w-3.5" aria-hidden="true" />
+                    ) : null}
+                    <span>{link.label}</span>
+                    <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  </a>
+                );
+              })
+            ) : (
+              <span className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg border border-border-subtle bg-editorial px-3.5 font-mono text-xs text-ink-muted">
+                <Clock className="h-3.5 w-3.5 text-ink-muted" aria-hidden="true" />
+                <span>{t.works.comingSoon}</span>
+              </span>
+            )}
+          </div>
+
+          {isValidHref(figjamUrl) ? (
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-1 border-t border-border-subtle/70 pt-2.5">
+              <a
+                href={figjamUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${t.works.openLinkPrefix} ${t.works.openFigjam} ${title} (${t.common.openInNewTab})`}
+                className="inline-flex items-center gap-1 text-xs font-medium text-ink-secondary underline-offset-4 transition-colors hover:text-brand-text hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text"
+              >
+                <span>{t.works.openFigjam}</span>
+                <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </a>
+            </div>
+          ) : null}
         </div>
       </div>
     </article>

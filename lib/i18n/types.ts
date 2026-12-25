@@ -72,6 +72,7 @@ export interface TranslationDictionary {
     readonly showMorePrefix: string;
     readonly showMoreSuffix: string;
     readonly readCaseStudy: string;
+    readonly openFigjam: string;
   };
   readonly caseStudy: {
     readonly closeLabel: string;

@@ -62,6 +62,7 @@ export const DICTIONARIES: Record<Locale, TranslationDictionary> = {
       showMorePrefix: "Lihat",
       showMoreSuffix: "Studi Kasus Lainnya",
       readCaseStudy: "Baca Studi Kasus (6 Bagian)",
+      openFigjam: "FigJam (Riset & Flow)",
     },
     caseStudy: {
       closeLabel: "Tutup studi kasus",
@@ -214,6 +215,7 @@ export const DICTIONARIES: Record<Locale, TranslationDictionary> = {
       showMorePrefix: "View",
       showMoreSuffix: "More Case Studies",
       readCaseStudy: "Read Full Case Study (6 Sections)",
+      openFigjam: "FigJam (Research & Flow)",
     },
     caseStudy: {
       closeLabel: "Close case study",

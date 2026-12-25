@@ -179,6 +179,7 @@ export function SelectedWorksSection() {
                 imageAlt={work.imageAlt}
                 imageAspect={work.project.imageAspect}
                 links={work.links}
+                figjamUrl={work.project.caseStudy?.figjamUrl}
                 onOpenCaseStudy={
                   work.project.caseStudy
                     ? () => setActiveCaseStudy(work.project)
