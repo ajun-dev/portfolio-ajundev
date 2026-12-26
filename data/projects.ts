@@ -1155,9 +1155,11 @@ export const PROJECTS: readonly UiUxProject[] = [
         en: "Mobile Store (412×917) & Web Admin (1440×1024)",
       },
       standards: [
-        "10 Usability Heuristics",
+        "Material Design 3",
+        "Apple HIG",
         "WCAG 2.2 AA",
-        "Design Thinking",
+        "10 Usability Heuristics",
+        "ISO 9241-210",
       ],
       figjamUrl: "https://www.figma.com/board/K2aMSfgJs3Z0mHoHRCzoHo",
       figjamLabel: {
@@ -1176,18 +1178,18 @@ export const PROJECTS: readonly UiUxProject[] = [
       },
       deliverables: {
         id: [
-          "Companion FigJam Board (7 bagian: 6 Masalah nyata, 2 Persona, 2 User Flow Diagram, Sitemap, UT Kit & Iteration Log)",
-          "Halaman Store Mobile (412×917) — 34 frame, 106 komponen/set, Flow 1 interaktif mulai Splash Screen 0 (4:3)",
-          "Halaman Admin Web (1440×1024) — 21 frame, 88 komponen/set (Login Admin 4046:559, Dashboard, Produk CRUD, Pesanan, Pengguna, Laporan, Bantuan & Pengaturan)",
-          "Halaman Wireframe — 27 layar lo-fi (19 Mobile + 8 Web)",
-          "7 Paint Styles inti (#25671E, #F2B50B, #2F2F2C, #4A4A4A, #ACACAC, #7E7E7E, #FFFFFF) & 1 Figma Variable",
+          "Companion FigJam Board (8 bagian: TA-01 s.d. TA-12 teraudit, 2 Persona, 2 User Flow Diagram, Sitemap, UT Kit & Iteration Log)",
+          "Halaman Store Mobile (412×917) — Bottom Nav M3/HIG berlabel, 10 Metode Bayar eksklusif (QRIS, COD, E-Wallet, VA), UI States, & Modal Konfirmasi Merah",
+          "Halaman Admin Web (1440×1024) — Dashboard KPI, Produk CRUD, Pesanan, Pengguna, Laporan, & Modal Konfirmasi Hapus Merah",
+          "Halaman Thumbnail, Moodboard & Style Tile (Mobile + Admin 1920×1080), & Wireframe Lo-Fi (31 layar)",
+          "30 Figma Variables (Primitives, Semantic Color M3 & WCAG 2.2 AA, Spacing/Touch/Radius 8pt)",
         ],
         en: [
-          "Companion FigJam Board (7 sections: 6 real audit findings, 2 Personas, 2 User Flow Diagrams, Sitemap, UT Kit & Iteration Log)",
-          "Mobile Store (412×917) — 34 frames, 106 components/sets, interactive Flow 1 starting at Splash Screen 0 (4:3)",
-          "Admin Web (1440×1024) — 21 frames, 88 components/sets (Login Admin 4046:559, Dashboard, Product CRUD, Orders, Users, Reports, Help & Settings)",
-          "Wireframe page — 27 lo-fi screens (19 Mobile + 8 Web)",
-          "7 core Paint Styles (#25671E, #F2B50B, #2F2F2C, #4A4A4A, #ACACAC, #7E7E7E, #FFFFFF) & 1 Figma Variable",
+          "Companion FigJam Board (8 sections: TA-01 through TA-12 audited, 2 Personas, 2 User Flow Diagrams, Sitemap, UT Kit & Iteration Log)",
+          "Mobile Store (412×917) — M3/HIG labeled Bottom Nav, 10 exclusive payment methods (QRIS, COD, E-Wallet, VA), UI States, & Red Confirmation Modals",
+          "Admin Web (1440×1024) — KPI Dashboard, Product CRUD, Orders, Users, Reports, & Red Delete Confirmation Modals",
+          "Thumbnail, Moodboard & Style Tile (Mobile + Admin 1920×1080), & Lo-Fi Wireframes (31 screens)",
+          "30 Figma Variables (Primitives, Semantic Color M3 & WCAG 2.2 AA, Spacing/Touch/Radius 8pt)",
         ],
       },
       problems: [
