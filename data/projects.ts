@@ -1129,7 +1129,7 @@ export const PROJECTS: readonly UiUxProject[] = [
           id: "Prototype Admin",
           en: "Admin Prototype",
         },
-        url: "https://www.figma.com/proto/17frt55d3dt0YxT0eMAu6O/Toko-Anjani?node-id=4046-559&page-id=4046%3A515&scaling=min-zoom&content-scaling=fixed",
+        url: "https://www.figma.com/proto/17frt55d3dt0YxT0eMAu6O/Toko-Anjani?node-id=4046-559&page-id=4046%3A515&scaling=scale-down&content-scaling=fixed",
         kind: "prototype",
       },
       {
@@ -1159,7 +1159,7 @@ export const PROJECTS: readonly UiUxProject[] = [
         "WCAG 2.2 AA",
         "Design Thinking",
       ],
-      figjamUrl: "https://www.figma.com/board/nPq6tzIM5NP5ryKqM5qz1q",
+      figjamUrl: "https://www.figma.com/board/K2aMSfgJs3Z0mHoHRCzoHo",
       figjamLabel: {
         id: "Buka FigJam Board (Riset, Flow & UT Plan)",
         en: "Open FigJam Board (Research, Flow & UT Plan)",
