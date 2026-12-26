@@ -1102,12 +1102,12 @@ export const PROJECTS: readonly UiUxProject[] = [
     year: "2025",
     filterCategories: ["mobile", "web"],
     summary: {
-      id: "Desain aplikasi mobile e-commerce pelanggan sekaligus dashboard admin web untuk toko kelontong. Mencakup alur belanja dari pilih produk, checkout, pengiriman, hingga pilihan bayar COD, transfer bank, dan QRIS.",
-      en: "End-to-end customer mobile e-commerce app and web admin dashboard for a neighborhood grocery store. Covers product browsing, checkout, delivery tracking, and COD, bank transfer, and QRIS payment flows.",
+      id: "Desain aplikasi mobile e-commerce pelanggan sekaligus dashboard admin web untuk toko kelontong di Kp. Cipanggulaan. Mencakup alur belanja dari pilih produk, keranjang, hingga pemisahan logika 10 metode bayar (QRIS, COD, E-Wallet, dan Virtual Account).",
+      en: "End-to-end customer mobile e-commerce app and web admin dashboard for a neighborhood grocery store in Kp. Cipanggulaan. Covers product browsing, cart, and exclusive 10-method payment flows (QRIS, COD, E-Wallet, and Bank Virtual Account).",
     },
     highlights: {
-      id: ["Design Thinking", "Mobile + Admin Web", "Checkout & QRIS"],
-      en: ["Design Thinking", "Mobile + Admin Web", "Checkout & QRIS"],
+      id: ["Design Thinking", "Mobile + Admin Web", "QRIS, COD & VA"],
+      en: ["Design Thinking", "Mobile + Admin Web", "QRIS, COD & VA"],
     },
     image: "/images/projects/toko-anjani.png",
     imageAlt: {
